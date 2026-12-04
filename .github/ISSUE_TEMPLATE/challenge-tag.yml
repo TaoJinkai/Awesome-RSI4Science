@@ -1,0 +1,30 @@
+name: Challenge an annotation
+description: Report an annotation (evidence, order, verifier, loop) that you think is wrong
+title: "[Tag] "
+labels: ["tag audit"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please cite the section, table or figure of the paper that supports your reading.
+  - type: input
+    id: paper
+    attributes:
+      label: Paper (name or link)
+    validations:
+      required: true
+  - type: dropdown
+    id: field
+    attributes:
+      label: Which tag?
+      multiple: true
+      options: [Evidence, Order, Verifier / section, Loop, Improves, Domain, Key result text, Other]
+    validations:
+      required: true
+  - type: textarea
+    id: argument
+    attributes:
+      label: Current tag → proposed tag, and why
+      placeholder: "Evidence ● → ○: gains are reported only on the training tasks (Table 2), with no held-out evaluation across rounds."
+    validations:
+      required: true

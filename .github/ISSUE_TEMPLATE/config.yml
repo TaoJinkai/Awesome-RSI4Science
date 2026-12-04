@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Discuss open problems
+    url: https://github.com/TaoJinkai/Awesome-RSI4Science/discussions
+    about: Open problems and discussion of the list

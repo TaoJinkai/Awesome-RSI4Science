@@ -1,0 +1,9 @@
+# private survey notes and research scratch (not published)
+_private/
+
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+.vscode/
+.idea/

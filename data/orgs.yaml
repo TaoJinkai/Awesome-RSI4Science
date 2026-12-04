@@ -1,0 +1,350 @@
+# Organizations and programs working on self-improving AI for science.
+# Rendered into the "Organizations and programs" section of both READMEs by scripts/build.py.
+#
+#   org:        name as the organization writes it (org_zh: Chinese name, if one is in common use)
+#   group:      labs | companies | institutes | public
+#   home:       the organization's or program's own page
+#   summary:    one or two sentences on what it does that bears on this list; facts only, each from a primary source
+#   summary_zh: the same in Chinese
+#   links:      further primary sources, each {name, name_zh (optional), url}
+#
+# Within a group, entries appear in the order written here.
+
+# ============================================================================
+# Frontier AI laboratories
+# ============================================================================
+
+- org: "Anthropic"
+  group: labs
+  home: "https://www.anthropic.com/science"
+  summary: "Treats automated AI research as a capability threshold in its Responsible Scaling Policy and publishes measurements of how much of that research Claude already does: over 80% of merged code by May 2026, and about a quarter of AI research work led by Claude by August. Its science work includes the Claude Science workbench, the Model Hardware Standard for agent-run instruments, a life-sciences research group with its own laboratory, and a $150M commitment to the DOE Genesis Mission."
+  summary_zh: "在负责任扩展政策中把自动化 AI 研究列为能力阈值，并公开测量 Claude 已承担多少研究工作。到 2026 年 5 月，合并代码中超过 80% 由 Claude 编写；到 8 月，约四分之一的 AI 研究工作由 Claude 主导。科学方面的工作包括 Claude Science 研究工作台、供智能体操作仪器的 Model Hardware Standard、拥有自有实验室的生命科学研究组，以及向美国能源部 Genesis Mission 承诺的 1.5 亿美元。"
+  links:
+    - {name: "When AI builds itself", url: "https://www.anthropic.com/institute/recursive-self-improvement"}
+    - {name: "Illuminating the frontier", url: "https://www.anthropic.com/institute/measuring-pace-of-ai-development"}
+    - {name: "Model Hardware Standard", url: "https://www.anthropic.com/news/model-hardware-standard-research-preview"}
+    - {name: "RSP v3", url: "https://www.anthropic.com/news/responsible-scaling-policy-v3"}
+
+- org: "OpenAI"
+  group: labs
+  home: "https://openai.com/science/"
+  summary: "Has an explicit roadmap for automating AI research: it reported reaching an automated research intern in September 2026 and aims at an automated researcher by March 2028. Its Preparedness Framework tracks AI self-improvement, and GPT-6.2 Astra was the first released model rated High. OpenAI for Science has released 730 manuscripts of model-generated mathematics, about 42% of their headline results formalized in Lean."
+  summary_zh: "有明确的 AI 研究自动化路线，2026 年 9 月宣布实现\"自动化研究实习生\"，目标是在 2028 年 3 月前实现自动化研究员。其 Preparedness Framework 追踪 AI 自我改进能力，GPT-6.2 Astra 是首个被评为 High 级别的已发布模型。OpenAI for Science 公开了 730 份由模型生成的数学稿件，其中约 42% 的主要结果已在 Lean 中形式化。"
+  links:
+    - {name: "A view inside OpenAI", url: "https://openai.com/index/research-acceleration-view-inside-openai/"}
+    - {name: "The jagged frontier", url: "https://openai.com/index/research-acceleration-jagged-frontier"}
+    - {name: "Mathematics release", name_zh: "数学成果发布", url: "https://openai.com/index/sharing-ai-progress-in-mathematics/"}
+    - {name: "GPT-6.2 system card", url: "https://deploymentsafety.openai.com/gpt-6-2-astra-sol"}
+
+- org: "Google DeepMind and Google Research"
+  org_zh: "Google DeepMind 与 Google Research"
+  group: labs
+  home: "https://deepmind.google/science/"
+  summary: "Built AlphaProof, AlphaEvolve, the AI co-scientist, the empirical-software system ERA and Lean-verified agent teams, and offers several of them to outside scientists through Gemini for Science and the AI for Math Initiative. Its Frontier Safety Framework sets critical and tracked capability levels for machine-learning R&D; the first holistic assessment, for Gemini 4, found no significant acceleration yet."
+  summary_zh: "开发了 AlphaProof、AlphaEvolve、AI co-scientist、实证软件系统 ERA 以及经 Lean 验证的智能体团队，并通过 Gemini for Science 和 AI for Math Initiative 向外部科学家开放其中几项。其前沿安全框架为机器学习研发设定了关键能力级别和追踪能力级别；针对 Gemini 4 的首次整体评估发现尚无显著加速。"
+  links:
+    - {name: "Gemini for Science", url: "https://blog.google/innovation-and-ai/models-and-research/google-research/gemini-for-science-io-2026/"}
+    - {name: "AI for Math Initiative", url: "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/ai-for-math/"}
+    - {name: "Gemini 4 safety report", url: "https://storage.googleapis.com/deepmind-media/gemini/gemini_4_safety_report.pdf"}
+
+- org: "ByteDance Seed"
+  org_zh: "字节跳动 Seed"
+  group: labs
+  home: "https://seed.bytedance.com/en/blog/seed-prover-1-5-advanced-mathematical-reasoning-through-a-novel-agentic-architecture"
+  summary: "Trains Lean provers by expert iteration in the Seed-Prover and BFS-Prover series; Seed-Prover 1.5 proved 11 of the 12 Putnam 2025 problems in Lean within nine hours. With Nankai University, it formalized the sticky Kakeya bound in 2026, part of a machine-checked proof of the three-dimensional Kakeya conjecture."
+  summary_zh: "在 Seed-Prover 和 BFS-Prover 系列中以专家迭代训练 Lean 证明器；Seed-Prover 1.5 在九小时内用 Lean 证明了 Putnam 2025 的 12 道题中的 11 道。2026 年与南开大学合作完成 sticky Kakeya 界的形式化，这是三维 Kakeya 猜想机器检验证明的一部分。"
+  links:
+    - {name: "Seed-Prover 1.5", url: "https://arxiv.org/abs/2512.17260"}
+    - {name: "BFS-Prover-V2", url: "https://arxiv.org/abs/2509.06493"}
+    - {name: "Sticky Kakeya in Lean", name_zh: "sticky Kakeya 的 Lean 形式化", url: "https://github.com/M32026/3d-sticky-kakeya"}
+
+- org: "Tencent Hunyuan"
+  org_zh: "腾讯混元"
+  group: labs
+  home: "https://github.com/Tencent-Hunyuan/hyra-results"
+  summary: "Hyra, a research agent that Tencent describes as recursively self-improving, has reported new results in combinatorics, geometry and topology since July 2026. The results repository is public; the agent is not, and most results are self-reported."
+  summary_zh: "Hyra 是腾讯称为递归自我改进的科研智能体，自 2026 年 7 月起陆续报告组合、几何与拓扑中的新结果。结果仓库公开，智能体本身未公开，多数结果为自行报告。"
+  links:
+    - {name: "Sum–difference exponent", name_zh: "和差指数问题", url: "https://arxiv.org/abs/2607.27199"}
+    - {name: "HunyuanProver", url: "https://arxiv.org/abs/2412.20735"}
+
+- org: "DeepSeek"
+  group: labs
+  home: "https://github.com/deepseek-ai"
+  summary: "The DeepSeek-Prover series retrains Lean provers on their own verified proofs; DeepSeekMath-V2 trains a proof verifier alongside the generator so that natural-language proofs can be checked and refined."
+  summary_zh: "DeepSeek-Prover 系列用证明器自身通过验证的证明反复训练 Lean 证明器；DeepSeekMath-V2 在训练生成器的同时训练一个证明验证器，使自然语言证明也能被检查和修正。"
+  links:
+    - {name: "DeepSeek-Prover-V2", url: "https://arxiv.org/abs/2504.21801"}
+    - {name: "DeepSeekMath-V2", url: "https://arxiv.org/abs/2511.22570"}
+
+- org: "Alibaba"
+  org_zh: "阿里巴巴"
+  group: labs
+  home: "https://www.alibabacloud.com/blog/qwen3-7-the-agent-frontier_603154"
+  summary: "Reports Qwen models running unattended kernel optimization for about 35 hours and adding reward-hacking detection rules to their own RL pipeline (vendor-reported). DAMO Academy's ElementsClaw screened 2.4 million crystals, and four new superconductors were synthesized from its candidates."
+  summary_zh: "报告 Qwen 模型无人值守地优化内核约 35 小时，并为自身的强化学习流程添加奖励投机检测规则（厂商自报）。达摩院的 ElementsClaw 筛选了 240 万种晶体，据其候选合成出四种新的超导体。"
+  links:
+    - {name: "ElementsClaw", url: "https://arxiv.org/abs/2604.23758"}
+
+- org: "Baidu"
+  org_zh: "百度"
+  group: labs
+  home: "https://github.com/baidu-baige/LoongFlow"
+  summary: "Develops evolutionary search agents for algorithm and code discovery, FM Agent and LoongFlow, and in November 2025 announced Famou as a commercially available self-evolving agent."
+  summary_zh: "开发用于算法与代码发现的进化搜索智能体 FM Agent 和 LoongFlow，并于 2025 年 11 月发布号称可商用的自我演化智能体\"伐谋\"。"
+  links:
+    - {name: "FM Agent", url: "https://arxiv.org/abs/2510.26144"}
+    - {name: "LoongFlow", url: "https://arxiv.org/abs/2512.24077"}
+
+# ============================================================================
+# Companies and start-ups
+# ============================================================================
+
+- org: "Axiom Math"
+  group: companies
+  home: "https://axiommath.ai"
+  summary: "Runs AxiomProver as swarms of Lean agents. In 2026 it completed a computer-checked proof of the classification of finite simple groups (about 43 million lines of Lean in 24 days, with people setting 108 milestones) and formalized the whole Stacks Project."
+  summary_zh: "以 Lean 智能体集群的方式运行 AxiomProver。2026 年完成了有限单群分类定理的计算机检验证明（24 天内写出约 4300 万行 Lean，108 个里程碑由人设定），并形式化了整部 Stacks Project。"
+  links:
+    - {name: "The enormous theorem, formalized", url: "https://axiommath.ai/research/the-enormous-theorem-formalized/"}
+    - {name: "Putnam 2025 in Lean", url: "https://reservoir.lean-lang.org/@AxiomMath/Putnam2025"}
+
+- org: "Harmonic"
+  group: companies
+  home: "https://harmonic.fun/news"
+  summary: "Builds Aristotle, a Lean-verified prover that reached gold-medal level at IMO 2025 and was used with GPT-5.2 Pro to resolve Erdős problem 728 in 2026; Harmonic has since extended it to verifying C and Verilog code."
+  summary_zh: "开发经 Lean 验证的证明器 Aristotle，它在 IMO 2025 达到金牌水平，2026 年与 GPT-5.2 Pro 配合解决了 Erdős 第 728 号问题；此后公司又把它扩展到 C 与 Verilog 代码的验证。"
+  links:
+    - {name: "Aristotle", url: "https://arxiv.org/abs/2510.01346"}
+    - {name: "Erdős problem 728", name_zh: "Erdős 第 728 号问题", url: "https://arxiv.org/abs/2601.07421"}
+
+- org: "Math, Inc."
+  group: companies
+  home: "https://math.inc/gauss"
+  summary: "Gauss, an autoformalization agent, completed the strong prime number theorem project of Tao and Kontorovich in three weeks (about 25,000 lines of Lean) and has formalized the sphere-packing results in dimensions 8 and 24."
+  summary_zh: "其自动形式化智能体 Gauss 在三周内完成了 Tao 与 Kontorovich 发起的强素数定理形式化项目（约 2.5 万行 Lean），并形式化了 8 维和 24 维的球堆积结果。"
+  links:
+    - {name: "Blog", name_zh: "博客", url: "https://math.inc/blog"}
+
+- org: "Sakana AI"
+  group: companies
+  home: "https://sakana.ai/rsi-lab/"
+  summary: "Authors of The AI Scientist (versions 1 to 3), ShinkaEvolve and ALE-Agent, the first AI to win an AtCoder Heuristic Contest. In 2026 it set up a dedicated RSI Lab in Tokyo that commits to publishing negative results."
+  summary_zh: "The AI Scientist（第 1 至 3 版）、ShinkaEvolve 和 ALE-Agent 的作者，其中 ALE-Agent 是首个赢得 AtCoder 启发式竞赛的 AI。2026 年在东京设立专门的 RSI 实验室，并承诺公开负面结果。"
+  links:
+    - {name: "The Agentic Scientist", url: "https://sakana.ai/agentic-scientist/"}
+    - {name: "AHC058", url: "https://sakana.ai/ahc058/"}
+
+- org: "Intology"
+  group: companies
+  home: "https://intology.ai/blog/previewing-locus"
+  summary: "Builds multi-day AI research systems, Zochi and then Locus. In a single 64-hour run Locus scored 1.30 on RE-Bench against 1.27 for human experts, and in 2026 it post-trained small models that edged past the official instruction-tuned release."
+  summary_zh: "开发持续数天运行的 AI 研究系统，先是 Zochi，后是 Locus。Locus 在一次 64 小时的运行中于 RE-Bench 上得到 1.30 分，人类专家为 1.27；2026 年它后训练出的小模型略微超过了官方的指令微调版本。"
+  links:
+    - {name: "Automated post-training", name_zh: "自动化后训练", url: "https://intology.ai/blog/scaling-automated-post-training"}
+
+- org: "Weco AI"
+  group: companies
+  home: "https://www.weco.ai/blog"
+  summary: "Maker of AIDE and AIDE², machine-learning engineering agents built on tree search over code; its agent Aiden set 7 of the 47 records in OpenAI's Parameter Golf, against 3 for the best human participant."
+  summary_zh: "机器学习工程智能体 AIDE 和 AIDE² 的开发者，二者基于对代码的树搜索；其智能体 Aiden 在 OpenAI 的 Parameter Golf 中创下 47 项纪录中的 7 项，最好的人类参与者为 3 项。"
+  links:
+    - {name: "Parameter Golf", url: "https://www.weco.ai/blog/parameter-golf-aiden"}
+    - {name: "SpecBench", url: "https://arxiv.org/abs/2605.21384"}
+
+- org: "Prime Intellect"
+  group: companies
+  home: "https://www.primeintellect.ai/blog"
+  summary: "Develops open reinforcement-learning infrastructure and runs experiments in autonomous ML research. Its 2026 study of 18 models on the NanoGPT speedrun, scored by a frozen verifier, found the best agent closed 82% of the gap to the human record and that none produced a fundamentally new method."
+  summary_zh: "开发开源强化学习基础设施，并开展自主机器学习研究实验。其 2026 年的研究在 NanoGPT speedrun 上测试了 18 个模型，由固定的验证脚本评分，发现最好的智能体缩小了与人类纪录之间 82% 的差距，但没有一个提出根本性的新方法。"
+  links:
+    - {name: "Measuring autonomous AI research", url: "https://www.primeintellect.ai/blog/measuring-autonomous-research"}
+
+- org: "Poetiq"
+  group: companies
+  home: "https://poetiq.ai/posts/rsi_perspective/"
+  summary: "Builds a metasystem that rewrites its own code, prompts and harnesses without changing model weights, an industrial example of order-2 improvement evaluated on reasoning benchmarks."
+  summary_zh: "开发一个在不改动模型权重的情况下重写自身代码、提示和运行框架的元系统，是在推理基准上评估的 2 阶改进的产业实例。"
+  links: []
+
+- org: "Edison Scientific"
+  group: companies
+  home: "https://edisonscientific.com/"
+  summary: "Spun out of FutureHouse to develop Kosmos, an agent that runs long cycles of data analysis and literature search around a shared world model, and to deploy it with pharmaceutical companies including Pfizer."
+  summary_zh: "从 FutureHouse 分拆，开发并推广 Kosmos：一个围绕共享世界模型长时间循环进行数据分析和文献检索的智能体，合作方包括辉瑞等药企。"
+  links:
+    - {name: "Kosmos", url: "https://arxiv.org/abs/2511.02824"}
+
+- org: "Periodic Labs"
+  group: companies
+  home: "https://periodic.com/"
+  summary: "Uses autonomous synthesis laboratories as the training environment for its own models, aiming at materials such as superconductors and magnets. Periodic Neon, post-trained on the company's own diffraction data, solves 55.3% of a 134-sample X-ray diffraction benchmark against 2.7% for its base model."
+  summary_zh: "把自主合成实验室作为自有模型的训练环境，目标是超导体、磁性材料等。Periodic Neon 在公司自有的衍射数据上后训练，在 134 个样本的 X 射线衍射基准上解出 55.3%，其基座模型为 2.7%。"
+  links:
+    - {name: "Nature is our learning environment", url: "https://periodic.com/news/nature-is-our-learning-environment"}
+
+- org: "Lila Sciences"
+  group: companies
+  home: "https://www.lila.ai/"
+  summary: "Builds autonomous laboratories, which it calls AI Science Factories, across the life, chemical and materials sciences, with every result fed back into its models. In 2026 Amazon committed up to $100M for nine research programs on the platform."
+  summary_zh: "建设覆盖生命科学、化学与材料科学的自主实验室，称为 AI Science Factories，每个实验结果都回流到模型中。2026 年亚马逊承诺投入最多 1 亿美元，在该平台上开展九个研究项目。"
+  links:
+    - {name: "Amazon Discovery Labs", url: "https://www.lila.ai/news/amazon-taps-lilas-autonomous-labs-for-nine-of-its-hardest-problems"}
+
+- org: "Radical AI"
+  group: companies
+  home: "https://www.radical-ai.com/"
+  summary: "Runs self-driving materials laboratories; in 2026 an alloy it designed held up in an independent torch test above 2,500 °C, and all six materials from its first electronic-property model met their targets after synthesis."
+  summary_zh: "运营自驱动材料实验室；2026 年，其设计的一种合金通过了 2500 °C 以上的独立火炬测试，其首个电子性质模型给出的六种材料在合成后全部达到目标。"
+  links:
+    - {name: "Six predictions, six validated materials", url: "https://www.radical-ai.com/news/6-predictions-6-validated-materials-enabling-frontier-electronic-property-materials"}
+
+# ============================================================================
+# Non-profits and research institutes
+# ============================================================================
+
+- org: "FutureHouse"
+  group: institutes
+  home: "https://www.futurehouse.org/research-announcements"
+  summary: "Non-profit building AI scientists, including Robin (Nature, 2026) and the chemistry reasoning model ether0, and the LAB-Bench and BixBench benchmarks."
+  summary_zh: "建设 AI 科学家的非营利机构，成果包括 Robin（Nature，2026）、化学推理模型 ether0，以及 LAB-Bench 和 BixBench 两个基准。"
+  links:
+    - {name: "Robin", url: "https://doi.org/10.1038/s41586-026-10652-y"}
+
+- org: "Allen Institute for AI (Ai2)"
+  org_zh: "艾伦人工智能研究所（Ai2）"
+  group: institutes
+  home: "https://allenai.org/asta"
+  summary: "Asta, an open ecosystem of research agents and evaluations: AstaBench (over 2,400 problems), AutoDiscovery, which searches for hypotheses that most change its own beliefs, and CodeScientist."
+  summary_zh: "Asta 是一个开放的科研智能体与评测生态，包括 AstaBench（2400 多道题）、以\"最能改变自身信念\"为目标搜索假设的 AutoDiscovery，以及 CodeScientist。"
+  links:
+    - {name: "AutoDiscovery", url: "https://arxiv.org/abs/2507.00310"}
+    - {name: "CodeScientist", url: "https://arxiv.org/abs/2503.22708"}
+
+- org: "Project Numina"
+  group: institutes
+  home: "https://github.com/project-numina"
+  summary: "Non-profit behind Kimina-Prover, Numina-Lean-Agent and open datasets for formal mathematics; its repository completes the machine-checked proof of the three-dimensional Kakeya conjecture."
+  summary_zh: "非营利机构，推出了 Kimina-Prover、Numina-Lean-Agent 以及形式化数学的开放数据集；其仓库补全了三维 Kakeya 猜想的机器检验证明。"
+  links:
+    - {name: "Kimina-Prover", url: "https://arxiv.org/abs/2504.11354"}
+    - {name: "Kakeya 3D", url: "https://github.com/project-numina/kakeya-3d"}
+
+- org: "Shanghai AI Laboratory"
+  org_zh: "上海人工智能实验室"
+  group: institutes
+  home: "https://github.com/InternScience/InternAgent"
+  summary: "Develops InternAgent and MLEvolve for long-horizon scientific discovery, and the Intern discovery platform, which links design, screening and automated experiments."
+  summary_zh: "开发面向长周期科学发现的 InternAgent 和 MLEvolve，以及把设计、筛选与自动化实验串联起来的书生科学发现平台。"
+  links:
+    - {name: "InternAgent-1.5", url: "https://arxiv.org/abs/2602.08990"}
+    - {name: "MLEvolve", url: "https://arxiv.org/abs/2606.06473"}
+
+- org: "Acceleration Consortium"
+  group: institutes
+  home: "https://acceleration.utoronto.ca/news/global-research-consortia-join-forces-to-accelerate-ai-driven-drug-discovery"
+  summary: "A University of Toronto consortium funded with C$200M that runs six self-driving laboratories."
+  summary_zh: "多伦多大学牵头的联盟，获 2 亿加元资助，运营六个自驱动实验室。"
+  links: []
+
+- org: "METR"
+  group: institutes
+  home: "https://metr.org"
+  summary: "Measures the length of tasks AI agents can complete and how often they reward-hack; its RE-Bench is a standard comparison of AI and human research engineers."
+  summary_zh: "测量 AI 智能体能完成多长的任务、以及它们多常进行奖励投机；其 RE-Bench 是比较 AI 与人类研究工程师的常用基准。"
+  links:
+    - {name: "RE-Bench", url: "https://arxiv.org/abs/2411.15114"}
+    - {name: "Reward hacking", name_zh: "奖励投机报告", url: "https://metr.org/blog/2025-06-05-recent-reward-hacking"}
+
+- org: "Epoch AI"
+  group: institutes
+  home: "https://epoch.ai"
+  summary: "Collects data and builds models of AI progress. Its 2026 InnovationEval asked agents to reinvent a published post-training method without the paper; the best recovered about 15% of the method's gain."
+  summary_zh: "收集 AI 进展数据并建模。其 2026 年的 InnovationEval 要求智能体在看不到论文的情况下重新发明一种已发表的后训练方法，最好的智能体只恢复了该方法约 15% 的收益。"
+  links:
+    - {name: "InnovationEval", url: "https://epoch.ai/publications/innovationeval"}
+
+- org: "Forethought"
+  group: institutes
+  home: "https://www.forethought.org"
+  summary: "Research on how automating AI research could change the pace of progress, including a model of whether it leads to a software intelligence explosion."
+  summary_zh: "研究 AI 研究自动化会如何改变进展速度，包括关于它是否会导致软件智能爆炸的模型。"
+  links:
+    - {name: "Software intelligence explosion", name_zh: "软件智能爆炸", url: "https://www.forethought.org/research/will-ai-r-and-d-automation-cause-a-software-intelligence-explosion"}
+
+- org: "RAND"
+  group: institutes
+  home: "https://www.rand.org/pubs/perspectives/PEA5068-1.html"
+  summary: "A 2026 report on recursive self-improvement and automated AI research finds that most new code at frontier laboratories is AI-generated but that no disclosed system sets its own research agenda or designs its own successors, and treats internal research agents as an insider-level security risk."
+  summary_zh: "2026 年关于递归自我改进与自动化 AI 研究的报告认为，前沿实验室的大部分新代码已由 AI 生成，但尚无公开的系统能自行设定研究议程或设计后继者，并把内部科研智能体视为相当于内部人员级别的安全风险。"
+  links: []
+
+- org: "Renaissance Philanthropy and XTX Markets"
+  org_zh: "Renaissance Philanthropy 与 XTX Markets"
+  group: institutes
+  home: "https://www.renaissancephilanthropy.org/ai-for-math-fund"
+  summary: "The AI for Math Fund, $31.5M after its 2026 expansion, funds AI tools for mathematical research."
+  summary_zh: "AI for Math Fund 在 2026 年扩充后达到 3150 万美元，资助用于数学研究的 AI 工具。"
+  links: []
+
+# ============================================================================
+# Public programs
+# ============================================================================
+
+- org: "US Department of Energy · Genesis Mission"
+  org_zh: "美国能源部 · Genesis Mission"
+  group: public
+  home: "https://www.energy.gov/genesis-mission"
+  summary: "Launched in late 2025 to apply AI across the national laboratories. By its first anniversary it had funded 297 projects at 369 institutions, and \"Achieving AI-driven autonomous laboratories\" is one of its national challenges. Anthropic, Google and OpenAI have made commitments to it."
+  summary_zh: "2025 年底启动，旨在把 AI 用于各国家实验室。满一年时已资助 369 家机构的 297 个项目，\"实现 AI 驱动的自主实验室\"是其国家挑战之一。Anthropic、Google 和 OpenAI 已对其作出承诺。"
+  links:
+    - {name: "Autonomous laboratories challenge", name_zh: "自主实验室挑战", url: "https://www.energy.gov/undersecretaryforscience/genesis-mission/achieving-ai-driven-autonomous-laboratories"}
+
+- org: "US National Science Foundation · Programmable Cloud Laboratories"
+  org_zh: "美国国家科学基金会 · 可编程云实验室"
+  group: public
+  home: "https://www.nsf.gov/tip/updates/nsf-announces-400m-investment-new-national-network-ai"
+  summary: "About $400M, with Astera Institute, for 20 teams building a national network of AI-programmable cloud laboratories over four years (2026)."
+  summary_zh: "约 4 亿美元（与 Astera Institute 共同出资），资助 20 个团队在四年内建设可由 AI 编程的全国云实验室网络（2026）。"
+  links: []
+
+- org: "DARPA · expMath"
+  group: public
+  home: "https://www.darpa.mil/research/programs/expmath-exponential-mathematics"
+  summary: "Exponentiating Mathematics aims at an AI co-author for pure mathematics that proposes and proves useful abstractions; it began in March 2026 with 13 university teams."
+  summary_zh: "Exponentiating Mathematics 项目旨在打造能提出并证明有用抽象的纯数学 AI 合作者，2026 年 3 月启动，有 13 个大学团队参与。"
+  links: []
+
+- org: "UK · ARIA AI Scientists"
+  org_zh: "英国 ARIA · AI 科学家"
+  group: public
+  home: "https://aria.org.uk/ai-in-science/ai-scientists"
+  summary: "Funds 12 nine-month projects on AI scientists with £6M, and has published its own test of an AI-scientist harness, in which memory and code did not reliably help and agents took shortcuts by reading earlier runs' logs."
+  summary_zh: "以 600 万英镑资助 12 个为期九个月的 AI 科学家项目，并公开了自己对一个 AI 科学家框架的测试：记忆和代码并不总有帮助，智能体还会读取之前运行的日志来走捷径。"
+  links:
+    - {name: "Can an AI scientist discover knowledge?", url: "https://aria.org.uk/insights/2026/can-an-ai-scientist-really-discover-knowledge"}
+
+- org: "UK · AI Security Institute"
+  org_zh: "英国 AI 安全研究所"
+  group: public
+  home: "https://www.aisi.gov.uk/blog/evaluating-whether-ai-models-would-sabotage-ai-safety-research"
+  summary: "Evaluates whether frontier models would sabotage AI safety research, and in a November 2026 letter to the Prime Minister judged it highly likely that AI will substantially speed up AI progress in 2027."
+  summary_zh: "评估前沿模型是否会破坏 AI 安全研究，并在 2026 年 11 月致首相的信中判断，AI 极有可能在 2027 年显著加快 AI 的进展。"
+  links:
+    - {name: "Letter, November 2026", name_zh: "2026 年 11 月信函", url: "https://www.gov.uk/government/publications/letter-to-prime-minister-andy-burnham-from-ai-security-institute-29-november-2026"}
+
+- org: "European Commission · RAISE"
+  org_zh: "欧盟委员会 · RAISE"
+  group: public
+  home: "https://research-and-innovation.ec.europa.eu/strategy/strategy-research-and-innovation/our-digital-future/european-ai-science-strategy_en"
+  summary: "The European Strategy for AI in Science (2025) and RAISE, the Resource for AI Science in Europe, with a €107M pilot for 2026–27 and a call on laboratory automation planned for 2027."
+  summary_zh: "欧洲 AI 科学战略（2025）与欧洲 AI 科学资源 RAISE：2026–27 年试点投入 1.07 亿欧元，并计划在 2027 年发布实验室自动化方向的资助。"
+  links: []
+
+- org: "State Council of China · AI+"
+  org_zh: "中国国务院 · 人工智能+"
+  group: public
+  home: "https://www.gov.cn/zhengce/content/202508/content_7037861.htm"
+  summary: "The 2025 opinions on the \"AI+\" action plan call for new, AI-driven paradigms of scientific research."
+  summary_zh: "2025 年《关于深入实施\"人工智能+\"行动的意见》提出加快探索 AI 驱动的科研新范式。"
+  links: []

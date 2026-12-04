@@ -1,0 +1,83 @@
+name: Add a paper
+description: Suggest a paper, system or benchmark for the list
+title: "[Paper] "
+labels: ["new paper"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Fill in what you know. Fields you are unsure about can be left as "Not sure"; we will complete them. Definitions are in [CONTRIBUTING.md](https://github.com/TaoJinkai/Awesome-RSI4Science/blob/main/CONTRIBUTING.md#how-we-tag).
+  - type: input
+    id: title
+    attributes:
+      label: Title
+      description: Exact title as on arXiv / publisher
+    validations:
+      required: true
+  - type: input
+    id: paper
+    attributes:
+      label: Paper link
+      placeholder: https://arxiv.org/abs/XXXX.XXXXX
+    validations:
+      required: true
+  - type: input
+    id: venue
+    attributes:
+      label: Venue
+      description: Where it appeared, e.g. ICML 2026, NeurIPS 2025 Workshop (name), Nature 2026, or arXiv if not yet published.
+      placeholder: arXiv
+  - type: input
+    id: code
+    attributes:
+      label: Code link (optional)
+  - type: input
+    id: project
+    attributes:
+      label: Project page (optional)
+  - type: input
+    id: blog
+    attributes:
+      label: Blog post or announcement (optional)
+      description: By the authors or their institution.
+  - type: dropdown
+    id: verifier
+    attributes:
+      label: What drives the loop? (primary verifier)
+      options:
+        - "L1 Proof (proof assistant, exact checker)"
+        - "L2 Execution (code, benchmark, simulator)"
+        - "L3 Experiment (robotic or wet laboratory, physical measurement)"
+        - "L4 Judgment (LLM judge, reviewer model, human experts)"
+        - "Not a system (survey, benchmark, theory or measurement, position)"
+        - "Not sure"
+    validations:
+      required: true
+  - type: dropdown
+    id: order
+    attributes:
+      label: What gets better?
+      options:
+        - "Order 0: only the artifact (program, proof, molecule, hypothesis)"
+        - "Order 1: the agent (weights, memory, skills or prompts retained across tasks)"
+        - "Order 2: the improver itself (the improved agent carries out the next improvement)"
+        - "Not applicable"
+        - "Not sure"
+  - type: dropdown
+    id: loop
+    attributes:
+      label: How closed is the loop?
+      options:
+        - "Closed: rounds run end to end without human intervention"
+        - "Partial: humans carry out key steps in each round"
+        - "Open: a human acts in every round"
+        - "Not sure"
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Key result / evidence of improvement
+      description: What improves, over how many rounds, and on which held-out tasks? Please give numbers where possible.
+  - type: textarea
+    id: why
+    attributes:
+      label: Why it belongs in the list

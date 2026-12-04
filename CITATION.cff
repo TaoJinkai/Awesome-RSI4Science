@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this list, please cite it as below."
+title: "Awesome RSI for Science: Recursive Self-Improvement for Scientific Discovery"
+type: dataset
+authors:
+  - name: "Awesome-RSI4Science contributors"
+repository-code: "https://github.com/TaoJinkai/Awesome-RSI4Science"
+url: "https://github.com/TaoJinkai/Awesome-RSI4Science"
+license: CC0-1.0
+date-released: "2026-12-03"
+keywords:
+  - recursive self-improvement
+  - AI for science
+  - AI scientist
+  - self-evolving agents
+  - scientific discovery
+  - verification
