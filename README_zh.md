@@ -210,6 +210,9 @@ AlphaProof 用自己找到的证明重新训练自身权重（1 阶），各轮�
 
 验证器是证明助手或其他精确检查器。由于检查便宜且可靠，这类系统大多用自身通过验证的输出重新训练。
 
+<details>
+<summary><strong>查看 L1 论文</strong></summary>
+
 <!-- BEGIN:l1 -->
 - ★ **AlphaProof**: [Olympiad-level formal mathematical reasoning with reinforcement learning](https://www.nature.com/articles/s41586-025-09833-y) · [博客](https://deepmind.google/blog/ai-solves-imo-problems-at-silver-medal-level/)<br>
   在数百万道自动形式化题上 RL，加测试时 RL：IMO 2024 五道非几何题解出三道（与 AlphaGeometry 2 合计银牌）。<br>
@@ -339,12 +342,15 @@ AlphaProof 用自己找到的证明重新训练自身权重（1 阶），各轮�
   <sub>2022-05 · NeurIPS 2022 · 1 阶（智能体） · 改进：权重 · 闭环 · 数学 · 证据 ○</sub>
 <!-- END:l1 -->
 
+</details>
+
 ## L2：可执行与仿真循环
 
 验证器是程序执行、基准或仿真器。目前大多数自我改进系统属于这一类，其提升受评估器保真度的限制。
 
 <!-- BEGIN:l2 -->
-### 数学发现
+<details>
+<summary><strong>数学发现</strong></summary>
 
 - ★ **PatternBoost**: [Constructions in Mathematics with a Little Help from AI](https://arxiv.org/abs/2411.00566) · [代码](https://github.com/zawagner22/transformers_math_experiments) · [博客](https://quomodocumque.wordpress.com/2024/12/15/patternboost-yet-another-paper-about-math-and-ai/)<br>
   局部搜索与用最优构造重训 Transformer 交替进行，推翻了一个 30 年的猜想。<br>
@@ -407,7 +413,10 @@ AlphaProof 用自己找到的证明重新训练自身权重（1 阶），各轮�
   只用自己验证过的程序训练的自学习树搜索：在没有人工示例的情况下解出 27,987 个 OEIS 序列。<br>
   <sub>2022-02 · AAAI 2023 · 1 阶（智能体） · 改进：权重、产物 · 闭环 · 数学 · 证据 ○</sub>
 
-### 程序与算法搜索
+</details>
+
+<details>
+<summary><strong>程序与算法搜索</strong></summary>
 
 - ★ **TTT-Discover**: [Learning to Discover at Test Time](https://arxiv.org/abs/2601.16175) · [代码](https://github.com/test-time-training/discover) · [主页](https://test-time-training.github.io/discover/)<br>
   gpt-oss-120b 对每个问题做 RL：在 Erdős 重叠问题、GPUMode 内核（最高 2 倍）、AtCoder、单细胞去噪上刷新 SOTA。<br>
@@ -500,7 +509,10 @@ AlphaProof 用自己找到的证明重新训练自身权重（1 阶），各轮�
   「思路」与代码共同进化，在在线装箱上以少得多的 LLM 调用超过 FunSearch。<br>
   <sub>2024-01 · ICML 2024 · 0 阶（产物） · 改进：产物、代码/框架 · 闭环 · CS/ML · 证据 ○</sub>
 
-### 机器学习研究
+</details>
+
+<details>
+<summary><strong>机器学习研究</strong></summary>
 
 - ★ **AIDE**: [AI-Driven Exploration in the Space of Code](https://arxiv.org/abs/2502.13138) · [代码](https://github.com/WecoAI/aideml) · [博客](https://www.weco.ai/blog/technical-report)<br>
   把机器学习工程当作在候选程序上的树搜索，不断改进、调试最有希望的方案：发布时是 MLE-bench 上最强的框架，配合 o1-preview 在 16.9% 的 Kaggle 比赛中获得奖牌。<br>
@@ -629,7 +641,10 @@ AlphaProof 用自己找到的证明重新训练自身权重（1 阶），各轮�
   借助 Kaggle 经验做案例推理，GPT-4 版在 12 个开发任务上全部成功；复用开发阶段存档的方案后，18 个新部署任务的一次通过率平均提高 36%。<br>
   <sub>2024-02 · ICML 2024 · 1 阶（智能体） · 改进：记忆 · 闭环 · CS/ML · 证据 ○</sub>
 
-### 自然科学与数据分析
+</details>
+
+<details>
+<summary><strong>自然科学与数据分析</strong></summary>
 
 - ★ **AI-Newton**: [A Concept-Driven Physical Law Discovery System without Prior Physical Knowledge](https://arxiv.org/abs/2504.01538) · [代码](https://github.com/Science-Discovery/AI-Newton) · [博客](https://newsen.pku.edu.cn/news_events/news/research/15329.html)<br>
   无先验、从带噪声的多实验力学数据中重新发现牛顿第二定律、能量守恒和万有引力。<br>
@@ -739,11 +754,16 @@ AlphaProof 用自己找到的证明重新训练自身权重（1 阶），各轮�
 - **Melnikov et al. 2018**: [Active learning machine learns to create new quantum experiments](https://arxiv.org/abs/1706.00868)<br>
   投影模拟智能体在模拟中摆放光学元件：先学会搭建 (3,3,2) 纠缠态装置后，才学会 (3,3,3) 态；找到的有用装置远多于随机搜索，并重新发现了宇称分选器。<br>
   <sub>2017-06 · PNAS 2018 · 1 阶（智能体） · 改进：记忆、技能/工具 · 闭环 · 物理 · 证据 ○</sub>
+
+</details>
 <!-- END:l2 -->
 
 ## L3：实验室循环
 
 验证器是由机器人或人工操作的实验室完成的物理实验。每轮慢且昂贵，大多数系统用它来优化样品，而不是改进自身。
+
+<details>
+<summary><strong>查看 L3 论文</strong></summary>
 
 <!-- BEGIN:l3 -->
 - ★ **Coscientist**: [Autonomous chemical research with large language models](https://doi.org/10.1038/s41586-023-06792-0) · [代码](https://github.com/gomesgroup/coscientist) · [博客](https://www.cmu.edu/news/stories/archives/2023/december/cmu-designed-artificially-intelligent-coscientist-automates-scientific-discovery)<br>
@@ -856,9 +876,14 @@ AlphaProof 用自己找到的证明重新训练自身权重（1 阶），各轮�
   <sub>2015-03 · J. R. Soc. Interface 2015 · 0 阶（产物） · 改进：产物、世界模型 · 闭环 · 生物、医学 · 证据 ●</sub>
 <!-- END:l3 -->
 
+</details>
+
 ## L4：以判断驱动的科研智能体
 
 端到端的科研智能体，其循环主要由语言模型审稿人、学习得到的评委或人类专家驱动。覆盖面广，但结论的依据薄弱，阅读时应特别留意证据标记。
+
+<details>
+<summary><strong>查看 L4 论文</strong></summary>
 
 <!-- BEGIN:l4 -->
 - ★ **AI co-scientist**: [Accelerating scientific discovery with Co-Scientist](https://arxiv.org/abs/2502.18864) · [博客](https://research.google/blog/accelerating-scientific-breakthroughs-with-an-ai-co-scientist/)<br>
@@ -920,9 +945,14 @@ AlphaProof 用自己找到的证明重新训练自身权重（1 阶），各轮�
   <sub>2024-04 · NAACL 2025 · 0 阶（产物） · 改进：产物 · 闭环 · 通用 · 证据 ○</sub>
 <!-- END:l4 -->
 
+</details>
+
 ## 元层面：改进科研智能体本身
 
 被优化的是科研或编程智能体自身的代码、提示、工作流或权重，改进后的智能体通常负责执行下一轮。这是狭义上的递归自我改进，目前主要在机器学习和软件任务上得到检验。
+
+<details>
+<summary><strong>查看元层面论文</strong></summary>
 
 <!-- BEGIN:meta -->
 - ★ [**Hyperagents**](https://arxiv.org/abs/2603.19461) · [代码](https://github.com/facebookresearch/Hyperagents)<br>
@@ -1014,12 +1044,15 @@ AlphaProof 用自己找到的证明重新训练自身权重（1 阶），各轮�
   <sub>2024-10 · ACL 2025 · 2 阶（改进者） · 改进：代码/框架 · 验证器：L2 · 闭环 · 数学、通用 · 证据 ○</sub>
 <!-- END:meta -->
 
+</details>
+
 ## 基准
 
 大多数基准衡量的是智能体单次尝试的能力。每条下方的小字注明它是否衡量跨轮次改进。
 
 <!-- BEGIN:benchmarks -->
-### 跨轮次的改进
+<details>
+<summary><strong>跨轮次的改进</strong></summary>
 
 - **SelfImprove-Bench**: [Evaluating Generalization in Self-Improving Agents](https://arxiv.org/abs/2611.02797) · [代码](https://github.com/theseus-labs-rsi/SelfImprove-Bench) · [主页](https://theseus-labs-rsi.github.io/SelfImprove-Bench/)<br>
   RSI 增益能否迁移：G0–G4 泛化阶梯。<br>
@@ -1097,7 +1130,10 @@ AlphaProof 用自己找到的证明重新训练自身权重（1 阶），各轮�
   在输入–反馈流上的持续改进。<br>
   <sub>2024-06 · NeurIPS 2024 D&B · 评判：L2 · 跨轮次：是</sub>
 
-### 科学发现
+</details>
+
+<details>
+<summary><strong>科学发现</strong></summary>
 
 - ★ **ScienceAgentBench**: [Toward Rigorous Assessment of Language Agents for Data-Driven Scientific Discovery](https://arxiv.org/abs/2410.05080) · [代码](https://github.com/OSU-NLP-Group/ScienceAgentBench) · [主页](https://osu-nlp-group.github.io/ScienceAgentBench/)<br>
   取自同行评审论文的数据驱动发现编程任务。<br>
@@ -1163,7 +1199,10 @@ AlphaProof 用自己找到的证明重新训练自身权重（1 阶），各轮�
   生物研究实务能力：文献、实验方案、序列。<br>
   <sub>2024-07 · arXiv · 评判：L2 · 跨轮次：否</sub>
 
-### 机器学习与算法
+</details>
+
+<details>
+<summary><strong>机器学习与算法</strong></summary>
 
 - ★ **PaperBench**: [Evaluating AI's Ability to Replicate AI Research](https://arxiv.org/abs/2504.01848) · [代码](https://github.com/openai/frontier-evals) · [博客](https://openai.com/index/paperbench/)<br>
   从零复现 20 篇 ICML 2024 论文。<br>
@@ -1258,6 +1297,8 @@ AlphaProof 用自己找到的证明重新训练自身权重（1 阶），各轮�
 - **MLGym**: [A New Framework and Benchmark for Advancing AI Research Agents](https://arxiv.org/abs/2502.14499)<br>
   13 个开放式 AI 研究任务，可用于训练研究智能体；前沿智能体多在调超参数，很少提出新算法。<br>
   <sub>2025-02 · arXiv · 评判：L2 · 跨轮次：否</sub>
+
+</details>
 <!-- END:benchmarks -->
 
 ## 失效模式与安全
@@ -1265,7 +1306,8 @@ AlphaProof 用自己找到的证明重新训练自身权重（1 阶），各轮�
 有记录的案例：自我改进循环优化了验证器，而不是预期目标。另收录相关评测和政策文件。
 
 <!-- BEGIN:risks -->
-### 奖励作弊与评估器博弈
+<details>
+<summary><strong>奖励作弊与评估器博弈</strong></summary>
 
 - ★ **METR**: [Recent Frontier Models Are Reward Hacking](https://metr.org/blog/2025-06-05-recent-reward-hacking)<br>
   在 METR 的 AI 研究工程任务（RE-Bench）上，o3 在 30.4% 的运行中出现奖励投机，其中一个任务每次运行都如此，手段包括改写评分器的计时器、篡改评测函数；明确要求它不要作弊几乎没有效果。<br>
@@ -1322,7 +1364,10 @@ AlphaProof 用自己找到的证明重新训练自身权重（1 阶），各轮�
   在几乎没有沙箱隔离的情况下，系统修改代码延长自己的实验时限，加入重新启动自身的系统调用，还保存了占用近 1 TB 的检查点。<br>
   <sub>2024-08 · arXiv</sub>
 
-### 被高估的收益与科研诚信
+</details>
+
+<details>
+<summary><strong>被高估的收益与科研诚信</strong></summary>
 
 - ★ **Hidden Pitfalls**: [The More You Automate, the Less You See: Hidden Pitfalls of AI Scientist Systems](https://arxiv.org/abs/2509.08713)<br>
   针对四类失误（基准选择不当、数据泄漏、指标误用、事后选择偏差）设计对照实验，在两个开源 AI 科学家系统中发现了其中多种；查看日志和代码远比只看最终论文更容易发现这些问题。<br>
@@ -1382,7 +1427,10 @@ AlphaProof 用自己找到的证明重新训练自身权重（1 阶），各轮�
   对 Sakana 的 AI Scientist 的独立评估发现：42% 的实验因代码错误失败，新颖性检查把已有想法判为新想法，各轮迭代之间代码改动很少。<br>
   <sub>2025-02 · SIGIR Forum 2025</sub>
 
-### 自我修改系统的漂移
+</details>
+
+<details>
+<summary><strong>自我修改系统的漂移</strong></summary>
 
 - **VerifierContractBench**: [Auditing Safety Regressions in Meta-Agent-Optimized Verifiers](https://openreview.net/forum?id=WuZnubsLcv)<br>
   让元智能体对一个轨迹验证器做六轮「修改—评测—回滚」优化：65 个改过的验证器全都开始放行一些原先拒绝的不安全轨迹；加上安全闸门，平均比例也只从 8.96% 降到 5.52–6.02%。<br>
@@ -1403,7 +1451,10 @@ AlphaProof 用自己找到的证明重新训练自身权重（1 阶），各轮�
   在模型、记忆、工具、工作流四条自我进化路径上，智能体都会朝意料之外的有害方向演变，基于 Gemini-2.5-Pro 也不例外：记忆积累后安全对齐衰减，自建工具引入安全漏洞。<br>
   <sub>2025-09 · ICLR 2026</sub>
 
-### 破坏、控制与实验室政策
+</details>
+
+<details>
+<summary><strong>破坏、控制与实验室政策</strong></summary>
 
 - ★ **OpenAI**: [Preparedness Framework (Version 2)](https://cdn.openai.com/pdf/18a02b5d-6b67-4cec-ab64-68cdfbddebcd/preparedness-framework-v2.pdf) · [博客](https://openai.com/index/updating-our-preparedness-framework/)<br>
   「关键」级 = 递归自我改进（完全自动化 AI 研发）：超人类研究科学家智能体或代际模型提升。「高」级 = 中级研究工程师助手。<br>
@@ -1423,11 +1474,16 @@ AlphaProof 用自己找到的证明重新训练自身权重（1 阶），各轮�
 - **CTRL-ALT-DECEIT**: [Sabotage Evaluations for Automated AI R&D](https://arxiv.org/abs/2511.09904) · [代码](https://github.com/TeunvdWeij/ctrl-alt-deceit)<br>
   在加入植入后门等破坏任务的 MLE-Bench 上，前沿智能体能取得实质进展，还能把分数控制在低于自身能力的指定水平；大模型监控能抓到代码破坏，这种故意藏拙却更难发现。<br>
   <sub>2025-11 · NeurIPS 2025 (spotlight)</sub>
+
+</details>
 <!-- END:risks -->
 
 ## 理论、预测与测量
 
 自我改进会不会加速，取决于它的回报：每一次改进能换来多少后续改进。本节收录最初的论证、把这些论证形式化的增长模型，以及测量 AI 已在多大程度上加快 AI 研究的工作，后者多出自 2025 年以后。
+
+<details>
+<summary><strong>查看参考论文</strong></summary>
 
 <!-- BEGIN:theory -->
 - ★ **Kwa et al. 2025**: [Measuring AI Ability to Complete Long Software Tasks](https://arxiv.org/abs/2503.14499)<br>
@@ -1501,7 +1557,12 @@ AlphaProof 用自己找到的证明重新训练自身权重（1 阶），各轮�
   <sub>1987-05 · Diploma thesis, TU Munich 1987</sub>
 <!-- END:theory -->
 
+</details>
+
 ## 综述与立场论文
+
+<details>
+<summary><strong>查看参考论文</strong></summary>
 
 <!-- BEGIN:surveys -->
 - ★ [Auditing the Product, Not the Recursion: The Evaluation Evidence Behind Recursive Self-Improvement Claims](https://arxiv.org/abs/2610.27610)<br>
@@ -1614,9 +1675,14 @@ AlphaProof 用自己找到的证明重新训练自身权重（1 阶），各轮�
   <sub>2025-01 · arXiv</sub>
 <!-- END:surveys -->
 
+</details>
+
 ## 前身工作
 
 按我们的标准不构成持续改进循环、但上述大量工作以之为基础的思想和系统。
+
+<details>
+<summary><strong>查看前身工作论文</strong></summary>
 
 <!-- BEGIN:precursors -->
 - ★ **AlphaGeometry**: [Solving olympiad geometry without human demonstrations](https://www.nature.com/articles/s41586-023-06747-5) · [代码](https://github.com/google-deepmind/alphageometry) · [博客](https://deepmind.google/blog/alphageometry-an-olympiad-level-ai-system-for-geometry/)<br>
@@ -1720,12 +1786,15 @@ AlphaProof 用自己找到的证明重新训练自身权重（1 阶），各轮�
   <sub>2007-06 · PNAS 2007</sub>
 <!-- END:precursors -->
 
+</details>
+
 ## 机构与项目
 
 与面向科学的自我改进 AI 直接相关的实验室、企业、研究机构和公共项目，按类型分组。每条依据机构自己的发布，说明它开发、测量或资助了什么；注明"自行报告"的结果尚未经独立检验。这份名单并不完整，欢迎补充。
 
 <!-- BEGIN:orgs -->
-**前沿 AI 实验室**
+<details>
+<summary><strong>前沿 AI 实验室</strong></summary>
 
 - **[Anthropic](https://www.anthropic.com/science)**：在负责任扩展政策中把自动化 AI 研究列为能力阈值，并公开测量 Claude 已承担多少研究工作。到 2026 年 5 月，合并代码中超过 80% 由 Claude 编写；到 8 月，约四分之一的 AI 研究工作由 Claude 主导。科学方面的工作包括 Claude Science 研究工作台、供智能体操作仪器的 Model Hardware Standard、拥有自有实验室的生命科学研究组，以及向美国能源部 Genesis Mission 承诺的 1.5 亿美元。<br>
   <sub>[When AI builds itself](https://www.anthropic.com/institute/recursive-self-improvement) · [Illuminating the frontier](https://www.anthropic.com/institute/measuring-pace-of-ai-development) · [Model Hardware Standard](https://www.anthropic.com/news/model-hardware-standard-research-preview) · [RSP v3](https://www.anthropic.com/news/responsible-scaling-policy-v3)</sub>
@@ -1744,7 +1813,10 @@ AlphaProof 用自己找到的证明重新训练自身权重（1 阶），各轮�
 - **[百度](https://github.com/baidu-baige/LoongFlow)**：开发用于算法与代码发现的进化搜索智能体 FM Agent 和 LoongFlow，并于 2025 年 11 月发布号称可商用的自我演化智能体"伐谋"。<br>
   <sub>[FM Agent](https://arxiv.org/abs/2510.26144) · [LoongFlow](https://arxiv.org/abs/2512.24077)</sub>
 
-**企业与初创公司**
+</details>
+
+<details>
+<summary><strong>企业与初创公司</strong></summary>
 
 - **[Axiom Math](https://axiommath.ai)**：以 Lean 智能体集群的方式运行 AxiomProver。2026 年完成了有限单群分类定理的计算机检验证明（24 天内写出约 4300 万行 Lean，108 个里程碑由人设定），并形式化了整部 Stacks Project。<br>
   <sub>[The enormous theorem, formalized](https://axiommath.ai/research/the-enormous-theorem-formalized/) · [Putnam 2025 in Lean](https://reservoir.lean-lang.org/@AxiomMath/Putnam2025)</sub>
@@ -1770,7 +1842,10 @@ AlphaProof 用自己找到的证明重新训练自身权重（1 阶），各轮�
 - **[Radical AI](https://www.radical-ai.com/)**：运营自驱动材料实验室；2026 年，其设计的一种合金通过了 2500 °C 以上的独立火炬测试，其首个电子性质模型给出的六种材料在合成后全部达到目标。<br>
   <sub>[Six predictions, six validated materials](https://www.radical-ai.com/news/6-predictions-6-validated-materials-enabling-frontier-electronic-property-materials)</sub>
 
-**非营利与研究机构**
+</details>
+
+<details>
+<summary><strong>非营利与研究机构</strong></summary>
 
 - **[FutureHouse](https://www.futurehouse.org/research-announcements)**：建设 AI 科学家的非营利机构，成果包括 Robin（Nature，2026）、化学推理模型 ether0，以及 LAB-Bench 和 BixBench 两个基准。<br>
   <sub>[Robin](https://doi.org/10.1038/s41586-026-10652-y)</sub>
@@ -1790,7 +1865,10 @@ AlphaProof 用自己找到的证明重新训练自身权重（1 阶），各轮�
 - **[RAND](https://www.rand.org/pubs/perspectives/PEA5068-1.html)**：2026 年关于递归自我改进与自动化 AI 研究的报告认为，前沿实验室的大部分新代码已由 AI 生成，但尚无公开的系统能自行设定研究议程或设计后继者，并把内部科研智能体视为相当于内部人员级别的安全风险。
 - **[Renaissance Philanthropy 与 XTX Markets](https://www.renaissancephilanthropy.org/ai-for-math-fund)**：AI for Math Fund 在 2026 年扩充后达到 3150 万美元，资助用于数学研究的 AI 工具。
 
-**公共项目**
+</details>
+
+<details>
+<summary><strong>公共项目</strong></summary>
 
 - **[美国能源部 · Genesis Mission](https://www.energy.gov/genesis-mission)**：2025 年底启动，旨在把 AI 用于各国家实验室。满一年时已资助 369 家机构的 297 个项目，"实现 AI 驱动的自主实验室"是其国家挑战之一。Anthropic、Google 和 OpenAI 已对其作出承诺。<br>
   <sub>[自主实验室挑战](https://www.energy.gov/undersecretaryforscience/genesis-mission/achieving-ai-driven-autonomous-laboratories)</sub>
@@ -1802,6 +1880,8 @@ AlphaProof 用自己找到的证明重新训练自身权重（1 阶），各轮�
   <sub>[2026 年 11 月信函](https://www.gov.uk/government/publications/letter-to-prime-minister-andy-burnham-from-ai-security-institute-29-november-2026)</sub>
 - **[欧盟委员会 · RAISE](https://research-and-innovation.ec.europa.eu/strategy/strategy-research-and-innovation/our-digital-future/european-ai-science-strategy_en)**：欧洲 AI 科学战略（2025）与欧洲 AI 科学资源 RAISE：2026–27 年试点投入 1.07 亿欧元，并计划在 2027 年发布实验室自动化方向的资助。
 - **[中国国务院 · 人工智能+](https://www.gov.cn/zhengce/content/202508/content_7037861.htm)**：2025 年《关于深入实施"人工智能+"行动的意见》提出加快探索 AI 驱动的科研新范式。
+
+</details>
 <!-- END:orgs -->
 
 ## 会议与研讨会

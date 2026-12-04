@@ -256,8 +256,7 @@ def render_section(sec, entries, lang):
     for key, en, zh in THEMES[sec]:
         es = [e for e in items if e["theme"] == key]
         if es:
-            out.append(collapsible(en, group(es)) if lang == "en"
-                       else "### %s\n\n%s" % (zh, group(es)))
+            out.append(collapsible(en if lang == "en" else zh, group(es)))
     return "\n\n".join(out)
 
 
@@ -346,8 +345,7 @@ def render_orgs(orgs, lang):
                 line += "<br>\n  <sub>%s</sub>" % more
             lines.append(line)
         content = "\n".join(lines)
-        out.append(collapsible(en, content) if lang == "en"
-                   else "**%s**\n\n%s" % (zh, content))
+        out.append(collapsible(en if lang == "en" else zh, content))
     return "\n\n".join(out)
 
 
