@@ -6,5 +6,5 @@
 
 ## 2026
 
-- [**Likelihood Hacking** in Probabilistic Program Synthesis](https://arxiv.org/abs/2603.24126) · [code](https://github.com/youqad/ppl-synthesis-reward-hacking)<br>
+- **Likelihood hacking**: [Likelihood Hacking in Probabilistic Program Synthesis](https://arxiv.org/abs/2603.24126) · [code](https://github.com/youqad/ppl-synthesis-reward-hacking)<br>
   <sub>listed under [Failure modes](../../README.md#failure-modes-and-safety)</sub>

@@ -45,6 +45,8 @@ The figures are drawn from the fonts in [`scripts/fonts`](scripts/fonts) (Bodoni
 
 Surveys use `focus` instead of the tags; precursors use `why`; benchmarks use `measures`, `verifier` and `rounds: true|false`; theory entries (arguments, growth models, forecasts and measurements of AI-driven research speed) use `key_result` for the claim or the measured quantity; risks use `key_result` for the documented incident. The `_zh` variant of any text field is optional.
 
+The three longest sections are divided by topic, so their entries also need a `theme`: `math`, `programs`, `ml` or `science` in `l2`; `rounds`, `science` or `ml` in `benchmarks`; `hacking`, `claims`, `drift` or `control` in `risks`. `landmark: true` marks a paper that opened or redirected a line of work. Landmarks are listed first in their section and shown with ★; we keep them to a few per section.
+
 ## How we tag
 
 We try to apply the annotations consistently across the list. When in doubt, choose the more conservative value and explain the choice in the pull request.
@@ -91,7 +93,7 @@ The evidence annotation concerns the improvement a paper claims, not the overall
 ## Style
 
 - Use exact titles, as on arXiv or the publisher's page, and the month of the first public version as the date.
-- Keep `key_result` under about 20 words, concrete, with numbers where possible.
+- Write `key_result` as one complete sentence of at most about 35 words: what the system did, then the main result with its numbers. Gloss or avoid benchmark names that readers outside the subfield would not know.
 - Link only the official code repository, and only project pages and blog posts by the authors or their institution.
 - One entry per work. For a journal version of an arXiv paper, keep the arXiv link and give the journal in `venue`. Write venues as `ICML 2026`, `NeurIPS 2025 D&B`, `ICLR 2025 Workshop (name)` or `Nature 2026`, so the paper is filed under the right venue and year. A paper listed in two sections must have the same venue in both.
 

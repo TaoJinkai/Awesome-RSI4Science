@@ -6,5 +6,5 @@
 
 ## 2027
 
-- [**AUTOEMBED**: Can Coding Agents Train Text Embedding Models?](https://arxiv.org/abs/2612.01133) · [code](https://github.com/embeddings-benchmark/autoembed)<br>
+- **AutoEmbed**: [Can Coding Agents Train Text Embedding Models?](https://arxiv.org/abs/2612.01133) · [code](https://github.com/embeddings-benchmark/autoembed)<br>
   <sub>listed under [Benchmarks](../../README.md#benchmarks)</sub>

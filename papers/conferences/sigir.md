@@ -6,5 +6,5 @@
 
 ## 2026
 
-- [**RankEvolve**: Automating the Discovery of Retrieval Algorithms via LLM-Driven Evolution](https://arxiv.org/abs/2602.16932) · [code](https://github.com/fangchenli/ranking-evolved)<br>
+- **RankEvolve**: [Automating the Discovery of Retrieval Algorithms via LLM-Driven Evolution](https://arxiv.org/abs/2602.16932) · [code](https://github.com/fangchenli/ranking-evolved)<br>
   <sub>listed under [L2 Execution](../../README.md#l2-executable-and-simulated-loops)</sub>

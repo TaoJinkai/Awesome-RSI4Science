@@ -6,7 +6,7 @@
 
 ## 2023
 
-- [**MizAR 60** for Mizar 50](https://arxiv.org/abs/2303.06686) · [code](https://github.com/ai4reason/ATP_Proofs)<br>
+- **MizAR 60**: [MizAR 60 for Mizar 50](https://arxiv.org/abs/2303.06686) · [code](https://github.com/ai4reason/ATP_Proofs)<br>
   <sub>listed under [L1 Proof](../../README.md#l1-formally-verified-loops)</sub>
 
 ## 2022

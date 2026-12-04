@@ -10,18 +10,18 @@
   <sub>listed under [Theory and forecasts](../../README.md#theory-forecasts-and-measurement)</sub>
 - [Evolvable AI: Threats of a new major transition in evolution](https://doi.org/10.1073/pnas.2527700123)<br>
   <sub>listed under [Surveys](../../README.md#surveys-and-position-papers)</sub>
-- [**Many AI Analysts**, One Dataset: Navigating the Agentic Data Science Multiverse](https://arxiv.org/abs/2602.18710) · [code](https://github.com/amazon-science/agentic-forking-path)<br>
+- **Many AI Analysts**: [Many AI Analysts, One Dataset: Navigating the Agentic Data Science Multiverse](https://arxiv.org/abs/2602.18710) · [code](https://github.com/amazon-science/agentic-forking-path)<br>
   <sub>listed under [Failure modes](../../README.md#failure-modes-and-safety)</sub>
 - **Qian et al. 2026**: [The Rise of Large Language Models and the Direction and Impact of US Federal Research Funding](https://arxiv.org/abs/2601.15485)<br>
   <sub>listed under [Theory and forecasts](../../README.md#theory-forecasts-and-measurement)</sub>
 - **AlphaEvolve-Math**: [Mathematical exploration and discovery at scale](https://arxiv.org/abs/2511.02864) · [code](https://github.com/google-deepmind/alphaevolve_repository_of_problems) · [project](https://google-deepmind.github.io/alphaevolve_repository_of_problems/) · [blog](https://terrytao.wordpress.com/2025/11/05/mathematical-exploration-and-discovery-at-scale/)<br>
   <sub>listed under [L2 Execution](../../README.md#l2-executable-and-simulated-loops)</sub>
-- **Hidden Pitfalls**: [The More You Automate, the Less You See: Hidden Pitfalls of AI Scientist Systems](https://arxiv.org/abs/2509.08713)<br>
+- ★ **Hidden Pitfalls**: [The More You Automate, the Less You See: Hidden Pitfalls of AI Scientist Systems](https://arxiv.org/abs/2509.08713)<br>
   <sub>listed under [Failure modes](../../README.md#failure-modes-and-safety)</sub>
 
 ## 2025
 
-- [Automating the Practice of Science: Opportunities, Challenges, and Implications](https://arxiv.org/abs/2409.05890)<br>
+- ★ [Automating the Practice of Science: Opportunities, Challenges, and Implications](https://arxiv.org/abs/2409.05890)<br>
   <sub>listed under [Surveys](../../README.md#surveys-and-position-papers)</sub>
 
 ## 2023

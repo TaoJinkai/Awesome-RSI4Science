@@ -36,6 +36,22 @@ LOOPS = ["open", "partial", "closed"]
 DOMAINS = ["Math", "CS/ML", "Physics", "Chem", "Bio", "Materials", "Medicine", "Earth", "General"]
 EVIDENCE = ["green", "yellow", "audit"]
 
+# sub-sections of the longest sections, in display order: key, English, Chinese
+THEMES = {
+    "l2": [("math", "Mathematical discovery", "数学发现"),
+           ("programs", "Program and algorithm search", "程序与算法搜索"),
+           ("ml", "Machine-learning research", "机器学习研究"),
+           ("science", "Natural sciences and data analysis", "自然科学与数据分析")],
+    "benchmarks": [("rounds", "Improvement across rounds", "跨轮次的改进"),
+                   ("science", "Scientific discovery", "科学发现"),
+                   ("ml", "Machine learning and algorithms", "机器学习与算法")],
+    "risks": [("hacking", "Reward hacking and evaluator gaming", "奖励作弊与评估器博弈"),
+              ("claims", "Overstated gains and research integrity", "被高估的收益与科研诚信"),
+              ("drift", "Drift in self-modifying systems", "自我修改系统的漂移"),
+              ("control", "Sabotage, control and laboratory policies", "破坏、控制与实验室政策")],
+}
+LANDMARK = "★"
+
 REQUIRED = {
     "system": ["name", "title", "date", "paper", "section", "order", "improves", "verifier",
                "loop", "domain", "evidence", "key_result"],
@@ -58,7 +74,7 @@ T = {
         "focus": "Focus", "why": "Why it matters", "benchmark": "Benchmark", "measures": "Measures",
         "graded": "Graded by", "rounds": "Across rounds", "documents": "What it documents",
         "work": "Work", "yes": "yes", "no": "–", "code": "code", "project": "project", "blog": "blog",
-        "order_n": "Order %d", "improves_is": "Improves: %s", "verifier_is": "Verifier: %s", "loop_is": "Loop: %s",
+        "order_n": "Order %d (%s)", "improves_is": "Improves: %s", "verifier_is": "Verifier: %s", "loop_is": "Loop: %s",
         "evidence_is": "Evidence %s", "graded_is": "Graded by %s", "rounds_is": "Across rounds: %s", "no_word": "no",
         "open_slot": "_No entries yet. Suggestions are welcome._",
     },
@@ -68,7 +84,7 @@ T = {
         "focus": "主题", "why": "意义", "benchmark": "基准", "measures": "测量内容",
         "graded": "评判方式", "rounds": "跨轮次", "documents": "记录的问题",
         "work": "工作", "yes": "是", "no": "–", "code": "代码", "project": "主页", "blog": "博客",
-        "order_n": "%d 阶", "improves_is": "改进：%s", "verifier_is": "验证器：%s", "loop_is": "%s",
+        "order_n": "%d 阶（%s）", "improves_is": "改进：%s", "verifier_is": "验证器：%s", "loop_is": "%s",
         "evidence_is": "证据 %s", "graded_is": "评判：%s", "rounds_is": "跨轮次：%s", "no_word": "否",
         "open_slot": "_暂无条目，欢迎补充。_",
     },
@@ -128,6 +144,13 @@ def validate(entries):
             for v in as_list(e.get(field)):
                 if v not in allowed:
                     fail("%s: %s value %r not in %s" % (where, field, v, allowed))
+        keys = [k for k, _, _ in THEMES.get(sec, [])]
+        if keys and e.get("theme") not in keys:
+            fail("%s: section %s needs a theme, one of %s; got %r" % (where, sec, keys, e.get("theme")))
+        if not keys and e.get("theme"):
+            fail("%s: section %s has no themes; remove 'theme'" % (where, sec))
+        if e.get("landmark") not in (None, True, False):
+            fail("%s: landmark must be true or false" % where)
         if kind == "system":
             if e["order"] not in ORDERS:
                 fail("%s: order must be 0, 1 or 2" % where)
@@ -164,13 +187,19 @@ def sentence(s):
 
 
 def headline(e):
-    """The linked title, with the system's short name in bold."""
+    """The linked title, after the system's short name in bold.
+
+    A title that begins with the name ("AlphaEvolve: A coding agent ...") is not
+    repeated: the link carries only the rest of it.
+    """
     title, name = plain(e["title"]), plain(e["name"])
+    mark = LANDMARK + " " if e.get("landmark") else ""
     if e["section"] == "surveys":
-        return "[%s](%s)" % (title, e["paper"])
-    if title.lower().startswith(name.lower()):
-        return "[**%s**%s](%s)" % (title[: len(name)], title[len(name):], e["paper"])
-    return "**%s**: [%s](%s)" % (name, title, e["paper"])
+        return "%s[%s](%s)" % (mark, title, e["paper"])
+    if title.lower() == name.lower():
+        return "%s[**%s**](%s)" % (mark, title, e["paper"])
+    rest = re.match(re.escape(name) + r"\s*[:—–-]\s*(\S.*)$", title, re.I)
+    return "%s**%s**: [%s](%s)" % (mark, name, rest.group(1) if rest else title, e["paper"])
 
 
 def links(e, lang):
@@ -202,39 +231,68 @@ def by_date(entries):
 
 
 def render_section(sec, entries, lang):
-    """A section of the list: one bullet per paper, newest first."""
-    t = T[lang]
-    items = by_date([e for e in entries if e["section"] == sec])
+    """A section of the list, split into themes where it has them.
+
+    Landmark papers come first in each group; the rest are newest first.
+    """
+    items = [e for e in entries if e["section"] == sec]
     if not items:
-        return t["open_slot"]
+        return T[lang]["open_slot"]
+
+    def group(es):
+        es = by_date(es)
+        return "\n".join(render_entry(sec, e, lang) for e in
+                         [e for e in es if e.get("landmark")] + [e for e in es if not e.get("landmark")])
+
+    if sec not in THEMES:
+        return group(items)
     out = []
-    for e in items:
-        facts = [e["date"], plain(e["venue"])]
-        if sec in SYSTEM_SECTIONS:
-            note = sentence(loc(e, "key_result", lang))
-            facts += [t["order_n"] % e["order"], t["improves_is"] % tags(e["improves"], lang, IMPROVES_ZH)]
-            if sec == "meta":
-                facts.append(t["verifier_is"] % " ".join(as_list(e["verifier"])))
-            facts += [t["loop_is"] % LOOP_WORD[lang][e["loop"]], tags(e["domain"], lang, DOMAIN_ZH),
-                      t["evidence_is"] % EVIDENCE_MARK[e["evidence"]]]
-        elif sec == "surveys":
-            focus, gist = sentence(loc(e, "focus", lang)), sentence(loc(e, "key_result", lang))
-            if focus:  # Chinese is not set in italics
-                note = ("*%s* %s" if lang == "en" else "主题：%s%s") % (focus, gist)
-            else:
-                note = gist
-        elif sec == "precursors":
-            note = sentence(loc(e, "why", lang))
-        elif sec == "benchmarks":
-            note = sentence(loc(e, "measures", lang))
-            facts += [t["graded_is"] % " ".join(as_list(e["verifier"])),
-                      t["rounds_is"] % (t["yes"] if e.get("rounds") else t["no_word"])]
-        elif sec in ("risks", "theory"):
-            note = sentence(loc(e, "key_result", lang))
+    for key, en, zh in THEMES[sec]:
+        es = [e for e in items if e["theme"] == key]
+        if es:
+            out.append("### %s\n\n%s" % (en if lang == "en" else zh, group(es)))
+    return "\n\n".join(out)
+
+
+def render_entry(sec, e, lang):
+    """One entry: linked title, a sentence on the result, small-print facts."""
+    t = T[lang]
+    facts = [e["date"], plain(e["venue"])]
+    if sec in SYSTEM_SECTIONS:
+        note = sentence(loc(e, "key_result", lang))
+        facts += [t["order_n"] % (e["order"], ONAME[lang][e["order"]]),
+                  t["improves_is"] % tags(e["improves"], lang, IMPROVES_ZH)]
+        if sec == "meta":
+            facts.append(t["verifier_is"] % " ".join(as_list(e["verifier"])))
+        facts += [t["loop_is"] % LOOP_WORD[lang][e["loop"]], tags(e["domain"], lang, DOMAIN_ZH),
+                  t["evidence_is"] % EVIDENCE_MARK[e["evidence"]]]
+    elif sec == "surveys":
+        focus, gist = sentence(loc(e, "focus", lang)), sentence(loc(e, "key_result", lang))
+        if focus:  # Chinese is not set in italics
+            note = ("*%s* %s" if lang == "en" else "主题：%s%s") % (focus, gist)
         else:
-            raise ValueError(sec)
-        out.append(item(e, lang, note, facts))
-    return "\n".join(out)
+            note = gist
+    elif sec == "precursors":
+        note = sentence(loc(e, "why", lang))
+    elif sec == "benchmarks":
+        note = sentence(loc(e, "measures", lang))
+        facts += [t["graded_is"] % " ".join(as_list(e["verifier"])),
+                  t["rounds_is"] % (t["yes"] if e.get("rounds") else t["no_word"])]
+    elif sec in ("risks", "theory"):
+        note = sentence(loc(e, "key_result", lang))
+    else:
+        raise ValueError(sec)
+    return item(e, lang, note, facts)
+
+
+EXAMPLE = ("l1", "AlphaProof")  # the entry shown under "Scope and annotation"
+
+
+def render_example(entries, lang):
+    e = [e for e in entries if (e["section"], e["name"]) == EXAMPLE]
+    if not e:
+        fail("the example entry %s is missing from %s" % (EXAMPLE, DATA.name))
+    return render_entry(EXAMPLE[0], e[0], lang)
 
 
 # --------------------------------------------------------------------------- organizations
@@ -1098,6 +1156,7 @@ def main():
         doc = replace_block(doc, "insights", render_insights(entries, lang), path)
         doc = replace_block(doc, "badge", render_badge(entries, lang), path)
         doc = replace_block(doc, "orgs", render_orgs(orgs, lang), path)
+        doc = replace_block(doc, "example", render_example(entries, lang), path)
         outputs[path] = doc
     outputs.update(render_papers(entries))
     suffix = {"en": "", "zh": "-zh"}

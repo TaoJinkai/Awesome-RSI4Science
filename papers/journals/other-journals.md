@@ -15,12 +15,12 @@
   <sub>SIGIR Forum · listed under [Failure modes](../../README.md#failure-modes-and-safety)</sub>
 - **k-agents**: [Automating quantum computing laboratory experiments with an agent-based AI framework](https://doi.org/10.1016/j.patter.2025.101372) · [blog](https://www.physics.ox.ac.uk/news/developing-ai-agents-self-driving-quantum-laboratories)<br>
   <sub>Patterns · listed under [L3 Experiment](../../README.md#l3-laboratory-loops)</sub>
-- [**ORGANA**: A robotic assistant for automated chemistry experimentation and characterization](https://doi.org/10.1016/j.matt.2024.10.015) · [code](https://github.com/ac-rad/organa) · [project](https://ac-rad.github.io/organa/)<br>
+- **ORGANA**: [A robotic assistant for automated chemistry experimentation and characterization](https://doi.org/10.1016/j.matt.2024.10.015) · [code](https://github.com/ac-rad/organa) · [project](https://ac-rad.github.io/organa/)<br>
   <sub>Matter · listed under [Precursors](../../README.md#precursors)</sub>
 
 ## 2020
 
-- **Bloom et al. 2020**: [Are Ideas Getting Harder to Find?](https://doi.org/10.1257/aer.20180338)<br>
+- ★ **Bloom et al. 2020**: [Are Ideas Getting Harder to Find?](https://doi.org/10.1257/aer.20180338)<br>
   <sub>American Economic Review · listed under [Theory and forecasts](../../README.md#theory-forecasts-and-measurement)</sub>
 
 ## 2017
@@ -40,5 +40,5 @@
 
 ## 1965
 
-- **Good 1965**: [Speculations Concerning the First Ultraintelligent Machine](https://doi.org/10.1016/S0065-2458(08)60418-0)<br>
+- ★ **Good 1965**: [Speculations Concerning the First Ultraintelligent Machine](https://doi.org/10.1016/S0065-2458(08)60418-0)<br>
   <sub>Advances in Computers · listed under [Theory and forecasts](../../README.md#theory-forecasts-and-measurement)</sub>

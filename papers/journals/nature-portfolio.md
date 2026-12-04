@@ -13,7 +13,7 @@
 
 - **Autonomous enzyme engineering**: [A generalized platform for artificial intelligence-powered autonomous enzyme engineering](https://doi.org/10.1038/s41467-025-61209-y) · [blog](https://news.illinois.edu/self-driving-lab-ai-and-automated-biology-combine-to-improve-enzymes/)<br>
   <sub>Nature Communications · listed under [L3 Experiment](../../README.md#l3-laboratory-loops)</sub>
-- [**CRISPR-GPT** for agentic automation of gene-editing experiments](https://doi.org/10.1038/s41551-025-01463-z) · [blog](https://med.stanford.edu/news/all-news/2025/09/ai-crispr-gene-therapy.html)<br>
+- **CRISPR-GPT**: [CRISPR-GPT for agentic automation of gene-editing experiments](https://doi.org/10.1038/s41551-025-01463-z) · [blog](https://med.stanford.edu/news/all-news/2025/09/ai-crispr-gene-therapy.html)<br>
   <sub>Nature Biomedical Engineering · listed under [Precursors](../../README.md#precursors)</sub>
 
 ## 2024
@@ -25,7 +25,7 @@
 
 ## 2023
 
-- [**BacterAI** maps microbial metabolism without prior knowledge](https://doi.org/10.1038/s41564-023-01376-0) · [code](https://github.com/jensenlab/BacterAI)<br>
+- **BacterAI**: [BacterAI maps microbial metabolism without prior knowledge](https://doi.org/10.1038/s41564-023-01376-0) · [code](https://github.com/jensenlab/BacterAI)<br>
   <sub>Nature Microbiology · listed under [L3 Experiment](../../README.md#l3-laboratory-loops)</sub>
-- [**AlphaFlow**: autonomous discovery and optimization of multi-step chemistry using a self-driven fluidic lab guided by reinforcement learning](https://doi.org/10.1038/s41467-023-37139-y) · [code](https://github.com/AbolhasaniLab/AlphaFlow) · [blog](https://news.ncsu.edu/2023/03/alphaflow-speeds-chemical-discovery/)<br>
+- **AlphaFlow**: [autonomous discovery and optimization of multi-step chemistry using a self-driven fluidic lab guided by reinforcement learning](https://doi.org/10.1038/s41467-023-37139-y) · [code](https://github.com/AbolhasaniLab/AlphaFlow) · [blog](https://news.ncsu.edu/2023/03/alphaflow-speeds-chemical-discovery/)<br>
   <sub>Nature Communications · listed under [L3 Experiment](../../README.md#l3-laboratory-loops)</sub>

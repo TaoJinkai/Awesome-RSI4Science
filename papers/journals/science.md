@@ -16,5 +16,5 @@
 
 ## 2009
 
-- **Adam**: [The Automation of Science](https://doi.org/10.1126/science.1165620) · [blog](https://www.aber.ac.uk/en/news/archive/2009/april/title-77781-en.html)<br>
+- ★ **Adam**: [The Automation of Science](https://doi.org/10.1126/science.1165620) · [blog](https://www.aber.ac.uk/en/news/archive/2009/april/title-77781-en.html)<br>
   <sub>listed under [L3 Experiment](../../README.md#l3-laboratory-loops)</sub>

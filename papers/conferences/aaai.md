@@ -6,7 +6,7 @@
 
 ## 2027
 
-- [**ResearchClawBench**: A Benchmark for End-to-End Autonomous Scientific Research](https://arxiv.org/abs/2606.07591) · [code](https://github.com/InternScience/ResearchClawBench)<br>
+- **ResearchClawBench**: [A Benchmark for End-to-End Autonomous Scientific Research](https://arxiv.org/abs/2606.07591) · [code](https://github.com/InternScience/ResearchClawBench)<br>
   <sub>listed under [Benchmarks](../../README.md#benchmarks)</sub>
 
 ## 2025
