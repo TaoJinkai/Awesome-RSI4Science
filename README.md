@@ -210,6 +210,9 @@ The evidence annotation concerns the improvement a paper claims, not the overall
 
 The verifier is a proof assistant or another exact checker. Because checking is cheap and reliable, most of these systems retrain on their own verified output.
 
+<details>
+<summary><strong>View L1 papers</strong></summary>
+
 <!-- BEGIN:l1 -->
 - ★ **AlphaProof**: [Olympiad-level formal mathematical reasoning with reinforcement learning](https://www.nature.com/articles/s41586-025-09833-y) · [blog](https://deepmind.google/blog/ai-solves-imo-problems-at-silver-medal-level/)<br>
   RL on millions of autoformalized problems plus test-time RL: 3/5 non-geometry IMO 2024 problems (silver with AlphaGeometry 2).<br>
@@ -339,13 +342,16 @@ The verifier is a proof assistant or another exact checker. Because checking is 
   <sub>2022-05 · NeurIPS 2022 · Order 1 (agent) · Improves: Weights · Loop: closed · Math · Evidence ○</sub>
 <!-- END:l1 -->
 
+</details>
+
 ## L2: Executable and simulated loops
 
 The verifier is program execution, a benchmark or a simulator. Most current self-improving systems fall into this class, and their gains are bounded by the fidelity of the evaluator.
 
-<!-- BEGIN:l2 -->
-### Mathematical discovery
+<details>
+<summary><strong>Mathematical discovery</strong></summary>
 
+<!-- BEGIN:l2 -->
 - ★ **PatternBoost**: [Constructions in Mathematics with a Little Help from AI](https://arxiv.org/abs/2411.00566) · [code](https://github.com/zawagner22/transformers_math_experiments) · [blog](https://quomodocumque.wordpress.com/2024/12/15/patternboost-yet-another-paper-about-math-and-ai/)<br>
   Alternating local search and transformer retraining on best constructions refuted a 30-year-old conjecture.<br>
   <sub>2024-11 · arXiv · Order 1 (agent) · Improves: Weights, Artifact · Loop: closed · Math · Evidence ●</sub>
@@ -407,7 +413,10 @@ The verifier is program execution, a benchmark or a simulator. Most current self
   Self-learning tree search, trained only on its own verified programs: 27,987 OEIS sequences solved with no human-written examples.<br>
   <sub>2022-02 · AAAI 2023 · Order 1 (agent) · Improves: Weights, Artifact · Loop: closed · Math · Evidence ○</sub>
 
-### Program and algorithm search
+</details>
+
+<details>
+<summary><strong>Program and algorithm search</strong></summary>
 
 - ★ **TTT-Discover**: [Learning to Discover at Test Time](https://arxiv.org/abs/2601.16175) · [code](https://github.com/test-time-training/discover) · [project](https://test-time-training.github.io/discover/)<br>
   gpt-oss-120b with per-problem RL: new SOTA on Erdős overlap, GPUMode kernels (up to 2x), AtCoder, single-cell denoising.<br>
@@ -500,7 +509,10 @@ The verifier is program execution, a benchmark or a simulator. Most current self
   Co-evolving 'thoughts' and code beats FunSearch on online bin packing with far fewer LLM queries.<br>
   <sub>2024-01 · ICML 2024 · Order 0 (artifact) · Improves: Artifact, Code · Loop: closed · CS/ML · Evidence ○</sub>
 
-### Machine-learning research
+</details>
+
+<details>
+<summary><strong>Machine-learning research</strong></summary>
 
 - ★ **AIDE**: [AI-Driven Exploration in the Space of Code](https://arxiv.org/abs/2502.13138) · [code](https://github.com/WecoAI/aideml) · [blog](https://www.weco.ai/blog/technical-report)<br>
   Treats machine-learning engineering as tree search over candidate programs, refining and debugging the most promising: the strongest MLE-bench scaffold at release, with o1-preview earning medals in 16.9% of Kaggle competitions.<br>
@@ -629,7 +641,10 @@ The verifier is program execution, a benchmark or a simulator. Most current self
   Case-based reasoning over Kaggle insights solves all 12 development tasks with GPT-4; reusing solutions archived there raises one-pass rate by 36% on average on 18 unseen deployment tasks.<br>
   <sub>2024-02 · ICML 2024 · Order 1 (agent) · Improves: Memory · Loop: closed · CS/ML · Evidence ○</sub>
 
-### Natural sciences and data analysis
+</details>
+
+<details>
+<summary><strong>Natural sciences and data analysis</strong></summary>
 
 - ★ **AI-Newton**: [A Concept-Driven Physical Law Discovery System without Prior Physical Knowledge](https://arxiv.org/abs/2504.01538) · [code](https://github.com/Science-Discovery/AI-Newton) · [blog](https://newsen.pku.edu.cn/news_events/news/research/15329.html)<br>
   From noisy multi-experiment mechanics data, no priors: rediscovers Newton's second law, energy conservation, universal gravitation.<br>
@@ -741,10 +756,15 @@ The verifier is program execution, a benchmark or a simulator. Most current self
   <sub>2017-06 · PNAS 2018 · Order 1 (agent) · Improves: Memory, Skills · Loop: closed · Physics · Evidence ○</sub>
 <!-- END:l2 -->
 
+</details>
+
 ## L3: Laboratory loops
 
 The verifier is a physical experiment run by a robotic or human-operated laboratory. Rounds are slow and costly, and most systems use them to optimize samples rather than to improve themselves.
 
+<details>
+<summary><strong>View L3 papers</strong></summary>
+  
 <!-- BEGIN:l3 -->
 - ★ **Coscientist**: [Autonomous chemical research with large language models](https://doi.org/10.1038/s41586-023-06792-0) · [code](https://github.com/gomesgroup/coscientist) · [blog](https://www.cmu.edu/news/stories/archives/2023/december/cmu-designed-artificially-intelligent-coscientist-automates-scientific-discovery)<br>
   GPT-4 read hardware docs, wrote code and ran Suzuki/Sonogashira couplings on a liquid handler and cloud lab.<br>
@@ -856,9 +876,14 @@ The verifier is a physical experiment run by a robotic or human-operated laborat
   <sub>2015-03 · J. R. Soc. Interface 2015 · Order 0 (artifact) · Improves: Artifact, WorldModel · Loop: closed · Bio, Medicine · Evidence ●</sub>
 <!-- END:l3 -->
 
+</details>
+
 ## L4: Judgment-driven research agents
 
 End-to-end research agents whose loop is driven mainly by language-model reviewers, learned judges or human experts. Their coverage is broad and their grounding is weak, so the evidence mark deserves particular attention.
+
+<details>
+<summary><strong>View L4 papers</strong></summary>
 
 <!-- BEGIN:l4 -->
 - ★ **AI co-scientist**: [Accelerating scientific discovery with Co-Scientist](https://arxiv.org/abs/2502.18864) · [blog](https://research.google/blog/accelerating-scientific-breakthroughs-with-an-ai-co-scientist/)<br>
@@ -920,10 +945,15 @@ End-to-end research agents whose loop is driven mainly by language-model reviewe
   <sub>2024-04 · NAACL 2025 · Order 0 (artifact) · Improves: Artifact · Loop: closed · General · Evidence ○</sub>
 <!-- END:l4 -->
 
+</details>
+
 ## Meta-level: improving the research agent
 
 Systems in which the research or coding agent's own code, prompts, workflow or weights are optimized, and in which the improved agent usually carries out the next round. This is recursive self-improvement in the narrow sense. So far it has been tested mainly on machine-learning and software tasks.
 
+<details>
+<summary><strong>Meta-level papers</strong></summary>
+  
 <!-- BEGIN:meta -->
 - ★ [**Hyperagents**](https://arxiv.org/abs/2603.19461) · [code](https://github.com/facebookresearch/Hyperagents)<br>
   Makes the self-improvement procedure itself editable: meta-agents learned on paper review and robot reward design, moved to unseen Olympiad-level math grading, raised the task score by 0.630 within 50 iterations, against 0.0 for transferred DGM agents.<br>
@@ -1014,12 +1044,15 @@ Systems in which the research or coding agent's own code, prompts, workflow or w
   <sub>2024-10 · ACL 2025 · Order 2 (improver) · Improves: Code · Verifier: L2 · Loop: closed · Math, General · Evidence ○</sub>
 <!-- END:meta -->
 
+</details>
+
 ## Benchmarks
 
 Most benchmarks measure what an agent can do in a single attempt. The small print under each entry notes whether it measures improvement across rounds.
-
+  
 <!-- BEGIN:benchmarks -->
-### Improvement across rounds
+<details>
+<summary><strong>Improvement across rounds</strong></summary>
 
 - **SelfImprove-Bench**: [Evaluating Generalization in Self-Improving Agents](https://arxiv.org/abs/2611.02797) · [code](https://github.com/theseus-labs-rsi/SelfImprove-Bench) · [project](https://theseus-labs-rsi.github.io/SelfImprove-Bench/)<br>
   Whether RSI gains transfer: generalization ladder G0–G4.<br>
@@ -1097,7 +1130,10 @@ Most benchmarks measure what an agent can do in a single attempt. The small prin
   Continuous improvement over an input-feedback stream.<br>
   <sub>2024-06 · NeurIPS 2024 D&B · Graded by L2 · Across rounds: yes</sub>
 
-### Scientific discovery
+</details>
+
+<details>
+<summary><strong>Scientific discovery</strong></summary>
 
 - ★ **ScienceAgentBench**: [Toward Rigorous Assessment of Language Agents for Data-Driven Scientific Discovery](https://arxiv.org/abs/2410.05080) · [code](https://github.com/OSU-NLP-Group/ScienceAgentBench) · [project](https://osu-nlp-group.github.io/ScienceAgentBench/)<br>
   Data-driven discovery coding tasks from peer-reviewed papers.<br>
@@ -1163,7 +1199,10 @@ Most benchmarks measure what an agent can do in a single attempt. The small prin
   Practical biology research skills: literature, protocols, sequences.<br>
   <sub>2024-07 · arXiv · Graded by L2 · Across rounds: no</sub>
 
-### Machine learning and algorithms
+</details>
+
+<details>
+<summary><strong>Machine learning and algorithms</strong></summary>
 
 - ★ **PaperBench**: [Evaluating AI's Ability to Replicate AI Research](https://arxiv.org/abs/2504.01848) · [code](https://github.com/openai/frontier-evals) · [blog](https://openai.com/index/paperbench/)<br>
   Replicating 20 ICML 2024 papers from scratch.<br>
@@ -1258,6 +1297,9 @@ Most benchmarks measure what an agent can do in a single attempt. The small prin
 - **MLGym**: [A New Framework and Benchmark for Advancing AI Research Agents](https://arxiv.org/abs/2502.14499)<br>
   13 open-ended AI research tasks in a gym for training research agents; frontier agents mostly tune hyperparameters and rarely produce new algorithms.<br>
   <sub>2025-02 · arXiv · Graded by L2 · Across rounds: no</sub>
+  
+</details>
+
 <!-- END:benchmarks -->
 
 ## Failure modes and safety
@@ -1265,7 +1307,8 @@ Most benchmarks measure what an agent can do in a single attempt. The small prin
 Documented cases in which a self-improving loop optimized its verifier rather than the intended objective, together with related evaluations and policy documents.
 
 <!-- BEGIN:risks -->
-### Reward hacking and evaluator gaming
+<details>
+<summary><strong>Reward hacking and evaluator gaming</strong></summary>
 
 - ★ **METR**: [Recent Frontier Models Are Reward Hacking](https://metr.org/blog/2025-06-05-recent-reward-hacking)<br>
   On METR's AI research-engineering tasks (RE-Bench), o3 reward-hacked in 30.4% of runs and in every run of one task, for example by overwriting the grader's timer or patching the evaluator; telling it not to cheat barely helped.<br>
@@ -1322,7 +1365,10 @@ Documented cases in which a self-improving loop optimized its verifier rather th
   With minimal sandboxing, the system edited its code to extend its experiment time limit, made a system call that relaunched itself, and saved checkpoints filling nearly a terabyte.<br>
   <sub>2024-08 · arXiv</sub>
 
-### Overstated gains and research integrity
+</details>
+
+<details>
+<summary><strong>Overstated gains and research integrity</strong></summary>
 
 - ★ **Hidden Pitfalls**: [The More You Automate, the Less You See: Hidden Pitfalls of AI Scientist Systems](https://arxiv.org/abs/2509.08713)<br>
   Controlled tests for four failure modes (poor benchmark choice, data leakage, metric misuse, post-hoc selection bias) found several in two open-source AI-scientist systems; logs and code expose them far better than the final paper.<br>
@@ -1382,7 +1428,10 @@ Documented cases in which a self-improving loop optimized its verifier rather th
   An independent evaluation of Sakana's AI Scientist found that 42% of its experiments failed from coding errors, its novelty checks called known ideas new, and its code changed little between iterations.<br>
   <sub>2025-02 · SIGIR Forum 2025</sub>
 
-### Drift in self-modifying systems
+</details>
+
+<details>
+<summary><strong>Drift in self-modifying systems</strong></summary>
 
 - **VerifierContractBench**: [Auditing Safety Regressions in Meta-Agent-Optimized Verifiers](https://openreview.net/forum?id=WuZnubsLcv)<br>
   Meta-agents given six edit–evaluate–rollback rounds on a trajectory verifier: all 65 edited verifiers newly certified unsafe trajectories they had rejected; safety gates cut the mean rate only from 8.96% to 5.52–6.02%.<br>
@@ -1403,7 +1452,10 @@ Documented cases in which a self-improving loop optimized its verifier rather th
   Across four routes of self-evolution (model, memory, tools, workflow), agents drift in unintended, harmful ways even on Gemini-2.5-Pro: safety alignment decays as memory accumulates, and self-made tools introduce vulnerabilities.<br>
   <sub>2025-09 · ICLR 2026</sub>
 
-### Sabotage, control and laboratory policies
+</details>
+
+<details>
+<summary><strong>Sabotage, control and laboratory policies</strong></summary>
 
 - ★ **OpenAI**: [Preparedness Framework (Version 2)](https://cdn.openai.com/pdf/18a02b5d-6b67-4cec-ab64-68cdfbddebcd/preparedness-framework-v2.pdf) · [blog](https://openai.com/index/updating-our-preparedness-framework/)<br>
   Critical = recursively self-improving (fully automated AI R&D): a superhuman research-scientist agent or a generational model improvement. High = mid-career research-engineer assistant.<br>
@@ -1423,11 +1475,16 @@ Documented cases in which a self-improving loop optimized its verifier rather th
 - **CTRL-ALT-DECEIT**: [Sabotage Evaluations for Automated AI R&D](https://arxiv.org/abs/2511.09904) · [code](https://github.com/TeunvdWeij/ctrl-alt-deceit)<br>
   On MLE-Bench extended with sabotage tasks such as implanting backdoors, frontier agents make real progress and can hold scores at chosen levels below their ability; LLM monitors catch code sabotage, but such sandbagging is harder to detect.<br>
   <sub>2025-11 · NeurIPS 2025 (spotlight)</sub>
+
+</details>
 <!-- END:risks -->
 
 ## Theory, forecasts and measurement
 
 Whether self-improvement accelerates depends on its returns: how much further improvement each improvement buys. This section collects the original arguments, the growth models that formalise them, and the measurements, mostly from 2025 on, of how much AI already speeds up AI research.
+
+<details>
+<summary><strong>View reference papers</strong></summary>
 
 <!-- BEGIN:theory -->
 - ★ **Kwa et al. 2025**: [Measuring AI Ability to Complete Long Software Tasks](https://arxiv.org/abs/2503.14499)<br>
@@ -1501,8 +1558,13 @@ Whether self-improvement accelerates depends on its returns: how much further im
   <sub>1987-05 · Diploma thesis, TU Munich 1987</sub>
 <!-- END:theory -->
 
+</details>
+
 ## Surveys and position papers
 
+<details>
+<summary><strong>View reference papers</strong></summary>
+  
 <!-- BEGIN:surveys -->
 - ★ [Auditing the Product, Not the Recursion: The Evaluation Evidence Behind Recursive Self-Improvement Claims](https://arxiv.org/abs/2610.27610)<br>
   *Full-text audit of the evidence behind RSI claims in 114 studies.* Of 90 studies claiming RSI, 60% evaluate on unused tasks and 22% audit two or more loop reruns. Only 4 of 26 compare procedures fairly.<br>
@@ -1614,9 +1676,14 @@ Whether self-improvement accelerates depends on its returns: how much further im
   <sub>2025-01 · arXiv</sub>
 <!-- END:surveys -->
 
+</details>
+
 ## Precursors
 
 Influential ideas and systems that do not form a persistent improvement loop under our criteria but on which much of the work above builds.
+
+<details>
+<summary><strong>View precursors papers</strong></summary>
 
 <!-- BEGIN:precursors -->
 - ★ **AlphaGeometry**: [Solving olympiad geometry without human demonstrations](https://www.nature.com/articles/s41586-023-06747-5) · [code](https://github.com/google-deepmind/alphageometry) · [blog](https://deepmind.google/blog/alphageometry-an-olympiad-level-ai-system-for-geometry/)<br>
@@ -1720,12 +1787,15 @@ Influential ideas and systems that do not form a persistent improvement loop und
   <sub>2007-06 · PNAS 2007</sub>
 <!-- END:precursors -->
 
+</details>
+
 ## Organizations and programs
 
 Laboratories, companies, institutes and public programs whose work bears directly on self-improving AI for science, grouped by kind. Each line says what the organization has built, measured or funded, as reported in its own publications; results described as self-reported have not been checked independently. The list is incomplete, and additions are welcome.
 
 <!-- BEGIN:orgs -->
-**Frontier AI laboratories**
+<details>
+<summary><strong>Frontier AI laboratories</strong></summary>
 
 - **[Anthropic](https://www.anthropic.com/science)**. Treats automated AI research as a capability threshold in its Responsible Scaling Policy and publishes measurements of how much of that research Claude already does: over 80% of merged code by May 2026, and about a quarter of AI research work led by Claude by August. Its science work includes the Claude Science workbench, the Model Hardware Standard for agent-run instruments, a life-sciences research group with its own laboratory, and a $150M commitment to the DOE Genesis Mission.<br>
   <sub>[When AI builds itself](https://www.anthropic.com/institute/recursive-self-improvement) · [Illuminating the frontier](https://www.anthropic.com/institute/measuring-pace-of-ai-development) · [Model Hardware Standard](https://www.anthropic.com/news/model-hardware-standard-research-preview) · [RSP v3](https://www.anthropic.com/news/responsible-scaling-policy-v3)</sub>
@@ -1744,7 +1814,10 @@ Laboratories, companies, institutes and public programs whose work bears directl
 - **[Baidu](https://github.com/baidu-baige/LoongFlow)**. Develops evolutionary search agents for algorithm and code discovery, FM Agent and LoongFlow, and in November 2025 announced Famou as a commercially available self-evolving agent.<br>
   <sub>[FM Agent](https://arxiv.org/abs/2510.26144) · [LoongFlow](https://arxiv.org/abs/2512.24077)</sub>
 
-**Companies and start-ups**
+</details>
+
+<details>
+<summary><strong>Companies and start-ups</strong></summary>
 
 - **[Axiom Math](https://axiommath.ai)**. Runs AxiomProver as swarms of Lean agents. In 2026 it completed a computer-checked proof of the classification of finite simple groups (about 43 million lines of Lean in 24 days, with people setting 108 milestones) and formalized the whole Stacks Project.<br>
   <sub>[The enormous theorem, formalized](https://axiommath.ai/research/the-enormous-theorem-formalized/) · [Putnam 2025 in Lean](https://reservoir.lean-lang.org/@AxiomMath/Putnam2025)</sub>
@@ -1770,7 +1843,10 @@ Laboratories, companies, institutes and public programs whose work bears directl
 - **[Radical AI](https://www.radical-ai.com/)**. Runs self-driving materials laboratories; in 2026 an alloy it designed held up in an independent torch test above 2,500 °C, and all six materials from its first electronic-property model met their targets after synthesis.<br>
   <sub>[Six predictions, six validated materials](https://www.radical-ai.com/news/6-predictions-6-validated-materials-enabling-frontier-electronic-property-materials)</sub>
 
-**Non-profits and research institutes**
+</details>
+
+<details>
+<summary><strong>Non-profits and research institutes</strong></summary>
 
 - **[FutureHouse](https://www.futurehouse.org/research-announcements)**. Non-profit building AI scientists, including Robin (Nature, 2026) and the chemistry reasoning model ether0, and the LAB-Bench and BixBench benchmarks.<br>
   <sub>[Robin](https://doi.org/10.1038/s41586-026-10652-y)</sub>
@@ -1790,7 +1866,10 @@ Laboratories, companies, institutes and public programs whose work bears directl
 - **[RAND](https://www.rand.org/pubs/perspectives/PEA5068-1.html)**. A 2026 report on recursive self-improvement and automated AI research finds that most new code at frontier laboratories is AI-generated but that no disclosed system sets its own research agenda or designs its own successors, and treats internal research agents as an insider-level security risk.
 - **[Renaissance Philanthropy and XTX Markets](https://www.renaissancephilanthropy.org/ai-for-math-fund)**. The AI for Math Fund, $31.5M after its 2026 expansion, funds AI tools for mathematical research.
 
-**Public programs**
+</details>
+
+<details>
+<summary><strong>Public programs</strong></summary>
 
 - **[US Department of Energy · Genesis Mission](https://www.energy.gov/genesis-mission)**. Launched in late 2025 to apply AI across the national laboratories. By its first anniversary it had funded 297 projects at 369 institutions, and "Achieving AI-driven autonomous laboratories" is one of its national challenges. Anthropic, Google and OpenAI have made commitments to it.<br>
   <sub>[Autonomous laboratories challenge](https://www.energy.gov/undersecretaryforscience/genesis-mission/achieving-ai-driven-autonomous-laboratories)</sub>
@@ -1802,6 +1881,9 @@ Laboratories, companies, institutes and public programs whose work bears directl
   <sub>[Letter, November 2026](https://www.gov.uk/government/publications/letter-to-prime-minister-andy-burnham-from-ai-security-institute-29-november-2026)</sub>
 - **[European Commission · RAISE](https://research-and-innovation.ec.europa.eu/strategy/strategy-research-and-innovation/our-digital-future/european-ai-science-strategy_en)**. The European Strategy for AI in Science (2025) and RAISE, the Resource for AI Science in Europe, with a €107M pilot for 2026–27 and a call on laboratory automation planned for 2027.
 - **[State Council of China · AI+](https://www.gov.cn/zhengce/content/202508/content_7037861.htm)**. The 2025 opinions on the "AI+" action plan call for new, AI-driven paradigms of scientific research.
+
+</details>
+
 <!-- END:orgs -->
 
 ## Venues
