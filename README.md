@@ -348,10 +348,10 @@ The verifier is a proof assistant or another exact checker. Because checking is 
 
 The verifier is program execution, a benchmark or a simulator. Most current self-improving systems fall into this class, and their gains are bounded by the fidelity of the evaluator.
 
+<!-- BEGIN:l2 -->
 <details>
 <summary><strong>Mathematical discovery</strong></summary>
 
-<!-- BEGIN:l2 -->
 - ★ **PatternBoost**: [Constructions in Mathematics with a Little Help from AI](https://arxiv.org/abs/2411.00566) · [code](https://github.com/zawagner22/transformers_math_experiments) · [blog](https://quomodocumque.wordpress.com/2024/12/15/patternboost-yet-another-paper-about-math-and-ai/)<br>
   Alternating local search and transformer retraining on best constructions refuted a 30-year-old conjecture.<br>
   <sub>2024-11 · arXiv · Order 1 (agent) · Improves: Weights, Artifact · Loop: closed · Math · Evidence ●</sub>
@@ -754,9 +754,9 @@ The verifier is program execution, a benchmark or a simulator. Most current self
 - **Melnikov et al. 2018**: [Active learning machine learns to create new quantum experiments](https://arxiv.org/abs/1706.00868)<br>
   A projective-simulation agent placing optical elements in simulation learned (3,3,3) entangled-state setups only after first learning (3,3,2) ones, found many more useful setups than random search and rediscovered the parity sorter.<br>
   <sub>2017-06 · PNAS 2018 · Order 1 (agent) · Improves: Memory, Skills · Loop: closed · Physics · Evidence ○</sub>
-<!-- END:l2 -->
 
 </details>
+<!-- END:l2 -->
 
 ## L3: Laboratory loops
 
@@ -1297,9 +1297,8 @@ Most benchmarks measure what an agent can do in a single attempt. The small prin
 - **MLGym**: [A New Framework and Benchmark for Advancing AI Research Agents](https://arxiv.org/abs/2502.14499)<br>
   13 open-ended AI research tasks in a gym for training research agents; frontier agents mostly tune hyperparameters and rarely produce new algorithms.<br>
   <sub>2025-02 · arXiv · Graded by L2 · Across rounds: no</sub>
-  
-</details>
 
+</details>
 <!-- END:benchmarks -->
 
 ## Failure modes and safety
@@ -1883,7 +1882,6 @@ Laboratories, companies, institutes and public programs whose work bears directl
 - **[State Council of China · AI+](https://www.gov.cn/zhengce/content/202508/content_7037861.htm)**. The 2025 opinions on the "AI+" action plan call for new, AI-driven paradigms of scientific research.
 
 </details>
-
 <!-- END:orgs -->
 
 ## Venues

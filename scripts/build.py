@@ -230,6 +230,12 @@ def by_date(entries):
     return sorted(entries, key=lambda e: (e["date"], e["name"].lower()), reverse=True)
 
 
+def collapsible(title, content):
+    """A collapsed group, with blank lines so GitHub renders its Markdown."""
+    return "<details>\n<summary><strong>%s</strong></summary>\n\n%s\n\n</details>" % (
+        html.escape(title), content)
+
+
 def render_section(sec, entries, lang):
     """A section of the list, split into themes where it has them.
 
@@ -250,7 +256,8 @@ def render_section(sec, entries, lang):
     for key, en, zh in THEMES[sec]:
         es = [e for e in items if e["theme"] == key]
         if es:
-            out.append("### %s\n\n%s" % (en if lang == "en" else zh, group(es)))
+            out.append(collapsible(en, group(es)) if lang == "en"
+                       else "### %s\n\n%s" % (zh, group(es)))
     return "\n\n".join(out)
 
 
@@ -329,7 +336,7 @@ def render_orgs(orgs, lang):
         members = [o for o in orgs if o["group"] == g]
         if not members:
             continue
-        out.append("**%s**\n" % (zh if lang == "zh" else en))
+        lines = []
         for o in members:
             head = "**[%s](%s)**" % (plain(loc(o, "org", lang)), o["home"])
             text = sentence(loc(o, "summary", lang))
@@ -337,9 +344,11 @@ def render_orgs(orgs, lang):
             more = " · ".join("[%s](%s)" % (plain(loc(l, "name", lang)), l["url"]) for l in o.get("links") or [])
             if more:
                 line += "<br>\n  <sub>%s</sub>" % more
-            out.append(line)
-        out.append("")
-    return "\n".join(out).rstrip()
+            lines.append(line)
+        content = "\n".join(lines)
+        out.append(collapsible(en, content) if lang == "en"
+                   else "**%s**\n\n%s" % (zh, content))
+    return "\n\n".join(out)
 
 
 # --------------------------------------------------------------------------- statistics
