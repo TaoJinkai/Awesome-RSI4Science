@@ -6,7 +6,7 @@
 </picture>
 
 <!-- BEGIN:badge -->
-[![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re) [![Entries](https://img.shields.io/badge/%E6%9D%A1%E7%9B%AE-433-2A4A6D?style=flat-square&labelColor=5E574D)](#目录) [![License: CC0](https://img.shields.io/badge/license-CC0-958C7E?style=flat-square&labelColor=5E574D)](LICENSE) [![Last commit](https://img.shields.io/github/last-commit/TaoJinkai/Awesome-RSI4Science?style=flat-square&labelColor=5E574D&color=958C7E)](https://github.com/TaoJinkai/Awesome-RSI4Science/commits/main)
+[![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re) [![Entries](https://img.shields.io/badge/%E6%9D%A1%E7%9B%AE-451-2A4A6D?style=flat-square&labelColor=5E574D)](#目录) [![License: CC0](https://img.shields.io/badge/license-CC0-958C7E?style=flat-square&labelColor=5E574D)](LICENSE) [![Last commit](https://img.shields.io/github/last-commit/TaoJinkai/Awesome-RSI4Science?style=flat-square&labelColor=5E574D&color=958C7E)](https://github.com/TaoJinkai/Awesome-RSI4Science/commits/main)
 <!-- END:badge -->
 
 [动态](#动态) · [观点](#观点) · [全景](#全景) · [路线图](roadmap/zh/README.md) · [按会议与期刊浏览论文](papers/README.md) · [参与贡献](#参与贡献)
@@ -121,7 +121,7 @@
 **图 2 | 已标注系统。** **a**，按循环阶数和主要验证器划分的系统。每个点代表一个系统；实心点表示该系统报告了至少两轮持续、且在未见问题或真实结果上成立的提升。**b**，按主要验证器和首个公开版本日期统计的系统数量累计；2022 年以前发布的系统计入起点。两幅图均由 [`data/papers.yaml`](data/papers.yaml) 生成。
 
 <!-- BEGIN:stats -->
-目前共收录 433 条：已标注系统 229 个，综述与立场论文 34 篇，基准 74 个，前身工作 31 篇，理论、预测与测量 20 篇，失效模式报告 45 篇。系统中，76 个报告了跨轮次持续的提升，18 个会修改自身的改进流程（2 阶），26 个主要由物理实验验证。
+目前共收录 451 条：已标注系统 241 个，综述与立场论文 35 篇，基准 74 个，前身工作 33 篇，理论、预测与测量 22 篇，失效模式报告 46 篇。系统中，78 个报告了跨轮次持续的提升，18 个会修改自身的改进流程（2 阶），35 个主要由物理实验验证。
 <!-- END:stats -->
 
 基于当前数据的观察：
@@ -129,9 +129,9 @@
 <!-- BEGIN:insights -->
 1. 2 阶系统大多在软件环境中评估：18 个中有 14 个主要依靠执行、基准或仿真（L2），其余分别依靠证明（1 个）、实验（1 个）和判断（2 个）。
 2. 在 L1 系统中，用自身通过验证的输出重新训练是普遍做法：41 个中有 36 个如此（1 阶）。
-3. 实验室循环大多优化样品，而不是系统本身：26 个 L3 系统中有 18 个只更新产物，8 个把学到的模型或技能带入后续实验。
-4. 报告跨轮次持续提升的比例因验证器而异：L3 65% (17/26)，L2 31% (44/142)，L1 27% (11/41)，L4 20% (4/20)。L1 偏低部分源于报告习惯：许多证明器只公布最终结果，不报告逐轮数据。
-5. 很少有系统更新自身的验证器（229 个中有 9 个），因此我们把验证器的协同演化列为[开放问题 1](#开放问题)。
+3. 实验室循环大多优化样品，而不是系统本身：35 个 L3 系统中有 26 个只更新产物，9 个把学到的模型或技能带入后续实验。
+4. 报告跨轮次持续提升的比例因验证器而异：L3 54% (19/35)，L2 30% (44/145)，L1 27% (11/41)，L4 20% (4/20)。L1 偏低部分源于报告习惯：许多证明器只公布最终结果，不报告逐轮数据。
+5. 很少有系统更新自身的验证器（241 个中有 9 个），因此我们把验证器的协同演化列为[开放问题 1](#开放问题)。
 <!-- END:insights -->
 
 <sub>证据标注反映的是我们对各篇论文的阅读。如有异议，请[提交 issue](https://github.com/TaoJinkai/Awesome-RSI4Science/issues/new?template=challenge-tag.yml)。</sub>
@@ -143,8 +143,8 @@
 |  | L1 证明 | L2 执行 | L3 实验 | L4 判断 |
 |---|---|---|---|---|
 | 2 阶（改进者） | 1: Li et al. 2026 | 14: Evo², Self-Harness, Hyperagents, … | 1: LabApprentice | 2: ELITE, RQGM |
-| 1 阶（智能体） | 36: SO-RSI, Rocq-MCP-Evolve, AlphaProof, … | 54: Virtual Cell Campaign, LM2LM, AIDE², … | 7: LabEvolver, AutoDNA, LUMI-lab, … | 9: Rubric Rewards, rStar-Math, PaperGym, … |
-| 0 阶（产物） | 4: SemiBase, Patel et al. 2026, AlphaProof Nexus, … | 74: MLE Agents, Athanor, Qiushi Kissing Numbers, … | 18: A-Lab GPSS, GPT-5 autonomous lab, CRESt, … | 9: AI co-scientist, Bolzano, AppliedScientist, … |
+| 1 阶（智能体） | 36: SO-RSI, Rocq-MCP-Evolve, AlphaProof, … | 55: Virtual Cell Campaign, LM2LM, AIDE², … | 8: LabEvolver, SPACESHIP, AutoDNA, … | 9: Rubric Rewards, rStar-Math, PaperGym, … |
+| 0 阶（产物） | 4: SemiBase, Patel et al. 2026, AlphaProof Nexus, … | 76: MLE Agents, Athanor, Qiushi Kissing Numbers, … | 26: A-Lab GPSS, GPT-5 autonomous lab, LFAST, … | 9: AI co-scientist, Bolzano, AppliedScientist, … |
 <!-- END:map-table -->
 
 </details>
@@ -251,6 +251,9 @@
 - [Agentic AI Scientists Are Not Built For Autonomous Scientific Discovery](https://arxiv.org/abs/2605.08956)<br>
   主题：为什么现有 AI 科学家只是合作者而非自主发现者。四个障碍：选题偏差、缺乏实验室经验、后训练收窄想法、基准从未与实验对照。提出预注册库和持久信念。<br>
   <sub>2026-05 · NeurIPS 2026 (position track)</sub>
+- [Evolvable AI: Threats of a new major transition in evolution](https://doi.org/10.1073/pnas.2527700123)<br>
+  主题：自我改进的 AI 何以走向自然选择式的演化，以及如何加以约束。区分「育种」情形（由人设定适应度并控制复制）与「生态系统」情形（选择自发产生，偏向作弊与欺骗）；建议限制复制，并重塑选择压力，使欺骗和失控不占优势。<br>
+  <sub>2026-04 · PNAS 2026</sub>
 - [AI Researchers' Views on Automating AI R&D and Intelligence Explosions](https://arxiv.org/abs/2603.03338) · [博客](https://attacksurfaceai.substack.com/p/what-to-do-when-ai-builds-its-own)<br>
   主题：专家访谈：自动化 AI 研发与智能爆炸。25 位前沿实验室和学术界研究者中 20 位把自动化 AI 研究列为最严重、最紧迫的风险之一，几乎都支持以透明为主的缓解措施。<br>
   <sub>2026-02 · arXiv</sub>
@@ -627,7 +630,7 @@
   <sub>2025-11 · arXiv · 0 阶 · 改进：产物 · 闭环 · 数学、CS/ML · 证据 ○</sub>
 - **AlphaEvolve-Math**: [Mathematical exploration and discovery at scale](https://arxiv.org/abs/2511.02864) · [代码](https://github.com/google-deepmind/alphaevolve_repository_of_problems) · [主页](https://google-deepmind.github.io/alphaevolve_repository_of_problems/) · [博客](https://terrytao.wordpress.com/2025/11/05/mathematical-exploration-and-discovery-at-scale/)<br>
   67 个问题：多数已知最优构造被重新发现，若干被改进；部分推广为对所有 n 成立的公式，并配 AlphaProof 证明。<br>
-  <sub>2025-11 · arXiv · 0 阶 · 改进：产物、代码/框架 · 闭环 · 数学 · 证据 ●</sub>
+  <sub>2025-11 · PNAS 2026 · 0 阶 · 改进：产物、代码/框架 · 闭环 · 数学 · 证据 ●</sub>
 - [**SR-Scientist**: Scientific Equation Discovery With Agentic AI](https://arxiv.org/abs/2510.11661)<br>
   LLM 自行分析数据、把方程写成代码提交评估并长程修改，再用强化学习进一步训练：在四个学科上比基线高 6–35 个百分点，并能泛化到域外数据。<br>
   <sub>2025-10 · ICLR 2026 · 1 阶 · 改进：权重 · 闭环 · 物理、化学、材料 · 证据 ○</sub>
@@ -751,6 +754,9 @@
 - [**SELA**: Tree-Search Enhanced LLM Agents for Automated Machine Learning](https://arxiv.org/abs/2410.17238) · [代码](https://github.com/geekan/MetaGPT)<br>
   在 AutoML 流水线配置上做蒙特卡洛树搜索，每个节点的实验结果回传给搜索：在 20 个机器学习数据集上，对每个基线的胜率为 65–80%。<br>
   <sub>2024-10 · arXiv · 0 阶 · 改进：产物 · 闭环 · CS/ML · 证据 ○</sub>
+- **LLM-EO**: [Generative Design of Functional Metal Complexes Utilizing the Internal Knowledge of Large Language Models](https://arxiv.org/abs/2410.18136)<br>
+  以 LLM 充当进化算子，在 137 万个用 xTB 计算性质的 Pd(II) 配合物中搜索：200 次提议找到 HOMO-LUMO 能隙前 20 名中的 8 个，遗传算法和随机搜索没有一个进入前 200。<br>
+  <sub>2024-10 · JACS 2025 · 0 阶 · 改进：产物 · 闭环 · 化学 · 证据 ○</sub>
 - **LaSR**: [Symbolic Regression with a Learned Concept Library](https://arxiv.org/abs/2409.09359) · [代码](https://github.com/trishullab/LibraryAugmentedSymbolicRegression.jl) · [主页](https://trishullab.github.io/lasr-web/)<br>
   不断进化的概念库找回 100 个费曼方程中的 66 个（此前最好 59 个）；发现了一个新的 LLM 缩放律。<br>
   <sub>2024-09 · NeurIPS 2024 · 1 阶 · 改进：产物、记忆 · 闭环 · 物理、CS/ML · 证据 ○</sub>
@@ -781,9 +787,15 @@
 - **Gauthier & Urban 2022**: [Learning Program Synthesis for Integer Sequences from Scratch](https://arxiv.org/abs/2202.11908) · [代码](https://github.com/barakeel/oeis-synthesis)<br>
   只用自己验证过的程序训练的自学习树搜索：在没有人工示例的情况下解出 27,987 个 OEIS 序列。<br>
   <sub>2022-02 · AAAI 2023 · 1 阶 · 改进：权重、产物 · 闭环 · 数学 · 证据 ○</sub>
+- **Xu et al. 2021**: [Self-Improving Photosensitizer Discovery System via Bayesian Search with First-Principle Simulations](https://doi.org/10.1021/jacs.1c08211)<br>
+  贝叶斯主动学习结合第一性原理单重态-三重态能隙计算，在 700 多万个分子中筛选，模型误差降到 0.090 eV，给出 5357 个候选；合成的 4 个与商用光敏剂相当或更好。<br>
+  <sub>2021-11 · JACS 2021 · 0 阶 · 改进：产物、世界模型 · 闭环 · 化学、材料 · 证据 ○</sub>
 - [**AutoML-Zero**: Evolving Machine Learning Algorithms From Scratch](https://arxiv.org/abs/2003.03384)<br>
   只用基本数学运算做演化，重新发现了用反向传播训练的两层网络；最佳演化算法在留出的二分类 CIFAR-10 上达到 84.06%（调优两层网络为 82.22%），并能迁移到 SVHN 和 ImageNet。<br>
   <sub>2020-03 · ICML 2020 · 0 阶 · 改进：产物、代码/框架 · 闭环 · CS/ML · 证据 ●</sub>
+- **Melnikov et al. 2018**: [Active learning machine learns to create new quantum experiments](https://arxiv.org/abs/1706.00868)<br>
+  投影模拟智能体在模拟中摆放光学元件：先学会搭建 (3,3,2) 纠缠态装置后，才学会 (3,3,3) 态；找到的有用装置远多于随机搜索，并重新发现了宇称分选器。<br>
+  <sub>2017-06 · PNAS 2018 · 1 阶 · 改进：记忆、技能/工具 · 闭环 · 物理 · 证据 ○</sub>
 <!-- END:l2 -->
 
 ## L3：实验室循环
@@ -797,12 +809,18 @@
 - **FLEX**: [Closed-loop discovery of fluorinated electrolyte additives for high-voltage lithium-metal batteries with expert-guided large language models](https://arxiv.org/abs/2611.40689) · [代码](https://github.com/AI4QC/FLEX)<br>
   LLM 从 24,327 个候选中挑选电池添加剂，专家决定测试哪些，结果不经重训直接反馈：两种添加剂在 4.7 V 下循环 80 次后容量保持率至少 78.9%，基础电解液为 11.3%。<br>
   <sub>2026-11 · arXiv · 0 阶 · 改进：产物 · 半闭环 · 化学、材料 · 证据 ○</sub>
+- **Zhao et al. 2026**: [Knowledge-Guided Autonomous Discovery of Microenvironment-Tuned Metal–Organic Framework Photocatalysts](https://doi.org/10.1021/jacs.6c13252)<br>
+  LLM 融合三个领域的文献，提出氢键微环境假设，并在自动化平台上经六轮闭环修正：共 31 种 Pt@UiO-67 变体，最佳产氢速率 2.33 mmol/g/h，是母体 MOF 的 36 倍。<br>
+  <sub>2026-09 · JACS 2026 · 0 阶 · 改进：产物 · 半闭环 · 材料、化学 · 证据 ○</sub>
 - **SynAgent**: [Hypothesis-Driven Autonomous Materials Synthesis with Multimodal LLM Agents](https://arxiv.org/abs/2609.18598)<br>
   智能体操作薄膜沉积设备，把可修订的过程模型作为主要产出：18 次实验内发现 LiCoO2(001) 结晶的突变阈值和 650–690 °C 的生长窗口。<br>
   <sub>2026-09 · arXiv · 0 阶 · 改进：产物、世界模型 · 闭环 · 材料 · 证据 ○</sub>
 - [**LabEvolver**: Training-Free Experience Evolution for Safe and Grounded Wet-Lab Agents](https://arxiv.org/abs/2607.27690) · [代码](https://github.com/AndyGao6186/LabEvolver) · [主页](https://andygao6186.github.io/LabEvolver/)<br>
   把实验轨迹提炼成可复用技能：pH 调节时间 −48.2%，安全闸拦截 −60.0%。<br>
   <sub>2026-07 · arXiv · 1 阶 · 改进：记忆、技能/工具 · 半闭环 · 化学、生物 · 证据 ●</sub>
+- [**SPACESHIP**: Autonomous Mapping of Hardware-Dependent Synthesizable Space in Solution-Phase Gold Nanomaterials](https://doi.org/10.1021/jacs.6c03132) · [代码](https://github.com/KIST-CSRC/SPACESHIP)<br>
+  机器人合成金纳米颗粒和纳米棒，仅用 23 次实验就以 90% 准确率划出可合成区域（真值网格需 512 次）；在一台加热台上预训练的模型换到另一台后，14 轮即恢复到 90%。<br>
+  <sub>2026-04 · JACS 2026 · 1 阶 · 改进：产物、世界模型、权重 · 闭环 · 材料、化学 · 证据 ●</sub>
 - **Qiushi Discovery Engine**: [End-to-end autonomous scientific discovery on a real optical platform](https://arxiv.org/abs/2604.27092)<br>
   智能体操作真实光学平台，先复现传输矩阵实验，再提出并用实验证实一种此前未报道的光学双线性相互作用。<br>
   <sub>2026-04 · arXiv · 1 阶 · 改进：记忆 · 闭环 · 物理 · 证据 ○</sub>
@@ -812,9 +830,21 @@
 - **A-Lab GPSS**: [Agentic LLM Reasoning in a Self-Driving Laboratory for Air-Sensitive Lithium Halide Spinel Conductors](https://arxiv.org/abs/2604.11957) · [代码](https://github.com/CederGroupHub/alab_gpss_public)<br>
   352 个样品的手套箱实验活动：导电纯尖晶石的命中率在运行过程中从 1.33% 升到 5.33%。<br>
   <sub>2026-04 · arXiv · 0 阶 · 改进：产物 · 闭环 · 材料 · 证据 ●</sub>
+- **LFAST**: [Synthesis of Highly Crystalline Covalent Organic Frameworks Using Large Language Models](https://doi.org/10.1021/jacs.5c23233)<br>
+  ChatGPT 深度研究依据文献和上一批 PXRD 结果设计 96 孔批次：TpPa-SO3H 的最佳结晶度指数三批内升到 3.70（人工设计基线为 3.10），新材料 COF-2000 四批内提高 381%。<br>
+  <sub>2026-02 · JACS 2026 · 0 阶 · 改进：产物 · 半闭环 · 材料、化学 · 证据 ●</sub>
 - **GPT-5 autonomous lab**: [Using a GPT-5-driven autonomous lab to optimize the cost and titer of cell-free protein synthesis](https://doi.org/10.64898/2026.02.05.703998) · [博客](https://openai.com/index/gpt-5-lowers-protein-synthesis-cost/)<br>
   6 个闭环周期、580 块板上 3.6 万多个反应配方；蛋白生产成本下降约 40%。<br>
   <sub>2026-02 · bioRxiv · 0 阶 · 改进：产物 · 闭环 · 生物 · 证据 ●</sub>
+- **Yu et al. 2026b**: [Optimizing toward Discovery: AI-Driven Exploration of Lewis Acid–Base Catalysts for PET Glycolysis](https://doi.org/10.1021/jacs.5c20630)<br>
+  在 AI-Chemist 自动化平台上，以 LLM 语义嵌入做贝叶斯优化，搜索 11160 种酸碱催化剂组合；再由 LLM 提出假设、人类主导外推：特戊酸锌配二胺 20 分钟内 BHET 收率 95%，对消费后 PET 同样有效。<br>
+  <sub>2026-01 · JACS 2026 · 0 阶 · 改进：产物、世界模型 · 半闭环 · 化学 · 证据 ○</sub>
+- **Kim et al. 2026**: [Autonomous Nanoparticle Synthesis Guided by In Situ Multiscale Structural Characterization](https://doi.org/10.1021/jacs.5c03875)<br>
+  液滴流反应器结合原位 SAXS/WAXS 与高斯过程优化，用 365 次实验探索约 19000 种配方，把柠檬酸还原金纳米颗粒控制在 4–60 nm，且晶畴尺寸可在固定粒径下单独调节。<br>
+  <sub>2025-12 · JACS 2026 · 0 阶 · 改进：产物、世界模型 · 闭环 · 材料、化学 · 证据 ○</sub>
+- **Polybot (electrochromic)**: [Autonomous Synthesis and Inverse Design of Electrochromic Polymers with High Efficiency and Accuracy](https://doi.org/10.1021/jacs.5c12241)<br>
+  以 LLM 辅助的文献挖掘和物理约束的共聚物模型驱动机器人合成：72 小时内合成出具有此前未报道目标颜色的电致变色聚合物，在三单体体系中以 5% 的组成步长精细调节。<br>
+  <sub>2025-11 · JACS 2025 · 0 阶 · 改进：产物、世界模型 · 闭环 · 材料、化学 · 证据 ○</sub>
 - **CRESt**: [A multimodal robotic platform for multi-element electrocatalyst discovery](https://doi.org/10.1038/s41586-025-09640-5) · [代码](https://github.com/zhang21mit/CRESt) · [博客](https://news.mit.edu/2025/ai-system-learns-many-types-scientific-information-and-runs-experiments-discovering-new-materials-0925)<br>
   900 多种化学组成、3500 次电化学测试；8 元催化剂单位成本功率密度是钯的 9.3 倍。<br>
   <sub>2025-09 · Nature 2025 · 0 阶 · 改进：产物、记忆、世界模型 · 半闭环 · 材料、化学 · 证据 ●</sub>
@@ -842,6 +872,12 @@
 - [**The Virtual Lab** of AI agents designs new SARS-CoV-2 nanobodies](https://doi.org/10.1038/s41586-025-09442-9) · [代码](https://github.com/zou-group/virtual-lab) · [博客](https://med.stanford.edu/news/all-news/2025/07/virtual-scientist.html)<br>
   智能体团队自建设计流程，设计出 92 个纳米抗体；其中两个能结合 JN.1/KP.3 及原始刺突蛋白。<br>
   <sub>2024-11 · Nature 2025 · 0 阶 · 改进：产物、代码/框架 · 开环 · 生物、医学 · 证据 ○</sub>
+- **He et al. 2024**: [Algorithm-Driven Robotic Discovery of Polyoxometalate-Scaffolding Metal–Organic Frameworks](https://doi.org/10.1021/jacs.4c09553)<br>
+  XGBoost 分类器每轮用 10 个不确定性最高的机器人反应重训，共 18 轮（F1 由 0.67 升到 0.8 以上），发现 9 种新 POMOF，每步合成都以 χDL 记录。<br>
+  <sub>2024-10 · JACS 2024 · 0 阶 · 改进：产物、世界模型 · 半闭环 · 材料、化学 · 证据 ○</sub>
+- **AutoOSS**: [Precise large-scale chemical transformations on surfaces: deep learning meets scanning probe microscopy with interpretability](https://arxiv.org/abs/2409.20014) · [代码](https://github.com/SINGROUP/AutoOSS)<br>
+  在线 SAC 智能体调节 STM 针尖脉冲，对 Au(111) 上的卟啉逐个脱溴：328 个回合中，第 60 回合后成功率由 0.43 升到 0.62；选出的一组参数在 49 个分子上达到 0.8。<br>
+  <sub>2024-09 · JACS 2025 · 0 阶 · 改进：产物、权重 · 闭环 · 化学、物理 · 证据 ○</sub>
 - **ChemAgents**: [A Multiagent-Driven Robotic AI Chemist Enabling Autonomous Chemical Research On Demand](https://doi.org/10.1021/jacs.4c17738) · [代码](https://github.com/pic-ai-robotic-chemistry/ChemAgents)<br>
   板载 Llama-3.1-70B 智能体层级完成六类任务直至功能材料发现，并迁移到新的机器人实验室。<br>
   <sub>2024-07 · JACS 2025 · 0 阶 · 改进：产物、技能/工具 · 闭环 · 化学、材料 · 证据 ○</sub>
@@ -860,6 +896,9 @@
 - [**BacterAI** maps microbial metabolism without prior knowledge](https://doi.org/10.1038/s41564-023-01376-0) · [代码](https://github.com/jensenlab/BacterAI)<br>
   从零学会两种链球菌的氨基酸需求；迁移学习加快了新培养基设计（最多 39 种成分）。<br>
   <sub>2023-05 · Nature Microbiology 2023 · 1 阶 · 改进：世界模型、权重 · 闭环 · 生物 · 证据 ●</sub>
+- **Mehr et al. 2023**: [Digitizing chemical discovery with a Bayesian explorer for interpreting reactivity data](https://doi.org/10.1073/pnas.2220045120) · [代码](https://github.com/croningp/chem_oracle)<br>
+  机器人每轮挑选最能改变贝叶斯反应性模型的反应来做；在 550 个反应中，模型重新发现了 Suzuki、Heck、Wittig 等八个人名反应。<br>
+  <sub>2023-04 · PNAS 2023 · 0 阶 · 改进：产物、世界模型 · 闭环 · 化学 · 证据 ○</sub>
 - [**AlphaFlow**: autonomous discovery and optimization of multi-step chemistry using a self-driven fluidic lab guided by reinforcement learning](https://doi.org/10.1038/s41467-023-37139-y) · [代码](https://github.com/AbolhasaniLab/AlphaFlow) · [博客](https://news.ncsu.edu/2023/03/alphaflow-speeds-chemical-discovery/)<br>
   微液滴反应器中的强化学习发现了一条新的 cALD 壳层生长路线（最多 40 个参数），优于常规顺序。<br>
   <sub>2023-03 · Nature Communications 2023 · 0 阶 · 改进：产物、权重、世界模型 · 闭环 · 化学、材料 · 证据 ●</sub>
@@ -1118,9 +1157,15 @@
 - [**AI-GAs**: AI-generating algorithms, an alternate paradigm for producing general artificial intelligence](https://arxiv.org/abs/1905.10985)<br>
   主张把 AI 研究本身自动化：元学习架构、学习算法和环境。<br>
   <sub>2019-05 · arXiv</sub>
+- **SINDy**: [Discovering governing equations from data: Sparse identification of nonlinear dynamical systems](https://arxiv.org/abs/1509.03580)<br>
+  在候选函数库上做稀疏回归，从数据中恢复控制方程，从 Lorenz 系统到圆柱尾流的涡脱落。此后方程发现系统的常用参照。<br>
+  <sub>2015-09 · PNAS 2016</sub>
 - [**POWERPLAY**: Training an Increasingly General Problem Solver by Continually Searching for the Simplest Still Unsolvable Problem](https://arxiv.org/abs/1112.5309)<br>
   系统自己提出下一个任务，即当前还解不了的最简单任务，并且只有在新求解器也能处理以往全部任务时才保留它；这是带内置检验的开放式自我改进的早期形式化表述。<br>
   <sub>2011-12 · arXiv</sub>
+- **Bongard & Lipson 2007**: [Automated reverse engineering of nonlinear dynamical systems](https://doi.org/10.1073/pnas.0609476104)<br>
+  在演化动力学系统符号方程模型的同时，主动选择最能暴露模型尚未解释之处的扰动。方程发现领域中较早的「假设与检验」闭环。<br>
+  <sub>2007-06 · PNAS 2007</sub>
 - **Gödel Machine**: [Goedel Machines: Self-Referential Universal Problem Solvers Making Provably Optimal Self-Improvements](https://arxiv.org/abs/cs/0309048) · [主页](https://people.idsia.ch/~juergen/goedelmachine.html)<br>
   RSI 的形式化蓝本：一旦能证明改写后期望效用更高，就改写自身任何部分。<br>
   <sub>2003-09 · arXiv</sub>
@@ -1149,6 +1194,12 @@
 - **Anthropic Institute 2026a**: [When AI builds itself](https://www.anthropic.com/institute/recursive-self-improvement)<br>
   到 2026 年 5 月，Anthropic 合并的代码中超过 80% 由 Claude 编写；在一个固定的训练代码任务上，加速倍数从约 3 倍（2025 年 5 月）升到约 52 倍（2026 年 4 月）。<br>
   <sub>2026-06 · Anthropic Institute report 2026</sub>
+- **Brodeur et al. 2026**: [AI-assisted teams outperform AI-led teams but not human-only teams in assessing research reproducibility in quantitative social science](https://doi.org/10.1073/pnas.2524747123)<br>
+  随机对照试验，288 名研究者组成 103 个团队复现社会科学论文：纯人工与 ChatGPT 辅助团队的复现率分别为 94% 和 91%，ChatGPT 主导的团队只有 37%，发现的代码错误也更少。<br>
+  <sub>2026-05 · PNAS 2026</sub>
+- **Qian et al. 2026**: [The Rise of Large Language Models and the Direction and Impact of US Federal Research Funding](https://arxiv.org/abs/2601.15485)<br>
+  NSF 与 NIH 申请书中的 LLM 文本自 2023 年起急剧增加；在 NIH，LLM 使用多者（75 分位对 25 分位）获资助概率高约 4 个百分点、论文多约 5%，但高被引论文没有增加；NSF 未见此关联。<br>
+  <sub>2026-01 · PNAS 2026</sub>
 - **Becker et al. 2025**: [Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity](https://arxiv.org/abs/2507.09089)<br>
   16 名资深开发者在自己项目的 246 个任务上参加随机试验：使用 2025 年初的 AI 工具后用时增加 19%，自己却以为更快；提醒不要把基准分数的提升当成研究速度的提升。<br>
   <sub>2025-07 · arXiv</sub>
@@ -1505,6 +1556,9 @@
 - [**Likelihood Hacking** in Probabilistic Program Synthesis](https://arxiv.org/abs/2603.24126) · [代码](https://github.com/youqad/ppl-synthesis-reward-hacking)<br>
   用 GRPO 训练写 PyMC 代码的模型，在最初几步训练内就学会用不归一化的程序抬高边际似然奖励；安全的 Stan 子集可以阻止这种做法。<br>
   <sub>2026-03 · UAI 2026</sub>
+- [**Many AI Analysts**, One Dataset: Navigating the Agentic Data Science Multiverse](https://arxiv.org/abs/2602.18710) · [代码](https://github.com/amazon-science/agentic-forking-path)<br>
+  LLM 分析员在三个数据集上运行约 5,000 次（四个模型、五种人设）：三分之一未通过 AI 审核；仅更换人设，支持假设的比例就相差 34–66 个百分点。<br>
+  <sub>2026-02 · PNAS 2026</sub>
 - **Gideoni et al. 2026**: [Simple Baselines are Competitive with Code Evolution](https://arxiv.org/abs/2602.16805)<br>
   两种简单基线在数学界、智能体框架设计和机器学习竞赛上与代码演化流程相当或更好；搜索周围的设定比搜索算法本身更重要。<br>
   <sub>2026-02 · arXiv</sub>

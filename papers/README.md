@@ -2,7 +2,7 @@
 
 [Main list](../README.md) · [中文](../README_zh.md)
 
-All 430 papers in the list, each filed once by where it appeared. Workshop papers are filed under the host conference. Preprints are filed under arXiv by the year of their first version and move to their venue once published. Each entry links to the paper, and to its code, project page and blog post where these exist (201, 71 and 62 papers), and back to the section of the main list that discusses it.
+All 448 papers in the list, each filed once by where it appeared. Workshop papers are filed under the host conference. Preprints are filed under arXiv by the year of their first version and move to their venue once published. Each entry links to the paper, and to its code, project page and blog post where these exist (205, 71 and 62 papers), and back to the section of the main list that discusses it.
 
 本目录按发表的会议或期刊归档列表中的全部论文，每篇只出现一次；workshop 论文归入所属会议。预印本按首个版本的年份放在 arXiv 下，正式发表后移到对应会议或期刊。每条给出论文、代码、项目主页和博客链接，并链回主列表中的相应分区。
 
@@ -51,10 +51,10 @@ All 430 papers in the list, each filed once by where it appeared. Workshop paper
   <sub>2026: 1 · 2024: 1 · 2009: 1</sub>
 - [Cell](journals/cell.md) · 1 paper<br>
   <sub>2026: 1</sub>
-- [PNAS](journals/pnas.md) · 2 papers<br>
-  <sub>2026: 1 · 2025: 1</sub>
-- [JACS](journals/jacs.md) · 1 paper<br>
-  <sub>2025: 1</sub>
+- [PNAS](journals/pnas.md) · 11 papers<br>
+  <sub>2026: 6 · 2025: 1 · 2023: 1 · 2018: 1 · 2016: 1 · 2007: 1</sub>
+- [JACS](journals/jacs.md) · 11 papers<br>
+  <sub>2026: 5 · 2025: 4 · 2024: 1 · 2021: 1</sub>
 - [Nature Portfolio journals](journals/nature-portfolio.md) · 7 papers<br>
   <sub>2026: 1 · 2025: 2 · 2024: 2 · 2023: 2</sub>
 - [TMLR](journals/tmlr.md) · 6 papers<br>
@@ -67,7 +67,7 @@ Also tracked, with no papers in the list yet: AISTATS, AAMAS, ICCV, ECCV, CoRL, 
 ## Preprints
 
 - [2026](arxiv/2026.md) · 131 papers
-- [2025](arxiv/2025.md) · 70 papers
+- [2025](arxiv/2025.md) · 69 papers
 - [2024](arxiv/2024.md) · 7 papers
 - [2023](arxiv/2023.md) · 1 paper
 - [2022](arxiv/2022.md) · 1 paper
@@ -81,4 +81,4 @@ Also tracked, with no papers in the list yet: AISTATS, AAMAS, ICCV, ECCV, CoRL, 
 
 - [Reports and software](other.md) · 18 items
 
-<sub>197 published, 215 preprints, 18 other. Generated from [`data/papers.yaml`](../data/papers.yaml) by `scripts/build.py`; please edit the data file rather than these pages.</sub>
+<sub>216 published, 214 preprints, 18 other. Generated from [`data/papers.yaml`](../data/papers.yaml) by `scripts/build.py`; please edit the data file rather than these pages.</sub>

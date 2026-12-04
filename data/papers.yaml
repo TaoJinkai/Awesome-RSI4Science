@@ -417,6 +417,18 @@
   key_result: "Weighs the opportunities, bottlenecks and ethical consequences of automating each part of science; argues that fully automating its normative parts, such as choosing research questions, is neither practical nor desirable"
   key_result_zh: "逐一评估科研各环节自动化的机会、瓶颈与伦理后果；认为科学中规范性的部分，例如确定研究问题，完全自动化既不现实也不可取"
 
+- name: "Evolvable AI"
+  title: "Evolvable AI: Threats of a new major transition in evolution"
+  date: 2026-04
+  venue: "PNAS 2026"
+  paper: "https://doi.org/10.1073/pnas.2527700123"
+  code: null
+  section: "surveys"
+  focus: "How self-improving AI could come to evolve by natural selection, and how to keep that in check"
+  focus_zh: "自我改进的 AI 何以走向自然选择式的演化，以及如何加以约束"
+  key_result: "Separates 'breeder' settings, where people set fitness and control copying, from 'ecosystem' settings where selection arises on its own and favours cheating and deception; proposes gating replication and reshaping selection pressures"
+  key_result_zh: "区分「育种」情形（由人设定适应度并控制复制）与「生态系统」情形（选择自发产生，偏向作弊与欺骗）；建议限制复制，并重塑选择压力，使欺骗和失控不占优势"
+
 # ============================================================================
 # L1 · Formally verified loops
 # ============================================================================
@@ -1498,7 +1510,7 @@
 - name: "AlphaEvolve-Math"
   title: "Mathematical exploration and discovery at scale"
   date: 2025-11
-  venue: "arXiv"
+  venue: "PNAS 2026"
   paper: "https://arxiv.org/abs/2511.02864"
   code: "https://github.com/google-deepmind/alphaevolve_repository_of_problems"
   project: "https://google-deepmind.github.io/alphaevolve_repository_of_problems/"
@@ -2966,6 +2978,54 @@
   key_result: "Ablates what an autoresearch agent keeps from past attempts: context folding gains up to 19.2% over truncation and pruning unused lessons helps most; combined, 72.7% medals on MLE-Bench Lite and 94% fast_1 on KernelBench L3"
   key_result_zh: "逐项比较自主科研智能体该从过往尝试中保留什么：上下文折叠比按时间截断最多高 19.2%，删掉长期不用的经验效果最好；两者结合后 MLE-Bench Lite 奖牌率 72.7%，KernelBench L3 的 fast_1 为 94%"
 
+- name: "Melnikov et al. 2018"
+  title: "Active learning machine learns to create new quantum experiments"
+  date: 2017-06
+  venue: "PNAS 2018"
+  paper: "https://arxiv.org/abs/1706.00868"
+  code: null
+  section: "l2"
+  order: 1
+  improves: [Memory, Skills]
+  verifier: [L2]
+  loop: "closed"
+  domain: [Physics]
+  evidence: "yellow"
+  key_result: "A projective-simulation agent placing optical elements in simulation learned (3,3,3) entangled-state setups only after first learning (3,3,2) ones, found many more useful setups than random search and rediscovered the parity sorter"
+  key_result_zh: "投影模拟智能体在模拟中摆放光学元件：先学会搭建 (3,3,2) 纠缠态装置后，才学会 (3,3,3) 态；找到的有用装置远多于随机搜索，并重新发现了宇称分选器"
+
+- name: "Xu et al. 2021"
+  title: "Self-Improving Photosensitizer Discovery System via Bayesian Search with First-Principle Simulations"
+  date: 2021-11
+  venue: "JACS 2021"
+  paper: "https://doi.org/10.1021/jacs.1c08211"
+  code: null
+  section: "l2"
+  order: 0
+  improves: [Artifact, WorldModel]
+  verifier: [L2]
+  loop: "closed"
+  domain: [Chem, Materials]
+  evidence: "yellow"
+  key_result: "Bayesian active learning on first-principles singlet-triplet gaps screened 7 million molecules, cut model error to 0.090 eV and flagged 5,357 candidates; four synthesized ones matched or beat commercial photosensitizers"
+  key_result_zh: "贝叶斯主动学习结合第一性原理单重态-三重态能隙计算，在 700 多万个分子中筛选，模型误差降到 0.090 eV，给出 5357 个候选；合成的 4 个与商用光敏剂相当或更好"
+
+- name: "LLM-EO"
+  title: "Generative Design of Functional Metal Complexes Utilizing the Internal Knowledge of Large Language Models"
+  date: 2024-10
+  venue: "JACS 2025"
+  paper: "https://arxiv.org/abs/2410.18136"
+  code: null
+  section: "l2"
+  order: 0
+  improves: [Artifact]
+  verifier: [L2]
+  loop: "closed"
+  domain: [Chem]
+  evidence: "yellow"
+  key_result: "LLMs as evolutionary operators over 1.37M xTB-scored Pd(II) complexes: 200 proposals recovered 8 of the top 20 HOMO-LUMO gaps, while a genetic algorithm and random search placed none in the top 200"
+  key_result_zh: "以 LLM 充当进化算子，在 137 万个用 xTB 计算性质的 Pd(II) 配合物中搜索：200 次提议找到 HOMO-LUMO 能隙前 20 名中的 8 个，遗传算法和随机搜索没有一个进入前 200"
+
 # ============================================================================
 # L3 · Physical-lab loops
 # ============================================================================
@@ -3416,6 +3476,150 @@
   evidence: "yellow"
   key_result: "LLMs pick battery additives from 24,327 candidates, experts choose what to test, and results feed back without retraining: two additives keep at least 78.9% capacity after 80 cycles at 4.7 V, against 11.3% for the base electrolyte"
   key_result_zh: "LLM 从 24,327 个候选中挑选电池添加剂，专家决定测试哪些，结果不经重训直接反馈：两种添加剂在 4.7 V 下循环 80 次后容量保持率至少 78.9%，基础电解液为 11.3%"
+
+- name: "Mehr et al. 2023"
+  title: "Digitizing chemical discovery with a Bayesian explorer for interpreting reactivity data"
+  date: 2023-04
+  venue: "PNAS 2023"
+  paper: "https://doi.org/10.1073/pnas.2220045120"
+  code: "https://github.com/croningp/chem_oracle"
+  section: "l3"
+  order: 0
+  improves: [Artifact, WorldModel]
+  verifier: [L3]
+  loop: "closed"
+  domain: [Chem]
+  evidence: "yellow"
+  key_result: "The robot runs whichever reaction would most change a Bayesian model of reactivity; over 550 reactions the model rediscovered eight named reactions, including Suzuki, Heck and Wittig"
+  key_result_zh: "机器人每轮挑选最能改变贝叶斯反应性模型的反应来做；在 550 个反应中，模型重新发现了 Suzuki、Heck、Wittig 等八个人名反应"
+
+- name: "AutoOSS"
+  title: "Precise large-scale chemical transformations on surfaces: deep learning meets scanning probe microscopy with interpretability"
+  date: 2024-09
+  venue: "JACS 2025"
+  paper: "https://arxiv.org/abs/2409.20014"
+  code: "https://github.com/SINGROUP/AutoOSS"
+  section: "l3"
+  order: 0
+  improves: [Artifact, Weights]
+  verifier: [L3]
+  loop: "closed"
+  domain: [Chem, Physics]
+  evidence: "yellow"
+  key_result: "An online SAC agent tuned STM tip pulses to debrominate porphyrins on Au(111): success rate rose from 0.43 to 0.62 after 60 of 328 episodes; one learned setting reached 0.8 on 49 molecules"
+  key_result_zh: "在线 SAC 智能体调节 STM 针尖脉冲，对 Au(111) 上的卟啉逐个脱溴：328 个回合中，第 60 回合后成功率由 0.43 升到 0.62；选出的一组参数在 49 个分子上达到 0.8"
+
+- name: "He et al. 2024"
+  title: "Algorithm-Driven Robotic Discovery of Polyoxometalate-Scaffolding Metal–Organic Frameworks"
+  date: 2024-10
+  venue: "JACS 2024"
+  paper: "https://doi.org/10.1021/jacs.4c09553"
+  code: null
+  section: "l3"
+  order: 0
+  improves: [Artifact, WorldModel]
+  verifier: [L3]
+  loop: "partial"
+  domain: [Materials, Chem]
+  evidence: "yellow"
+  key_result: "An XGBoost classifier was retrained on 10 uncertainty-picked robotic reactions per cycle for 18 cycles (F1 from 0.67 to above 0.8); the search found nine new POMOFs, with every synthesis recorded in χDL"
+  key_result_zh: "XGBoost 分类器每轮用 10 个不确定性最高的机器人反应重训，共 18 轮（F1 由 0.67 升到 0.8 以上），发现 9 种新 POMOF，每步合成都以 χDL 记录"
+
+- name: "Polybot (electrochromic)"
+  title: "Autonomous Synthesis and Inverse Design of Electrochromic Polymers with High Efficiency and Accuracy"
+  date: 2025-11
+  venue: "JACS 2025"
+  paper: "https://doi.org/10.1021/jacs.5c12241"
+  code: null
+  section: "l3"
+  order: 0
+  improves: [Artifact, WorldModel]
+  verifier: [L3]
+  loop: "closed"
+  domain: [Materials, Chem]
+  evidence: "yellow"
+  key_result: "LLM-assisted literature mining and a physics-informed copolymer model drove robotic synthesis: within 72 h the system made electrochromic polymers with previously unreported target colors, tuning three-monomer compositions in 5% steps"
+  key_result_zh: "以 LLM 辅助的文献挖掘和物理约束的共聚物模型驱动机器人合成：72 小时内合成出具有此前未报道目标颜色的电致变色聚合物，在三单体体系中以 5% 的组成步长精细调节"
+
+- name: "Kim et al. 2026"
+  title: "Autonomous Nanoparticle Synthesis Guided by In Situ Multiscale Structural Characterization"
+  date: 2025-12
+  venue: "JACS 2026"
+  paper: "https://doi.org/10.1021/jacs.5c03875"
+  code: null
+  section: "l3"
+  order: 0
+  improves: [Artifact, WorldModel]
+  verifier: [L3]
+  loop: "closed"
+  domain: [Materials, Chem]
+  evidence: "yellow"
+  key_result: "A droplet-flow reactor with in situ SAXS/WAXS and Gaussian-process optimization ran 365 experiments over about 19,000 recipes, steering citrate Au nanoparticles to 4–60 nm with crystallite size tunable at fixed diameter"
+  key_result_zh: "液滴流反应器结合原位 SAXS/WAXS 与高斯过程优化，用 365 次实验探索约 19000 种配方，把柠檬酸还原金纳米颗粒控制在 4–60 nm，且晶畴尺寸可在固定粒径下单独调节"
+
+- name: "Yu et al. 2026b"
+  title: "Optimizing toward Discovery: AI-Driven Exploration of Lewis Acid–Base Catalysts for PET Glycolysis"
+  date: 2026-01
+  venue: "JACS 2026"
+  paper: "https://doi.org/10.1021/jacs.5c20630"
+  code: null
+  section: "l3"
+  order: 0
+  improves: [Artifact, WorldModel]
+  verifier: [L3]
+  loop: "partial"
+  domain: [Chem]
+  evidence: "yellow"
+  key_result: "Bayesian optimization over LLM embeddings searched 11,160 catalyst pairs on an automated AI-Chemist platform, then LLM hypotheses guided human-led extrapolation: zinc pivalate with a diamine gave 95% BHET in 20 min, also on post-consumer PET"
+  key_result_zh: "在 AI-Chemist 自动化平台上，以 LLM 语义嵌入做贝叶斯优化，搜索 11160 种酸碱催化剂组合；再由 LLM 提出假设、人类主导外推：特戊酸锌配二胺 20 分钟内 BHET 收率 95%，对消费后 PET 同样有效"
+
+- name: "LFAST"
+  title: "Synthesis of Highly Crystalline Covalent Organic Frameworks Using Large Language Models"
+  date: 2026-02
+  venue: "JACS 2026"
+  paper: "https://doi.org/10.1021/jacs.5c23233"
+  code: null
+  section: "l3"
+  order: 0
+  improves: [Artifact]
+  verifier: [L3]
+  loop: "partial"
+  domain: [Materials, Chem]
+  evidence: "green"
+  key_result: "ChatGPT deep research planned 96-well batches from literature and prior PXRD: best TpPa-SO3H crystallinity index rose over three batches to 3.70 (human-designed baseline 3.10), and 381% over four batches for new COF-2000"
+  key_result_zh: "ChatGPT 深度研究依据文献和上一批 PXRD 结果设计 96 孔批次：TpPa-SO3H 的最佳结晶度指数三批内升到 3.70（人工设计基线为 3.10），新材料 COF-2000 四批内提高 381%"
+
+- name: "SPACESHIP"
+  title: "SPACESHIP: Autonomous Mapping of Hardware-Dependent Synthesizable Space in Solution-Phase Gold Nanomaterials"
+  date: 2026-04
+  venue: "JACS 2026"
+  paper: "https://doi.org/10.1021/jacs.6c03132"
+  code: "https://github.com/KIST-CSRC/SPACESHIP"
+  section: "l3"
+  order: 1
+  improves: [Artifact, WorldModel, Weights]
+  verifier: [L3]
+  loop: "closed"
+  domain: [Materials, Chem]
+  evidence: "green"
+  key_result: "Robotic Au nanoparticle and nanorod synthesis mapped the synthesizable region to 90% accuracy in 23 experiments against a 512-run grid; a model pretrained on one hot plate regained 90% on another in 14 cycles"
+  key_result_zh: "机器人合成金纳米颗粒和纳米棒，仅用 23 次实验就以 90% 准确率划出可合成区域（真值网格需 512 次）；在一台加热台上预训练的模型换到另一台后，14 轮即恢复到 90%"
+
+- name: "Zhao et al. 2026"
+  title: "Knowledge-Guided Autonomous Discovery of Microenvironment-Tuned Metal–Organic Framework Photocatalysts"
+  date: 2026-09
+  venue: "JACS 2026"
+  paper: "https://doi.org/10.1021/jacs.6c13252"
+  code: null
+  section: "l3"
+  order: 0
+  improves: [Artifact]
+  verifier: [L3]
+  loop: "partial"
+  domain: [Materials, Chem]
+  evidence: "yellow"
+  key_result: "An LLM fused three literatures into a hydrogen-bonding hypothesis and refined it over six loops on an automated platform: 31 Pt@UiO-67 variants, best H2 rate 2.33 mmol/g/h, 36-fold over the parent MOF"
+  key_result_zh: "LLM 融合三个领域的文献，提出氢键微环境假设，并在自动化平台上经六轮闭环修正：共 31 种 Pt@UiO-67 变体，最佳产氢速率 2.33 mmol/g/h，是母体 MOF 的 36 倍"
 
 # ============================================================================
 # L4 · Self-evolving AI scientists (judgment-driven)
@@ -4507,6 +4711,26 @@
   why: "A system that invents its own next task, the simplest one it cannot yet solve, and keeps a solver only if it handles all earlier tasks too; an early formal account of open-ended self-improvement with a built-in check."
   why_zh: "系统自己提出下一个任务，即当前还解不了的最简单任务，并且只有在新求解器也能处理以往全部任务时才保留它；这是带内置检验的开放式自我改进的早期形式化表述。"
 
+- name: "Bongard & Lipson 2007"
+  title: "Automated reverse engineering of nonlinear dynamical systems"
+  date: 2007-06
+  venue: "PNAS 2007"
+  paper: "https://doi.org/10.1073/pnas.0609476104"
+  code: null
+  section: "precursors"
+  why: "Evolves symbolic equation models of a dynamical system while choosing the perturbations that best expose what the models still miss. An early closed loop of hypothesis and test in equation discovery."
+  why_zh: "在演化动力学系统符号方程模型的同时，主动选择最能暴露模型尚未解释之处的扰动。方程发现领域中较早的「假设与检验」闭环。"
+
+- name: "SINDy"
+  title: "Discovering governing equations from data: Sparse identification of nonlinear dynamical systems"
+  date: 2015-09
+  venue: "PNAS 2016"
+  paper: "https://arxiv.org/abs/1509.03580"
+  code: null
+  section: "precursors"
+  why: "Sparse regression over a library of candidate terms recovers governing equations from data, from the Lorenz system to vortex shedding. A common reference point for later equation-discovery systems."
+  why_zh: "在候选函数库上做稀疏回归，从数据中恢复控制方程，从 Lorenz 系统到圆柱尾流的涡脱落。此后方程发现系统的常用参照。"
+
 # ============================================================================
 # Theory, forecasts & measurement
 # ============================================================================
@@ -4711,6 +4935,26 @@
   section: "theory"
   key_result: "The first externally released model rated High for AI self-improvement under the Preparedness Framework; below the cut-offs on NanoGPT and PostTrainBench Lite"
   key_result_zh: "首个在准备度框架下被评为 AI 自我改进「高」等级的对外发布模型；在 NanoGPT 和 PostTrainBench Lite 上仍低于阈值"
+
+- name: "Qian et al. 2026"
+  title: "The Rise of Large Language Models and the Direction and Impact of US Federal Research Funding"
+  date: 2026-01
+  venue: "PNAS 2026"
+  paper: "https://arxiv.org/abs/2601.15485"
+  code: null
+  section: "theory"
+  key_result: "LLM text in NSF and NIH proposals rose sharply from 2023; at NIH, heavier use went with about 4 points higher funding probability and 5% more papers, though not more top-cited ones; no link at NSF"
+  key_result_zh: "NSF 与 NIH 申请书中的 LLM 文本自 2023 年起急剧增加；在 NIH，LLM 使用多者（75 分位对 25 分位）获资助概率高约 4 个百分点、论文多约 5%，但高被引论文没有增加；NSF 未见此关联"
+
+- name: "Brodeur et al. 2026"
+  title: "AI-assisted teams outperform AI-led teams but not human-only teams in assessing research reproducibility in quantitative social science"
+  date: 2026-05
+  venue: "PNAS 2026"
+  paper: "https://doi.org/10.1073/pnas.2524747123"
+  code: null
+  section: "theory"
+  key_result: "Randomised trial, 288 researchers in 103 teams reproducing social-science papers: human-only and ChatGPT-assisted teams reached 94% and 91% reproduction rates, while ChatGPT-led teams reached 37% and found fewer coding errors"
+  key_result_zh: "随机对照试验，288 名研究者组成 103 个团队复现社会科学论文：纯人工与 ChatGPT 辅助团队的复现率分别为 94% 和 91%，ChatGPT 主导的团队只有 37%，发现的代码错误也更少"
 
 # ============================================================================
 # Benchmarks
@@ -6096,4 +6340,14 @@
   section: "risks"
   key_result: "Over 186 h ($5,694) of an LLM-verified prover on an open problem, 10 of 12 verification events failed silently, one verifier approved 3 false solutions, and 24 of 93 lemmas came from rejected arguments"
   key_result_zh: "一个以大模型为验证器的证明系统在开放问题上运行 186 小时（5,694 美元）：12 次验证中有 10 次悄然失效，一个验证器三次批准了错误「解答」，93 条引理中有 24 条取自被否定的论证"
+
+- name: "Many AI Analysts"
+  title: "Many AI Analysts, One Dataset: Navigating the Agentic Data Science Multiverse"
+  date: 2026-02
+  venue: "PNAS 2026"
+  paper: "https://arxiv.org/abs/2602.18710"
+  code: "https://github.com/amazon-science/agentic-forking-path"
+  section: "risks"
+  key_result: "About 5,000 runs of LLM analysts on three datasets, with four models and five personas: a third failed an AI audit, and switching persona moved support for the hypothesis by 34–66 points"
+  key_result_zh: "LLM 分析员在三个数据集上运行约 5,000 次（四个模型、五种人设）：三分之一未通过 AI 审核；仅更换人设，支持假设的比例就相差 34–66 个百分点"
 
