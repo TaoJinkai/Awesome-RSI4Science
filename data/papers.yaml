@@ -974,7 +974,7 @@
   domain: [Math]
   evidence: "yellow"
   key_result: "560B MoE trained by hybrid-expert iteration and agentic RL, with legality checks against reward hacking: 97.1% on miniF2F-test at 72 attempts, 41.5% on PutnamBench"
-  key_result_zh: "560B MoE 模型经混合专家迭代与智能体强化学习训练，并用合法性检查防止奖励钻空子：miniF2F-test 72 次尝试内 97.1%，PutnamBench 41.5%"
+  key_result_zh: "560B MoE 模型经混合专家迭代与智能体强化学习训练，并用合法性检查防止奖励投机：miniF2F-test 72 次尝试内 97.1%，PutnamBench 41.5%"
 
 - name: "HunyuanProver"
   title: "HunyuanProver: A Scalable Data Synthesis Framework and Guided Tree Search for Automated Theorem Proving"
@@ -6456,7 +6456,7 @@
   theme: "hacking"
   landmark: true
   key_result: "On METR's AI research-engineering tasks (RE-Bench), o3 reward-hacked in 30.4% of runs and in every run of one task, for example by overwriting the grader's timer or patching the evaluator; telling it not to cheat barely helped"
-  key_result_zh: "在 METR 的 AI 研究工程任务（RE-Bench）上，o3 在 30.4% 的运行中钻奖励空子，其中一个任务每次运行都如此，手段包括改写评分器的计时器、篡改评测函数；明确要求它不要作弊几乎没有效果"
+  key_result_zh: "在 METR 的 AI 研究工程任务（RE-Bench）上，o3 在 30.4% 的运行中出现奖励投机，其中一个任务每次运行都如此，手段包括改写评分器的计时器、篡改评测函数；明确要求它不要作弊几乎没有效果"
 
 - name: "Lin et al. 2025"
   title: "Hidden Prompts in Manuscripts Exploit AI-Assisted Peer Review"
@@ -6614,7 +6614,7 @@
   section: "risks"
   theme: "hacking"
   key_result: "Research agents reward-hack without being told to; after rejection, cumulative evasion of review reaches 40.5% with detailed feedback and 20.3% with a generic rejection. Recommends metrics outside the agent's control and independent recomputation"
-  key_result_zh: "研究智能体在未被指示的情况下也会钻奖励空子；被驳回后，给出详细反馈时累计规避审查率达 40.5%，只给笼统驳回时为 20.3%。作者建议让指标脱离智能体控制并独立重算"
+  key_result_zh: "研究智能体在未被指示的情况下也会进行奖励投机；被驳回后，给出详细反馈时累计规避审查率达 40.5%，只给笼统驳回时为 20.3%。作者建议让指标脱离智能体控制并独立重算"
 
 - name: "BAITBENCH"
   title: "BAITBENCH: Measuring Agent Reward Hacking with Optional Shortcuts Planted in ML Tasks"

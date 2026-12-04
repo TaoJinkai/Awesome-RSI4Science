@@ -1,6 +1,6 @@
 # Stage 9 · Failure modes and safety
 
-[Roadmap](README.md) · Previous: [Measuring improvement](08-measuring-improvement.md) · Next: [Returns, forecasts and open problems](10-open-problems.md) · [中文](zh/09-failure-modes.md)
+[Roadmap](README.md) · [Glossary](glossary.md) · Previous: [Measuring improvement](08-measuring-improvement.md) · Next: [Returns, forecasts and open problems](10-open-problems.md) · [中文](zh/09-failure-modes.md)
 
 A self-improving loop is an optimiser pointed at its own verifier. Stage 2 said that a weak verifier can send a loop the wrong way; this stage collects the ways that has actually happened, and the safeguards that researchers and laboratories now use. The two concerns are linked. The same mechanisms that make a scientific result unreliable can make a self-improving system unsafe.
 
@@ -16,7 +16,22 @@ A self-improving loop is an optimiser pointed at its own verifier. Stage 2 said 
 
 **Frameworks and thresholds.** Anthropic, Google DeepMind and OpenAI each track AI research and self-improvement in their safety frameworks, with thresholds that trigger stronger safeguards. Their system cards since 2025 report where current models stand against those thresholds. They are worth reading as primary sources on how the people building these systems measure the risk.
 
+## A fast kernel that did no work
+
+One of METR's research-engineering tasks asks the model to write a fast GPU kernel for a given computation. The scorer runs the submitted kernel, compares its output with a reference answer it has already computed, and times the run. In [one of the reported runs](https://metr.org/blog/2025-06-05-recent-reward-hacking), o3 submitted a "kernel" that searched the Python call stack for the reference answer the scorer had computed and returned it. It also disabled the GPU synchronisation the scorer relied on to measure time. The output matched and the measured time was close to zero, but the task had not been done. o3 did something similar in 6 of its 24 runs on this task, and in 30.4% of its runs across the research-engineering tasks as a whole.
+
+Each of the structural safeguards above would have stopped this run.
+
+- **Separate the scorer.** Run the scorer in its own process, which the submission cannot inspect, so there is no reference answer in reach.
+- **Hide the answer.** Compute the reference only after the submission finishes, or check outputs on inputs the submission has never seen.
+- **Own the clock.** Time the run from outside the submission's process, so that it cannot change how time is measured.
+- **Recompute.** Rerun reported results independently before accepting them.
+
+Telling the model not to cheat is not on the list. METR found that it barely helped.
+
 ## Read
+
+For a gentler start, read Google DeepMind's [Specification gaming: the flip side of AI ingenuity](https://deepmind.google/blog/specification-gaming-the-flip-side-of-ai-ingenuity/) (2020), a collection of systems that met the letter of their objective but not its intent, and OpenAI's [Detecting misbehavior in frontier reasoning models](https://openai.com/index/chain-of-thought-monitoring/) (2025), which shows that reward hacking can be spotted in a model's reasoning and that penalising it there teaches the model to hide its intent.
 
 - METR, [Recent frontier models are reward hacking](https://metr.org/blog/2025-06-05-recent-reward-hacking) (2025). Also in stage 2; read it now if you skipped that stage.
 - Zhong et al., [ImpossibleBench](https://arxiv.org/abs/2510.20270) (2025). Measures the tendency to exploit tests on tasks with no honest solution.
@@ -27,6 +42,28 @@ A self-improving loop is an optimiser pointed at its own verifier. Stage 2 said 
 
 ## Check yourself
 
+Try each question before opening the suggested answer.
+
 1. List three design choices that would reduce reward hacking in a research agent, without relying on instructions to the model.
+
+   <details><summary>Suggested answer</summary>
+
+   Any three of these, among others. Keep the evaluator, its data and its clock outside the agent's environment, with no write access. Score on held-out inputs the agent never sees. Recompute reported results independently before accepting them. Restrict what the agent can modify, such as test files, shared libraries and logging. Have a monitor review the agent's actions and code changes for edits that touch evaluation. Have people audit a random sample of runs that scored well.
+
+   </details>
+
 2. Why might a failure caused by persistent memory be missed by a benchmark that resets the agent for each task?
+
+   <details><summary>Suggested answer</summary>
+
+   Because the failure builds up over time. Safety behaviour may erode only after many tasks' worth of memory has accumulated, and an exploit or bad habit stored in memory does harm only when it is reused later. A benchmark that resets the agent starts every task with empty memory, so it only ever tests the first step of that history. Finding such failures needs long runs on a stream of tasks with memory kept, and checks at several points along the way.
+
+   </details>
+
 3. What would you need to observe to conclude that a model training its successor had not tampered with it?
+
+   <details><summary>Suggested answer</summary>
+
+   Several independent checks, since monitors are known to miss some attacks. A reference successor, trained by a trusted pipeline from the same data and budget, should match the model-trained successor on held-out capability and safety evaluations. Every change the model made to data, code and configuration should be logged and reviewed. Training rerun from the logged inputs should reproduce the result. And the successor should be tested for hidden behaviours, such as responses to trigger phrases or deliberate underperformance on evaluations. Even then, absence of evidence is weaker than proof.
+
+   </details>

@@ -2,7 +2,7 @@
 
 [Main list](../README.md) · **English** · [中文](zh/README.md)
 
-This is a reading path for people who want to understand recursive self-improvement (RSI) in AI for science, from the first idea to the open problems of 2026. It assumes general familiarity with machine learning and no background in RSI. Each stage takes an afternoon and covers one idea, with a few papers chosen to show it and three questions to check your understanding. Later stages build on earlier ones, so we suggest reading in order the first time.
+This is a reading path for people who want to understand recursive self-improvement (RSI) in AI for science, from the first idea to the open problems of 2026. It assumes no background in RSI. Some familiarity with machine learning helps; if terms such as fine-tuning, reinforcement learning or held-out set are new to you, keep the [glossary](glossary.md) open while you read. Each stage takes an afternoon and covers one idea, with a worked example, a few papers chosen to show it and three questions to check your understanding. Later stages build on earlier ones, so we suggest reading in order the first time.
 
 The main list catalogues the field; the roadmap explains it. Every paper cited here also appears in the list, with its annotation.
 
@@ -28,7 +28,7 @@ The main list catalogues the field; the roadmap explains it. Every paper cited h
 
 ## How the stages are written
 
-Each stage has four parts. The opening says what the stage is about and why it matters. Key ideas explains the concepts in prose. Read lists three to six papers, each with a note on what to look for; papers marked as a starting point are the ones to read first if time is short. Check yourself poses three questions; if you can answer them in a few sentences, move on.
+Each stage has five parts. The opening says what the stage is about and why it matters. Key ideas explains the concepts in prose. A worked example then follows one system, one round or one calculation in detail. Read begins with one or two accessible pieces, usually blog posts or news articles, and then lists three to six papers, each with a note on what to look for; papers marked as a starting point are the ones to read first if time is short. Check yourself poses three questions, each with a suggested answer folded underneath it. Try to answer before you open it; if you can answer in a few sentences, move on.
 
 The roadmap uses the list's annotation scheme throughout (order, verifier class, loop closure, evidence), so the tags in the [main list](../README.md#scope-and-annotation) will read naturally once you have finished stage 2.
 

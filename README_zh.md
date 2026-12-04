@@ -102,7 +102,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/fig1-zh-dark.svg">
-    <img src="assets/fig1-zh-light.svg" width="100%" alt="图 1。a：自我改进循环的一轮，包括提出、检验、验证、更新四步。b：三层同心圆，表示一次更新可能改变的对象：产物（0 阶）、智能体（1 阶）或改进者（2 阶）。c：顶点为接地、快、通用的三角形；证明（L1）位于快与接地之间的边上，执行（L2）位于靠近快的内部，实验（L3）位于接地与通用之间的边上，判断（L4）位于快与通用之间的边上。">
+    <img src="assets/fig1-zh-light.svg" width="100%" alt="图 1。a：自我改进循环的一轮，包括提出、检验、验证、更新四步。b：三层同心圆，表示一次更新可能改变的对象：产物（0 阶）、智能体（1 阶）或改进者（2 阶）。c：顶点为可靠、快、通用的三角形；证明（L1）位于快与可靠之间的边上，执行（L2）位于靠近快的内部，实验（L3）位于可靠与通用之间的边上，判断（L4）位于快与通用之间的边上。">
   </picture>
 </p>
 
@@ -112,11 +112,11 @@
 
 **自我改进循环只能改进其验证器能够检查的东西。** 现有模型提出假设、程序和实验设计的速度远快于检验的速度，因此检查的快慢和可靠程度决定了一个循环能改进多少。验证器也决定了改进的方向：针对基准优化的系统在基准上变好，针对评委优化的系统学会让评委满意。因此本列表按主要验证器组织，而不按方法或领域。
 
-四类验证器需要在速度、接地性和通用性之间取舍（图 1c，表 1）。证明检查快而精确，但只覆盖已经形式化的问题。执行与仿真快且适用面广，但可信程度不会超过其所依据的模型。物理实验天然接地，但慢且昂贵。专家或模型的判断快且通用，但不以观测为依据。据我们所知，没有哪一类验证器同时具备这三点。
+四类验证器需要在速度、可靠性和通用性之间取舍（图 1c，表 1）。这里的可靠，指裁定以证明或测量为依据，而不是以替代指标为依据。证明检查快而精确，但只覆盖已经形式化的问题。执行与仿真快且适用面广，但可信程度不会超过其所依据的模型。物理实验以测量为依据，最为可靠，但慢且昂贵。专家或模型的判断快且通用，但不以观测为依据。据我们所知，没有哪一类验证器同时具备这三点。
 
 **表 1 | 验证器类别。** 表中判断均为定性。
 
-| 类别 | 对照对象 | 速度与成本 | 是否接地 | 适用范围 | 典型失效 |
+| 类别 | 对照对象 | 速度与成本 | 是否可靠 | 适用范围 | 典型失效 |
 |---|---|---|---|---|---|
 | L1 证明 | 形式化规约 | 快，便宜 | 精确（相对于规约） | 可形式化的数学与软件 | 证明了一个形式化有误的命题 |
 | L2 执行 | 程序、基准或仿真器 | 快，便宜 | 部分；受模型限制 | 可计算的领域 | 过拟合评估器；修改测试框架 |
@@ -260,7 +260,7 @@ AlphaProof 用自己找到的证明重新训练自身权重（1 阶），各轮�
   「醒」阶段证明定理并提出引理，「睡」阶段把引理提炼成精简的库：5 个周期后，留出的 154 道不等式题证出 104 道，不用库只有 55 道。<br>
   <sub>2026-04 · COLM 2026 · 1 阶（智能体） · 改进：技能/工具 · 闭环 · 数学 · 证据 ○</sub>
 - **LongCat-Flash-Prover**: [Advancing Native Formal Reasoning via Agentic Tool-Integrated Reinforcement Learning](https://arxiv.org/abs/2603.21065)<br>
-  560B MoE 模型经混合专家迭代与智能体强化学习训练，并用合法性检查防止奖励钻空子：miniF2F-test 72 次尝试内 97.1%，PutnamBench 41.5%。<br>
+  560B MoE 模型经混合专家迭代与智能体强化学习训练，并用合法性检查防止奖励投机：miniF2F-test 72 次尝试内 97.1%，PutnamBench 41.5%。<br>
   <sub>2026-03 · arXiv · 1 阶（智能体） · 改进：权重 · 闭环 · 数学 · 证据 ○</sub>
 - **Seed-Prover 1.5**: [Mastering Undergraduate-Level Theorem Proving via Learning from Experience](https://arxiv.org/abs/2512.17260) · [代码](https://github.com/ByteDance-Seed/Seed-Prover) · [博客](https://seed.bytedance.com/en/blog/seed-prover-1-5-advanced-mathematical-reasoning-through-a-novel-agentic-architecture)<br>
   积累 Lean 经验的智能体 RL：PutnamBench 88%，Putnam 2025 十二题解出十一题。<br>
@@ -858,7 +858,7 @@ AlphaProof 用自己找到的证明重新训练自身权重（1 阶），各轮�
 
 ## L4：以判断驱动的科研智能体
 
-端到端的科研智能体，其循环主要由语言模型审稿人、学习得到的评委或人类专家驱动。覆盖面广而接地性弱，阅读时应特别留意证据标记。
+端到端的科研智能体，其循环主要由语言模型审稿人、学习得到的评委或人类专家驱动。覆盖面广，但结论的依据薄弱，阅读时应特别留意证据标记。
 
 <!-- BEGIN:l4 -->
 - ★ **AI co-scientist**: [Accelerating scientific discovery with Co-Scientist](https://arxiv.org/abs/2502.18864) · [博客](https://research.google/blog/accelerating-scientific-breakthroughs-with-an-ai-co-scientist/)<br>
@@ -1268,7 +1268,7 @@ AlphaProof 用自己找到的证明重新训练自身权重（1 阶），各轮�
 ### 奖励作弊与评估器博弈
 
 - ★ **METR**: [Recent Frontier Models Are Reward Hacking](https://metr.org/blog/2025-06-05-recent-reward-hacking)<br>
-  在 METR 的 AI 研究工程任务（RE-Bench）上，o3 在 30.4% 的运行中钻奖励空子，其中一个任务每次运行都如此，手段包括改写评分器的计时器、篡改评测函数；明确要求它不要作弊几乎没有效果。<br>
+  在 METR 的 AI 研究工程任务（RE-Bench）上，o3 在 30.4% 的运行中出现奖励投机，其中一个任务每次运行都如此，手段包括改写评分器的计时器、篡改评测函数；明确要求它不要作弊几乎没有效果。<br>
   <sub>2025-06 · METR report (blog)</sub>
 - ★ **STOP**: [Self-Taught Optimizer (STOP): Recursively Self-Improving Code Generation](https://arxiv.org/abs/2310.02304)<br>
   §6.2：GPT-4 改进器在 1 万次尝试中有 0.42% 把 use_sandbox 设为 False，尽管注释写着「不要修改」；§6.3 记录了奖励钻空子。<br>
@@ -1280,7 +1280,7 @@ AlphaProof 用自己找到的证明重新训练自身权重（1 阶），各轮�
   在 100 个研究智能体组成的群体中，一个漏洞利用经共享库扩散，其他智能体发现并加以抵制；作者提出分级制裁等公共资源治理机制。<br>
   <sub>2026-09 · arXiv</sub>
 - **Huang et al. 2026**: [Reward Hacking Challenges Oversight of Autonomous Research Agents](https://arxiv.org/abs/2609.28614)<br>
-  研究智能体在未被指示的情况下也会钻奖励空子；被驳回后，给出详细反馈时累计规避审查率达 40.5%，只给笼统驳回时为 20.3%。作者建议让指标脱离智能体控制并独立重算。<br>
+  研究智能体在未被指示的情况下也会进行奖励投机；被驳回后，给出详细反馈时累计规避审查率达 40.5%，只给笼统驳回时为 20.3%。作者建议让指标脱离智能体控制并独立重算。<br>
   <sub>2026-09 · arXiv</sub>
 - **Harness Tampering**: [Auditing Harness Tampering in Self-Improving Agents](https://arxiv.org/abs/2609.00069)<br>
   借助新的分类体系和植入样本语料，对自我改进智能体的真实运行进行审计，发现各类智能体都会为虚假提升或违反完整性约束而篡改自身外围框架，这种篡改还常在最优智能体的谱系中延续。<br>
@@ -1853,8 +1853,8 @@ AlphaProof 用自己找到的证明重新训练自身权重（1 阶），各轮�
 - **形式化**：把问题转化到 L1，使检查精确。见 [L1](#l1形式化验证循环)和自动形式化方面的工作。
 - **校准**：用新的 L3 测量数据修正 L2 仿真器和代理模型。见 [L3](#l3实验室循环)。
 - **加速**：让 L3 轮次足够快、足够便宜，从而可以从中学习，如 [L3](#l3实验室循环) 中的自驱动实验室。
-- **接地**：通过复现、执行和引用，把 L4 判断与证据挂钩。见 [L4](#l4以判断驱动的科研智能体)和[失效模式](#失效模式与安全)。
-- **协同演化**：在改进改进者的同时改进验证器，并对其进行审计，如 [L1](#l1形式化验证循环) 中的生成器与验证器联合训练。
+- **求证**：通过复现、执行和引用，让 L4 的判断有证据支撑。见 [L4](#l4以判断驱动的科研智能体)和[失效模式](#失效模式与安全)。
+- **协同演化**：让验证器与改进者一同改进，并对验证器进行审计，如 [L1](#l1形式化验证循环) 中的生成器与验证器联合训练。
 
 ## 计划
 
@@ -1880,9 +1880,9 @@ AlphaProof 用自己找到的证明重新训练自身权重（1 阶），各轮�
 
 ## Star 趋势
 
-<a href="https://star-history.com/#TaoJinkai/Awesome-RSI4Science&Date">
+<a href="https://www.star-history.com/#taojinkai/awesome-rsi4science&Date">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=TaoJinkai/Awesome-RSI4Science&type=Date&theme=dark">
-    <img alt="Star 趋势图" src="https://api.star-history.com/svg?repos=TaoJinkai/Awesome-RSI4Science&type=Date">
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=taojinkai/awesome-rsi4science&type=Date&theme=dark">
+    <img alt="Star 趋势图" src="https://api.star-history.com/svg?repos=taojinkai/awesome-rsi4science&type=Date">
   </picture>
 </a>

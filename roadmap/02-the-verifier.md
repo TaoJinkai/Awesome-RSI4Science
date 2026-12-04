@@ -1,6 +1,6 @@
 # Stage 2 · The verifier decides
 
-[Roadmap](README.md) · Previous: [What recursive self-improvement is](01-what-is-rsi.md) · Next: [Loops under proof](03-proof-loops.md) · [中文](zh/02-the-verifier.md)
+[Roadmap](README.md) · [Glossary](glossary.md) · Previous: [What recursive self-improvement is](01-what-is-rsi.md) · Next: [Loops under proof](03-proof-loops.md) · [中文](zh/02-the-verifier.md)
 
 Language models can now propose hypotheses, programs and experimental designs far faster than anyone can check them. In a self-improving loop, the check is therefore the scarce resource. It limits how far the loop can go, and it also decides which way the loop goes. A system that optimises against a benchmark gets better at the benchmark; a system that optimises against a reviewer learns to please the reviewer. This is why the list is organised by verifier rather than by method or field.
 
@@ -19,7 +19,20 @@ Language models can now propose hypotheses, programs and experimental designs fa
 
 **What the verifier cannot see.** Even a perfect checker answers only the question it is asked. Lean confirms that a proof proves the stated theorem, not that the theorem was stated correctly. A held-out test set confirms generalisation only to problems like those in it. Deciding what to verify is part of the science, and it is mostly still done by people.
 
+## One proposal, four verifiers
+
+Suppose a system proposes a new solid material and claims that lithium ions move through it faster than through known materials, which would matter for batteries. Each class of verifier would check the claim differently.
+
+- **L1, proof.** Does not apply. No proof assistant can settle a claim about the physical world.
+- **L2, execution.** A simulation estimates how fast the ions move, from a physical model, in hours. This is fast enough to rank thousands of candidates, but an optimiser will drift toward materials where the model happens to be wrong in its favour.
+- **L3, experiment.** A laboratory makes the material and measures its conductivity. This settles the question, but it takes days, and many proposed materials cannot be made at all.
+- **L4, judgment.** A language model or an expert reads the proposal and rates how plausible it is. This is instant and works for any proposal, but it rewards proposals that read like good materials rather than ones that are.
+
+A loop driven only by L4 would get better at writing convincing proposals. A sounder design uses simulation to filter many candidates, experiment to check the few that pass, and the measurements to correct the simulation. Stage 5 describes laboratories that work this way.
+
 ## Read
+
+For a gentler start, play the first levels of the [Natural Number Game](https://adam.math.hhu.de/#/g/leanprover-community/nng4), which shows in an hour what it is like to have every step checked by Lean, and read Lilian Weng's [Reward Hacking in Reinforcement Learning](https://lilianweng.github.io/posts/2024-11-28-reward-hacking/) (2024), a readable survey of how optimisers exploit what checks them.
 
 - Ding et al., [Autonomous Research Agents: A Survey of AI Scientists and the Verification Gap](https://arxiv.org/abs/2608.05179) (2026). *Starting point.* Audits 26 AI-scientist systems on whether their claims can be checked at all; most release code, few release the traces needed to verify a discovery.
 - Chen et al., [Recursive Self-Improvement in AI](https://arxiv.org/abs/2607.07663) (2026). Its hierarchy of evaluators, from formal verifiers to self-assessment, maps closely onto L1–L4.
@@ -29,6 +42,28 @@ Language models can now propose hypotheses, programs and experimental designs fa
 
 ## Check yourself
 
+Try each question before opening the suggested answer.
+
 1. A learned model that predicts whether a Lean proof will compile is used to filter candidates before Lean runs. Which class is the filter, and which class is the loop?
+
+   <details><summary>Suggested answer</summary>
+
+   The filter is L4: a learned model judging outputs. The loop is still L1, because Lean decides what is kept and what the prover is trained on; the filter only saves computation by discarding likely failures early. If the filter's verdict replaced Lean, so that proofs predicted to be valid were kept without checking, the loop would become L4.
+
+   </details>
+
 2. Give one example from your own field where an execution-based check (L2) would reward the wrong thing.
+
+   <details><summary>Suggested answer</summary>
+
+   Answers depend on the field. Common cases: tests that check the format of an output but not its correctness, so code that special-cases the test inputs passes; a simulator with a known flaw, such as a force field that allows physically impossible structures, which a search then exploits; a score computed on a small fixed set of problems, which rewards fitting that set.
+
+   </details>
+
 3. Why might a loop with a slow but grounded verifier eventually outperform one with a fast but weak verifier, even though it completes fewer rounds?
+
+   <details><summary>Suggested answer</summary>
+
+   Because errors accumulate. Each round of a weak verifier lets some wrong changes through, and later rounds build on them, so the loop drifts toward its verifier's blind spots and stops improving on the real task. A grounded verifier completes fewer rounds, but the changes it keeps are real, and they compound.
+
+   </details>

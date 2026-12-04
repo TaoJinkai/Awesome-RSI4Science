@@ -1879,9 +1879,9 @@ If you find this list useful, please cite it as:
 
 ## Star history
 
-<a href="https://star-history.com/#TaoJinkai/Awesome-RSI4Science&Date">
+<a href="https://www.star-history.com/#taojinkai/awesome-rsi4science&Date">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=TaoJinkai/Awesome-RSI4Science&type=Date&theme=dark">
-    <img alt="Star history chart" src="https://api.star-history.com/svg?repos=TaoJinkai/Awesome-RSI4Science&type=Date">
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=taojinkai/awesome-rsi4science&type=Date&theme=dark">
+    <img alt="Star history chart" src="https://api.star-history.com/svg?repos=taojinkai/awesome-rsi4science&type=Date">
   </picture>
 </a>
