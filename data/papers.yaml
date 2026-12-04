@@ -445,6 +445,19 @@
   key_result: "Proposes the VGRSR standard: external disconfirmation gates, per-cycle provenance, path-sensitive stability metrics and verifier-efficiency accounting, with small demonstrations of proxy drift and latency starvation"
   key_result_zh: "提出 VGRSR 标准：外部证伪闸门、逐轮溯源记录、路径敏感的稳定性指标和验证效率核算，并用代理指标漂移和验证延迟造成停滞两个小型演示加以说明"
 
+- name: "Ren et al. 2026"
+  title: "What's Missing in Autonomous Research? A Systematization of Systems, Benchmarks, and Verification"
+  date: 2026-06
+  venue: "Technical report (ResearchGate)"
+  paper: "https://www.researchgate.net/publication/406952713_What%27s_Missing_in_Autonomous_Research_A_Systematization_of_SystemsBenchmarks_and_Verification"
+  code: null
+  project: "https://haizhaoyang.github.io/research/autoresearch-survey.html"
+  section: "surveys"
+  focus: "Systems, benchmarks and verification gates in autonomous research"
+  focus_zh: "自主研究的系统、基准与验证"
+  key_result: "Codes 56 autonomous research systems along seven axes. Many systems produce research artifacts, but few stop weak results before release; only 4 gate paper-level claims"
+  key_result_zh: "系统梳理 56 个自主研究系统，并用七条坐标轴刻画它们；很多系统能生成研究产物，却很少能在发布前挡住薄弱结果"
+
 # ============================================================================
 # L1 · Formally verified loops
 # ============================================================================
@@ -1194,6 +1207,41 @@
   evidence: "yellow"
   key_result: "Equation skeletons as programs, parameters fit to data; beats SR baselines on 4 benchmarks, especially out-of-domain."
   key_result_zh: "把方程骨架写成程序、用数据拟合参数；在 4 个基准上超过符号回归基线，分布外尤其明显。"
+
+- name: "AutoSR"
+  title: "AutoSR: Automatic Symbolic Regression by Searching Research States"
+  date: 2026-08
+  venue: "arXiv"
+  paper: "https://arxiv.org/abs/2608.16876"
+  code: "https://github.com/AutoResearch-Factory/AutoSR"
+  project: "https://autosr.app"
+  section: "l2"
+  theme: "science"
+  order: 0
+  improves: [Artifact]
+  verifier: [L2, L4]
+  loop: "closed"
+  domain: [Physics]
+  evidence: "yellow"
+  key_result: "A proposer and an independent reviewer search over research states (candidate equation, motivation, probes, failed attempts); exactly recovers three cp3-bench equations that none of 12 published symbolic regression systems solved"
+  key_result_zh: "多 agent 符号回归，精确恢复所有已发表的符号回归系统都解不出的 3 道 cp3-bench 题"
+
+- name: "AutoNumerics"
+  title: "AutoNumerics: An Autonomous, PDE-Agnostic Multi-Agent Pipeline for Scientific Computing"
+  date: 2026-02
+  venue: "arXiv"
+  paper: "https://arxiv.org/abs/2602.17607"
+  code: "https://github.com/Daviddjddu/Autonumerics"
+  section: "l2"
+  theme: "science"
+  order: 0
+  improves: [Artifact]
+  verifier: [L2]
+  loop: "closed"
+  domain: [Math, Physics]
+  evidence: "yellow"
+  key_result: "Agents design, implement, debug and verify classical numerical PDE solvers from a natural-language description; lowest error on all 5 CodePDE problems, about six orders of magnitude below the CodePDE method and FNO"
+  key_result_zh: "从自然语言描述出发，自动设计、实现并验证经典数值 PDE 求解器；在 CodePDE 的 5 道题上误差全部最低，比 CodePDE 方法和 FNO 低约 6 个数量级"
 
 - name: "SGA"
   title: "LLM and Simulation as Bilevel Optimizers: A New Paradigm to Advance Physical Scientific Discovery"
@@ -4275,6 +4323,22 @@
   evidence: "yellow"
   key_result: "RL against an LLM judge teaches Qwen-2.5-14B to refine research ideas: 80.53–93.81% win rates over the untrained model; in unseen fields, experts prefer its ideas to GPT-4o's on novelty (53.8–61.5%) but not on feasibility"
   key_result_zh: "以 LLM 评审的打分为奖励做强化学习，训练 Qwen-2.5-14B 逐步改进研究想法：对未训练模型的胜率为 80.53%–93.81%；在训练中没见过的领域，专家在新颖性上更偏好它而不是 GPT-4o 的想法（53.8%–61.5%），可行性上则不然"
+
+- name: "Agon"
+  title: "Agon: An Autonomous Large-Scale Omnidisciplinary Research System Built on Prompt Economy"
+  date: 2026-06
+  venue: "arXiv"
+  paper: "https://arxiv.org/abs/2606.24177"
+  code: "https://github.com/AutoResearch-Factory/Agon"
+  section: "l4"
+  order: 0
+  improves: [Artifact]
+  verifier: [L4, L2]
+  loop: "closed"
+  domain: [General]
+  evidence: "yellow"
+  key_result: "Builds a research system on Prompt Economy with the smallest prompt footprint among cross-disciplinary autoresearch systems (18 roles, 230.6 KiB); it has run in 10+ fields, the longest run 30 days unattended"
+  key_result_zh: "基于 Prompt Economy 的全学科自动科研系统；在所有 autoresearch 系统中提示词量最小，18 个角色的 prompt 一共 230.6 KiB"
 
 # ============================================================================
 # Meta-RSI: improving the researcher itself
