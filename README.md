@@ -6,7 +6,7 @@
 </picture>
 
 <!-- BEGIN:badge -->
-[![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re) [![Entries](https://img.shields.io/badge/entries-472-2A4A6D?style=flat-square&labelColor=5E574D)](#contents) [![License: CC0](https://img.shields.io/badge/license-CC0-958C7E?style=flat-square&labelColor=5E574D)](LICENSE) [![Last commit](https://img.shields.io/github/last-commit/TaoJinkai/Awesome-RSI4Science?style=flat-square&labelColor=5E574D&color=958C7E)](https://github.com/TaoJinkai/Awesome-RSI4Science/commits/main)
+[![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re) [![Entries](https://img.shields.io/badge/entries-476-2A4A6D?style=flat-square&labelColor=5E574D)](#contents) [![License: CC0](https://img.shields.io/badge/license-CC0-958C7E?style=flat-square&labelColor=5E574D)](LICENSE) [![Last commit](https://img.shields.io/github/last-commit/TaoJinkai/Awesome-RSI4Science?style=flat-square&labelColor=5E574D&color=958C7E)](https://github.com/TaoJinkai/Awesome-RSI4Science/commits/main)
 <!-- END:badge -->
 
 [News](#news) · [Perspective](#perspective) · [Landscape](#landscape) · [Roadmap](roadmap/README.md) · [Papers by venue](papers/README.md) · [Contributing](#contributing)
@@ -139,7 +139,7 @@ Each annotated system is placed by its loop order, which says what an update cha
 **Fig. 2 | Annotated systems.** **a**, Systems by loop order and primary verifier. Each dot is one system; filled dots mark systems that report gains persisting over at least two rounds and on held-out problems or real outcomes. **b**, Cumulative number of systems by primary verifier and date of first public version. Systems released before 2022 are counted from the start of the axis. Both panels are generated from [`data/papers.yaml`](data/papers.yaml).
 
 <!-- BEGIN:stats -->
-The list currently holds 472 entries: 254 annotated systems, 36 surveys and position papers, 77 benchmarks, 33 precursors, 23 works of theory, forecasting and measurement, and 49 reports of failure modes. Of the systems, 78 report gains that persist across rounds, 18 modify their own improvement procedure (order 2), and 35 are verified primarily by physical experiment.
+The list currently holds 476 entries: 257 annotated systems, 37 surveys and position papers, 77 benchmarks, 33 precursors, 23 works of theory, forecasting and measurement, and 49 reports of failure modes. Of the systems, 78 report gains that persist across rounds, 18 modify their own improvement procedure (order 2), and 35 are verified primarily by physical experiment.
 <!-- END:stats -->
 
 Observations from the current data:
@@ -148,8 +148,8 @@ Observations from the current data:
 1. Most order-2 systems are evaluated in software. Of 18, 14 rely primarily on execution, benchmarks or simulation (L2); the others are verified by proof (1), experiment (1) or judgment (2).
 2. Self-training on verified output is standard among L1 systems: 36 of 42 retrain on their own verified proofs or programs (order 1).
 3. Most laboratory loops optimize samples rather than the system itself: 26 of 35 L3 systems update only the artifact, and 9 carry learned models or skills into later campaigns.
-4. The share of systems reporting persistent gains differs by verifier: L3 54% (19/35), L2 28% (44/156), L1 26% (11/42), L4 19% (4/21). The L1 figure partly reflects reporting practice, since many provers publish final scores without per-round results.
-5. Few systems update their own verifier (9 of 254); we list verifier co-evolution as [open problem 1](#open-problems).
+4. The share of systems reporting persistent gains differs by verifier: L3 54% (19/35), L2 28% (44/158), L1 26% (11/42), L4 18% (4/22). The L1 figure partly reflects reporting practice, since many provers publish final scores without per-round results.
+5. Few systems update their own verifier (9 of 257); we list verifier co-evolution as [open problem 1](#open-problems).
 <!-- END:insights -->
 
 <sub>Evidence annotations reflect our reading of each paper. To dispute one, please [open an issue](https://github.com/TaoJinkai/Awesome-RSI4Science/issues/new?template=challenge-tag.yml).</sub>
@@ -162,7 +162,7 @@ Observations from the current data:
 |---|---|---|---|---|
 | Order 2 (improver) | 1: Li et al. 2026 | 14: Evo², Self-Harness, Hyperagents, … | 1: LabApprentice | 2: ELITE, RQGM |
 | Order 1 (agent) | 36: SO-RSI, Rocq-MCP-Evolve, AlphaProof, … | 62: Virtual Cell Campaign, LM2LM, AIDE², … | 8: LabEvolver, SPACESHIP, AutoDNA, … | 10: Rubric Rewards, rStar-Math, PaperGym, … |
-| Order 0 (artifact) | 5: SemiBase, Lehre 2026, Patel et al. 2026, … | 80: MLE Agents, Athanor, Qiushi Kissing Numbers, … | 26: A-Lab GPSS, GPT-5 autonomous lab, LFAST, … | 9: AI co-scientist, Bolzano, AppliedScientist, … |
+| Order 0 (artifact) | 5: SemiBase, Lehre 2026, Patel et al. 2026, … | 82: MLE Agents, Athanor, Qiushi Kissing Numbers, … | 26: A-Lab GPSS, GPT-5 autonomous lab, LFAST, … | 10: AI co-scientist, Bolzano, AppliedScientist, … |
 <!-- END:map-table -->
 
 </details>
@@ -655,6 +655,9 @@ The verifier is program execution, a benchmark or a simulator. Most current self
 - **Virtual Cell Campaign**: [Human-Steered Recursive Improvement in a Month-Long Virtual Cell Research Campaign](https://arxiv.org/abs/2611.37759)<br>
   A month of autoresearch steered by a few human messages a day: validation score 0.104 → 0.234 and top 12.6% of the test leaderboard for about $7,700; a learned proxy for the rationed official grader (correlation 0.24 → 0.8) kept the gains coming.<br>
   <sub>2026-11 · arXiv · Order 1 (agent) · Improves: Code, Verifier · Loop: partial · Bio · Evidence ●</sub>
+- **AutoSR**: [Automatic Symbolic Regression by Searching Research States](https://arxiv.org/abs/2608.16876) · [code](https://github.com/AutoResearch-Factory/AutoSR) · [project](https://autosr.app)<br>
+  A proposer and an independent reviewer search over research states (candidate equation, motivation, probes, failed attempts); exactly recovers three cp3-bench equations that none of 12 published symbolic regression systems solved.<br>
+  <sub>2026-08 · arXiv · Order 0 (artifact) · Improves: Artifact · Loop: closed · Physics · Evidence ○</sub>
 - **Tan et al. 2026**: [Does Verbal Self-Reflection Transfer to Long-Horizon Scientific Discovery?](https://openreview.net/forum?id=GvyXc6bCSs)<br>
   Self-reflections carried across 8 MADE discovery episodes on 30 chemical systems: +4.6 and +6.5 new stable materials per episode over no reflection (Qwen3-30B, Qwen3.5-122B), but search narrows from breadth to depth.<br>
   <sub>2026-06 · ICML 2026 Workshop (AI for Science) · Order 1 (agent) · Improves: Memory · Loop: closed · Materials · Evidence ○</sub>
@@ -685,6 +688,9 @@ The verifier is program execution, a benchmark or a simulator. Most current self
 - **InternAgent-1.5**: [A Unified Agentic Framework for Long-Horizon Autonomous Scientific Discovery](https://arxiv.org/abs/2602.08990) · [code](https://github.com/InternScience/InternAgent)<br>
   Generation, verification and evolution subsystems with long-horizon memory: designs competitive machine-learning methods and runs computational and wet-lab studies in earth, life and physical sciences.<br>
   <sub>2026-02 · arXiv · Order 1 (agent) · Improves: Memory · Loop: closed · General · Evidence ○</sub>
+- **AutoNumerics**: [An Autonomous, PDE-Agnostic Multi-Agent Pipeline for Scientific Computing](https://arxiv.org/abs/2602.17607) · [code](https://github.com/Daviddjddu/Autonumerics)<br>
+  Agents design, implement, debug and verify classical numerical PDE solvers from a natural-language description; lowest error on all 5 CodePDE problems, about six orders of magnitude below the CodePDE method and FNO.<br>
+  <sub>2026-02 · arXiv · Order 0 (artifact) · Improves: Artifact · Loop: closed · Math, Physics · Evidence ○</sub>
 - **TTE**: [Beyond Static Tools: Test-Time Tool Evolution for Scientific Reasoning](https://arxiv.org/abs/2601.07641) · [code](https://github.com/lujiaxuan0520/Test-Time-Tool-Evol)<br>
   Building its tool library from empty at test time, GPT-3.5 reaches 0.45 accuracy on SciBench vs 0.37 for the strongest baseline, and 0.62 vs 0.56 on the 1,590-task SciEvo benchmark.<br>
   <sub>2026-01 · arXiv · Order 1 (agent) · Improves: Skills · Loop: closed · Physics, Chem, Math, Materials · Evidence ○</sub>
@@ -904,6 +910,9 @@ End-to-end research agents whose loop is driven mainly by language-model reviewe
 - **PaperGym**: [Rubric-Centered Evolution for Research-Plan Generation](https://arxiv.org/abs/2608.31119) · [code](https://github.com/ZJU-REAL/PaperGym) · [project](https://zju-real.github.io/PaperGym/)<br>
   Rubric-reward OPSD+GRPO: +4.8–5.6 five-benchmark avg; Qwen3-8B reaches 73.48 on ResearchQA; leakage 3.7%.<br>
   <sub>2026-08 · arXiv · Order 1 (agent) · Improves: Weights · Loop: closed · General · Evidence ○</sub>
+- **Agon**: [An Autonomous Large-Scale Omnidisciplinary Research System Built on Prompt Economy](https://arxiv.org/abs/2606.24177) · [code](https://github.com/AutoResearch-Factory/Agon)<br>
+  Builds a research system on Prompt Economy with the smallest prompt footprint among cross-disciplinary autoresearch systems (18 roles, 230.6 KiB); it has run in 10+ fields, the longest run 30 days unattended.<br>
+  <sub>2026-06 · arXiv · Order 0 (artifact) · Improves: Artifact · Loop: closed · General · Evidence ○</sub>
 - **NanoResearch**: [Co-Evolving Skills, Memory, and Policy for Personalized Research Automation](https://arxiv.org/abs/2605.10813) · [code](https://github.com/OpenRaiser/NanoResearch)<br>
   Over three rounds of accumulating skills, user memory and planner updates, a research-automation system raised its experiment score from 0.684 to 0.755 and cut cost per topic from $4.16 to $1.43, on the same topics (no held-out split).<br>
   <sub>2026-05 · arXiv · Order 1 (agent) · Improves: Skills, Memory, Weights · Loop: partial · General · Evidence ○</sub>
@@ -1619,6 +1628,9 @@ Whether self-improvement accelerates depends on its returns: how much further im
 - [Autonomous Research Agents: A Survey of AI Scientists and the Verification Gap](https://arxiv.org/abs/2608.05179)<br>
   *Whether AI-scientist claims can be audited and verified.* Seven audit dimensions across 26 systems. Of 24 runnable systems, 83% release code, but only 38% release seeds/traces or report novelty verification.<br>
   <sub>2026-06 · arXiv</sub>
+- [What's Missing in Autonomous Research? A Systematization of Systems, Benchmarks, and Verification](https://www.researchgate.net/publication/406952713_What%27s_Missing_in_Autonomous_Research_A_Systematization_of_SystemsBenchmarks_and_Verification) · [project](https://haizhaoyang.github.io/research/autoresearch-survey.html)<br>
+  *Systems, benchmarks and verification gates in autonomous research.* Codes 56 autonomous research systems along seven axes. Many systems produce research artifacts, but few stop weak results before release; only 4 gate paper-level claims.<br>
+  <sub>2026-06 · Technical report (ResearchGate)</sub>
 - [RSI for Science: A Verifier-First Framework for AI Scientists](https://openreview.net/forum?id=lSOR7AUNCM)<br>
   *Why an AI scientist's recursion should count as RSI only when it passes external, cost-accounted verifier gates.* Proposes the VGRSR standard: external disconfirmation gates, per-cycle provenance, path-sensitive stability metrics and verifier-efficiency accounting, with small demonstrations of proxy drift and latency starvation.<br>
   <sub>2026-06 · ICML 2026 Workshop (AI for Science)</sub>
