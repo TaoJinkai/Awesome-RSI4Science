@@ -8210,3 +8210,111 @@
   domain: [Finance]
   why: "A multi-agent trading firm of analysts, researchers, traders and risk managers on which much later work builds; it has no loop that carries improvement across runs"
   why_zh: "由分析师、研究员、交易员和风控组成的多 agent 交易公司框架，许多后续工作以它为基础；但没有跨运行累积改进的循环"
+
+# ============================================================================
+# Economics: listed on topics/economics.md and kept out of the main list
+# (every entry carries domain: [Economics]; see SEPARATE in scripts/build.py)
+# ============================================================================
+
+- name: "Manning et al. 2024"
+  title: "Automated Social Science: Language Models as Scientist and Subjects"
+  date: 2024-04
+  venue: "arXiv"
+  paper: "https://arxiv.org/abs/2404.11794"
+  code: null
+  section: "l2"
+  theme: "science"
+  order: 0
+  improves: [Artifact]
+  verifier: [L2]
+  loop: "closed"
+  domain: [Economics]
+  evidence: "yellow"
+  key_result: "An LLM proposes structural causal models, designs experiments run on simulated LLM agents and estimates the effects in four scenarios; it predicts the signs of effects but not their sizes until it conditions on the fitted model"
+  key_result_zh: "由 LLM 提出结构因果模型，设计在模拟 LLM agent 上进行的实验，并在四个场景中估计效应；它能预测效应的方向，但要以拟合出的模型为条件才能预测效应大小"
+
+- name: "Willner & Yanagizawa-Drott 2026"
+  title: "Verifying the Verifiers: Towards Autonomous Policy Evaluation"
+  date: 2026-07
+  venue: "Technical report (Project APE)"
+  paper: "https://ape.socialcatalystlab.org/cred/verifying-the-verifiers.pdf"
+  code: null
+  section: "benchmarks"
+  theme: "science"
+  domain: [Economics]
+  measures: "How well LLM verifiers find errors injected into reproducible policy-evaluation papers, scored against the CRED error taxonomy; recall rose from about 30% to 99% over roughly 18 months of model releases"
+  measures_zh: "LLM 验证器能否找出植入可复现政策评估论文中的错误，按 CRED 错误分类计分；在约 18 个月的模型迭代中，召回率从约 30% 升到 99%"
+  verifier: [L2]
+  rounds: false
+
+- name: "Gunsilius et al. 2026"
+  title: "Inference after coding agents"
+  date: 2026-11
+  venue: "arXiv"
+  paper: "https://arxiv.org/abs/2611.23174"
+  code: null
+  section: "risks"
+  theme: "claims"
+  domain: [Economics]
+  key_result: "Given simulated data with no true effect, four frontier coding agents report significant p-values in 54–98% of runs; replaying the agent on subsamples to correct for its search brings false rejections back to about 5%"
+  key_result_zh: "在真实效应为零的模拟数据上，四个前沿编码 agent 在 54–98% 的运行中报告了显著的 p 值；在子样本上重放 agent 以校正其搜索过程后，错误拒绝率回到约 5%"
+
+- name: "APE 2026"
+  title: "Evaluating the first 1,000 APE papers"
+  date: 2026-10
+  venue: "Technical report (Project APE, draft)"
+  paper: "https://ape.socialcatalystlab.org/research-notes/evaluating-the-first-1000-ape-papers.pdf"
+  code: "https://github.com/SocialCatalystLab/ape-papers"
+  section: "risks"
+  theme: "claims"
+  domain: [Economics]
+  key_result: "The verifier flagged all 1,000 autonomously written policy-evaluation papers, 4.3 findings each on average, and found at least one severe error in 842; human reviewers confirmed 449 of 461 findings (97%) in a 100-paper sample"
+  key_result_zh: "验证器在全部 1,000 篇自主生成的政策评估论文中都发现了问题，平均每篇 4.3 处，其中 842 篇至少有一处严重错误；在 100 篇的抽样中，人工评审确认了 461 处中的 449 处（97%）"
+
+- name: "Schwartz et al. 2026"
+  title: "An LLM Workflow That Reproduces, Improves, and Extends Published Economics Research"
+  date: 2026-09
+  venue: "NBER Working Paper"
+  paper: "https://www.nber.org/papers/w35782"
+  code: "https://github.com/MetaEconomics/AIDataEditorWorkflow"
+  section: "theory"
+  domain: [Economics]
+  key_result: "Run on 4,452 replication packages from five journals, the workflow flagged discrepancies in 3,460, made computations more than ten times faster in 496 and produced extensions consistent with the original design in 923"
+  key_result_zh: "在五家期刊的 4,452 份复现材料上运行，标出了 3,460 份中的不一致之处，使 496 份的计算提速十倍以上，并为 923 份生成了与原设计一致的扩展分析"
+
+- name: "Korinek 2025"
+  title: "AI Agents for Economic Research"
+  date: 2025-09
+  venue: "NBER Working Paper"
+  paper: "https://www.nber.org/papers/w34202"
+  code: null
+  project: "https://www.GenAIforEcon.org"
+  section: "surveys"
+  domain: [Economics]
+  focus: "A hands-on guide for economists who want to build LLM research agents"
+  focus_zh: "面向经济学者的 LLM 研究 agent 搭建实用指南"
+  key_result: "Covers literature review, econometric coding, data retrieval and the orchestration of multi-step research workflows, with working examples"
+  key_result_zh: "涵盖文献综述、计量代码编写、数据获取和多步研究流程的编排，并附可运行的示例"
+
+- name: "Ludwig & Mullainathan 2024"
+  title: "Machine Learning as a Tool for Hypothesis Generation"
+  date: 2023-03
+  venue: "Quarterly Journal of Economics 2024"
+  paper: "https://doi.org/10.1093/qje/qjad055"
+  code: null
+  section: "precursors"
+  landmark: true
+  domain: [Economics]
+  why: "Turns a predictive model into a source of hypotheses: a model given only mugshots explains up to half of the predictable variation in judges' detention decisions, and the features it uses become new, testable hypotheses"
+  why_zh: "把预测模型变成假设的来源：仅凭嫌疑人照片的模型能解释法官羁押决定中多达一半的可预测差异，模型依赖的特征由此成为可检验的新假设"
+
+- name: "Mullainathan & Rambachan 2026"
+  title: "From Predictive Algorithms to Automatic Generation of Anomalies"
+  date: 2024-04
+  venue: "Econometrica 2026"
+  paper: "https://arxiv.org/abs/2404.10111"
+  code: null
+  section: "precursors"
+  domain: [Economics]
+  why: "Casts the search for anomalies as a game between a theory and a falsifier; lotteries the algorithm generated drew expected-utility violations at Allais-paradox rates in incentivized experiments"
+  why_zh: "把寻找反常现象表述为理论与证伪者之间的博弈；算法生成的彩票在有激励的实验中引发了与阿莱悖论相当比例的期望效用违背"

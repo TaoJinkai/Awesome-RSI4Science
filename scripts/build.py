@@ -33,7 +33,7 @@ ORDERS = [0, 1, 2]
 IMPROVES = ["Artifact", "Weights", "Memory", "Skills", "Code", "Prompt", "Verifier", "WorldModel"]
 VERIFIERS = ["L1", "L2", "L3", "L4"]
 LOOPS = ["open", "partial", "closed"]
-DOMAINS = ["Math", "CS/ML", "Physics", "Chem", "Bio", "Materials", "Medicine", "Earth", "Finance", "General"]
+DOMAINS = ["Math", "CS/ML", "Physics", "Chem", "Bio", "Materials", "Medicine", "Earth", "Finance", "Economics", "General"]
 EVIDENCE = ["green", "yellow", "audit"]
 
 # sub-sections of the longest sections, in display order: key, English, Chinese
@@ -91,7 +91,7 @@ T = {
 }
 
 DOMAIN_ZH = {"Math": "数学", "CS/ML": "CS/ML", "Physics": "物理", "Chem": "化学", "Bio": "生物",
-             "Materials": "材料", "Medicine": "医学", "Earth": "地球", "Finance": "金融", "General": "通用"}
+             "Materials": "材料", "Medicine": "医学", "Earth": "地球", "Finance": "金融", "Economics": "经济学", "General": "通用"}
 IMPROVES_ZH = {"Artifact": "产物", "Weights": "权重", "Memory": "记忆", "Skills": "技能/工具",
                "Code": "代码/框架", "Prompt": "提示/策略", "Verifier": "验证器", "WorldModel": "世界模型"}
 
@@ -671,11 +671,12 @@ TOPIC_PAGES = [  # slug, domain value, English title, Chinese title
     ("medicine", "Medicine", "Medicine", "医学"),
     ("earth", "Earth", "Earth sciences", "地球科学"),
     ("finance", "Finance", "Finance", "金融"),
+    ("economics", "Economics", "Economics", "经济学"),
 ]
 TOPIC_OF = {d: (slug, en, zh) for slug, d, en, zh in TOPIC_PAGES}
 # Domains outside the main list's scope (the natural sciences and mathematics). Their entries
 # live only on their topic page and are left out of the main list, its counts and its figures.
-SEPARATE = ["Finance"]
+SEPARATE = ["Finance", "Economics"]
 SECTION_TITLE = {
     "l1": ("L1: Formally verified loops", "L1：形式化验证循环"),
     "l2": ("L2: Executable and simulated loops", "L2：可执行与仿真循环"),
@@ -708,15 +709,18 @@ FIELD_VENUES = {"Finance": [
         ("ICML", r"\bICML\b"), ("ICLR", r"\bICLR\b"), ("ACL, EMNLP and NAACL", r"\b(ACL|EMNLP|NAACL)\b")]),
     ("Working papers", "工作论文", [("NBER", r"^NBER\b"), ("SSRN", r"^SSRN\b"), ("CEPR", r"^CEPR\b")]),
 ]}
+FIELD_VENUES["Economics"] = [g for g in FIELD_VENUES["Finance"] if g[0] in ("Economics journals", "Working papers")]
 TOPIC_TEXT = {
     "en": {"all": "All topics", "main": "Main list", "other": "中文", "venues": "Venues",
-           "venues_intro": "The field's main journals, conferences and working-paper series. The number after a venue counts entries on this page that appeared there.",
+           "venues_intro": "The field's main venues. The number after a venue counts entries on this page that appeared there.",
            "science": "%d entries in the [main list](../README.md) are tagged %s. They are grouped here by primary verifier, landmarks first and the rest newest first. An entry tagged with several domains appears on each of their pages.",
-           "separate": "Finance lies outside the main list's scope, the natural sciences and mathematics, so its %d entries are kept on this page and are not counted in the main list or its figures. They are annotated in the same way. Backtests on historical market data count as execution (L2). Most reported gains come from a later window of the same market, and several entries under failure modes show how much of that can be leakage or search; they are best read alongside the systems."},
-    "zh": {"all": "全部主题", "main": "主列表", "other": "English", "venues": "期刊与会议",
-           "venues_intro": "该领域主要的期刊、会议和工作论文系列。名称后的数字是本页条目中发表于该处的篇数。",
+           "separate": {"Finance": "Finance lies outside the main list's scope, the natural sciences and mathematics, so its %d entries are kept on this page and are not counted in the main list or its figures. They are annotated in the same way. Backtests on historical market data count as execution (L2). Most reported gains come from a later window of the same market, and several entries under failure modes show how much of that can be leakage or search; they are best read alongside the systems.",
+                        "Economics": "Economics lies outside the main list's scope, the natural sciences and mathematics, so its %d entries are kept on this page and are not counted in the main list or its figures. They are annotated in the same way. Most concern empirical research carried out or checked by AI, where a round is judged by a regression, a replication package or a reviewer."}},
+    "zh": {"all": "全部主题", "main": "主列表", "other": "English", "venues": "发表渠道",
+           "venues_intro": "该领域主要的发表渠道。名称后的数字是本页条目中发表于该处的篇数。",
            "science": "[主列表](../../README_zh.md)中有 %d 条标注为%s。这里按主要验证器分组，先列标志性工作，其余按时间由新到旧。标注了多个领域的条目会出现在每个对应的页面上。",
-           "separate": "金融不在主列表的收录范围（自然科学与数学）之内，因此这 %d 条单独放在本页，不计入主列表的条目数和图。标注方式与主列表相同，在历史行情上回测算作执行类验证（L2）。多数系统报告的提升来自同一市场较晚时段的回测，失效模式部分的几篇表明，其中不少可能来自信息泄漏或反复搜索，宜与系统部分对照阅读。"},
+           "separate": {"Finance": "金融不在主列表的收录范围（自然科学与数学）之内，因此这 %d 条单独放在本页，不计入主列表的条目数和图。标注方式与主列表相同，在历史行情上回测算作执行类验证（L2）。多数系统报告的提升来自同一市场较晚时段的回测，失效模式部分的几篇表明，其中不少可能来自信息泄漏或反复搜索，宜与系统部分对照阅读。",
+                        "Economics": "经济学不在主列表的收录范围（自然科学与数学）之内，因此这 %d 条单独放在本页，不计入主列表的条目数和图。标注方式与主列表相同。这里多数条目讨论由 AI 执行或检查的实证研究，每一轮的裁定依据是回归结果、复现材料或评审意见。"}},
 }
 
 
@@ -741,7 +745,7 @@ def topic_page(entries, slug, domain, lang):
         nav = "[All topics](README.md) · [Main list](../README.md) · [中文](zh/%s.md)" % slug
     else:
         nav = "[全部主题](README.md) · [主列表](../../README_zh.md) · [English](../%s.md)" % slug
-    intro = t["separate"] % len(entries) if domain in SEPARATE else t["science"] % (len(entries), title)
+    intro = t["separate"][domain] % len(entries) if domain in SEPARATE else t["science"] % (len(entries), title)
     lines = ["# %s" % title, "", nav, "", intro, ""]
     for sec in TOPIC_SECTIONS:
         es = by_date([e for e in entries if e["section"] == sec])
@@ -777,11 +781,11 @@ def render_topics(entries):
     out[TOPICS / "README.md"] = "\n".join([
         "# Topics", "", "[Main list](../README.md) · [中文](zh/README.md) · [Papers by venue](../papers/README.md)", "",
         "The main list is organized by what verifies each round. These pages regroup its entries by domain, so that a reader "
-        "from one field can find the systems that work on its problems. Finance has a page of its own and is not part of the main list.", "",
+        "from one field can find the systems that work on its problems. Finance and economics have pages of their own and are not part of the main list.", "",
     ] + rows["en"] + ["", foot % ("Generated from", "../", "by", "; please edit the data file rather than these pages."), ""])
     out[TOPICS / "zh" / "README.md"] = "\n".join([
         "# 按领域浏览", "", "[主列表](../../README_zh.md) · [English](../README.md) · [按会议与期刊浏览论文](../../papers/README.md)", "",
-        "主列表按每一轮由什么验证来组织，这里按领域重新归类，方便各领域的读者找到与本领域问题相关的系统。金融单独成页，不在主列表之内。", "",
+        "主列表按每一轮由什么验证来组织，这里按领域重新归类，方便各领域的读者找到与本领域问题相关的系统。金融和经济学各自单独成页，不在主列表之内。", "",
     ] + rows["zh"] + ["", foot % ("由", "../../", "经", " 生成，请修改数据文件，不要直接编辑这些页面。"), ""])
     return out
 

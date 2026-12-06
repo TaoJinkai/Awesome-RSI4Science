@@ -156,7 +156,7 @@ Finance lies outside the main list's scope, the natural sciences and mathematics
 
 ## Venues
 
-The field's main journals, conferences and working-paper series. The number after a venue counts entries on this page that appeared there.
+The field's main venues. The number after a venue counts entries on this page that appeared there.
 
 - **Finance journals**: Journal of Finance, Journal of Financial Economics, Review of Financial Studies, Journal of Financial and Quantitative Analysis, Review of Finance, Management Science, Annual Review of Financial Economics (1)
 - **Economics journals**: American Economic Review, Econometrica, Journal of Political Economy, Quarterly Journal of Economics, Review of Economic Studies, Journal of Economic Literature (1)

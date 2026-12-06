@@ -154,9 +154,9 @@
   以回测指标为奖励、用强化学习搜索公式化 alpha 因子组合；多数 LLM 因子挖掘系统都以它为基线。<br>
   <sub>2023-05 · KDD 2023 (ADS)</sub>
 
-## 期刊与会议
+## 发表渠道
 
-该领域主要的期刊、会议和工作论文系列。名称后的数字是本页条目中发表于该处的篇数。
+该领域主要的发表渠道。名称后的数字是本页条目中发表于该处的篇数。
 
 - **金融学期刊**: Journal of Finance, Journal of Financial Economics, Review of Financial Studies, Journal of Financial and Quantitative Analysis, Review of Finance, Management Science, Annual Review of Financial Economics (1)
 - **经济学期刊**: American Economic Review, Econometrica, Journal of Political Economy, Quarterly Journal of Economics, Review of Economic Studies, Journal of Economic Literature (1)
