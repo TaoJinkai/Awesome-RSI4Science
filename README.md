@@ -20,7 +20,7 @@ This list collects work on AI systems that become better at scientific tasks thr
 ## Contents
 
 - **Overview**: [News](#news) · [Perspective](#perspective) · [Landscape](#landscape) · [Suggested reading](#suggested-reading) · [Scope and annotation](#scope-and-annotation)
-- **Guides**: [Roadmap](roadmap/README.md), a reading path in ten stages · [Papers by venue](papers/README.md), every paper filed by conference, journal or year · [Topics](topics/README.md), the list regrouped by domain
+- **Guides**: [Roadmap](roadmap/README.md), a reading path in ten stages · [Papers by venue](papers/README.md), every paper filed by conference, journal or year · [Topics](topics/README.md), the list regrouped by domain, with finance on a page of its own
 - **The list**
   - [L1: Formally verified loops](#l1-formally-verified-loops)
   - [L2: Executable and simulated loops](#l2-executable-and-simulated-loops)

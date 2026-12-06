@@ -2,10 +2,12 @@
 
 [All venues](../README.md) · [Main list](../../README.md)
 
-8 papers in this list appeared at ACL, 2025 to 2026. Newest first; workshop papers and other tracks are marked under the title.
+10 papers in this list appeared at ACL, 2025 to 2026. Newest first; workshop papers and other tracks are marked under the title.
 
 ## 2026
 
+- **CogAlpha**: [Cognitive Alpha Mining via LLM-Driven Code-Based Evolution](https://arxiv.org/abs/2511.18850)<br>
+  <sub>listed under [Finance](../../topics/finance.md)</sub>
 - **BadScientist**: [Can a Research Agent Write Convincing but Unsound Papers that Fool LLM Reviewers?](https://arxiv.org/abs/2510.18003) · [code](https://github.com/Bad-Scientist/BadScientist) · [project](https://bad-scientist.github.io/)<br>
   <sub>listed under [Failure modes](../../README.md#failure-modes-and-safety)</sub>
 - **ResearchBench**: [Benchmarking LLMs in Scientific Discovery via Inspiration-Based Task Decomposition](https://arxiv.org/abs/2503.21248) · [project](https://ankitala.github.io/ResearchBench/)<br>
@@ -21,6 +23,8 @@
   <sub>listed under [Failure modes](../../README.md#failure-modes-and-safety)</sub>
 - **Dolphin**: [Moving Towards Closed-loop Auto-research through Thinking, Practice, and Feedback](https://arxiv.org/abs/2501.03916) · [code](https://github.com/InternScience/Dolphin) · [project](https://alpha-innovator.github.io/Dolphin-project-page/)<br>
   <sub>listed under [L2 Execution](../../README.md#l2-executable-and-simulated-loops)</sub>
+- **InvestorBench**: [A Benchmark for Financial Decision-Making Tasks with LLM-based Agent](https://arxiv.org/abs/2412.18174)<br>
+  <sub>listed under [Finance](../../topics/finance.md)</sub>
 - **VirSci**: [Many Heads Are Better Than One: Improved Scientific Idea Generation by A LLM-Based Multi-Agent System](https://arxiv.org/abs/2410.09403) · [code](https://github.com/InternScience/Virtual-Scientists) · [project](https://renqichen.github.io/Virtual-Scientists/)<br>
   <sub>listed under [L4 Judgment](../../README.md#l4-judgment-driven-research-agents)</sub>
 - **Gödel Agent**: [A Self-Referential Agent Framework for Recursive Self-Improvement](https://arxiv.org/abs/2410.04444) · [code](https://github.com/Arvid-pku/Godel_Agent)<br>

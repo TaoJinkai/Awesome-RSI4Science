@@ -2,7 +2,7 @@
 
 [Main list](../README.md) · [中文](zh/README.md) · [Papers by venue](../papers/README.md)
 
-The main list is organized by what verifies each round. These pages regroup its entries by domain, so that a reader from one field can find the systems that work on its problems.
+The main list is organized by what verifies each round. These pages regroup its entries by domain, so that a reader from one field can find the systems that work on its problems. Finance has a page of its own and is not part of the main list.
 
 - [Mathematics](math.md) · 102 entries
 - [Computer science and machine learning](cs-ml.md) · 117 entries
@@ -12,5 +12,6 @@ The main list is organized by what verifies each round. These pages regroup its 
 - [Materials](materials.md) · 36 entries
 - [Medicine](medicine.md) · 9 entries
 - [Earth sciences](earth.md) · 5 entries
+- [Finance](finance.md) · 43 entries · kept out of the main list
 
 <sub>Generated from [`data/papers.yaml`](../data/papers.yaml) by `scripts/build.py`; please edit the data file rather than these pages.</sub>

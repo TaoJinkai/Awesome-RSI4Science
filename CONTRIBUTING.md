@@ -8,7 +8,9 @@ Contributions of three kinds are welcome.
 
 ## Editing the list
 
-All paper lists, counts and figures are generated from one file: [`data/papers.yaml`](data/papers.yaml). This includes the lists in both READMEs, the pages under [`papers/`](papers/README.md), which file every paper by conference, journal or year, and the pages under [`topics/`](topics/README.md), which regroup the list by domain. The section on organizations and programs is generated in the same way from [`data/orgs.yaml`](data/orgs.yaml), where each entry needs a summary in English and Chinese drawn from the organization's own publications. Please don't edit generated text by hand; the build overwrites it.
+All paper lists, counts and figures are generated from one file: [`data/papers.yaml`](data/papers.yaml). This includes the lists in both READMEs, the pages under [`papers/`](papers/README.md), which file every paper by conference, journal or year, and the pages under [`topics/`](topics/README.md), which regroup the list by domain.
+
+Finance lies outside the main list's scope, the natural sciences and mathematics, and is listed only on [its topic page](topics/finance.md). Give every finance entry `domain: [Finance]`, whatever its section; the build then keeps it out of the main list, its counts and its figures. Backtests on historical market data count as L2. The section on organizations and programs is generated in the same way from [`data/orgs.yaml`](data/orgs.yaml), where each entry needs a summary in English and Chinese drawn from the organization's own publications. Please don't edit generated text by hand; the build overwrites it.
 
 ```bash
 pip install -r requirements.txt   # PyYAML; HarfBuzz and fontTools set the type in the figures
@@ -37,7 +39,7 @@ The figures are drawn from the fonts in [`scripts/fonts`](scripts/fonts) (Bodoni
   improves: [Code]                   # Artifact | Weights | Memory | Skills | Code | Prompt | Verifier | WorldModel
   verifier: [L2]                     # L1 | L2 | L3 | L4, primary first
   loop: closed                       # open | partial | closed
-  domain: [CS/ML]                    # Math | CS/ML | Physics | Chem | Bio | Materials | Medicine | Earth | General
+  domain: [CS/ML]                    # Math | CS/ML | Physics | Chem | Bio | Materials | Medicine | Earth | Finance | General
   evidence: green                    # green | yellow | audit
   key_result: "SWE-bench 20.0% → 50.0% over 80 rounds of self-modification"
   key_result_zh: "80 轮自我修改后 SWE-bench 从 20.0% 升到 50.0%"   # optional

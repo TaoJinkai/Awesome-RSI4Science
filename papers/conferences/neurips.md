@@ -2,7 +2,7 @@
 
 [All venues](../README.md) · [Main list](../../README.md)
 
-61 papers in this list appeared at NeurIPS, 2022 to 2026. Newest first; workshop papers and other tracks are marked under the title.
+64 papers in this list appeared at NeurIPS, 2022 to 2026. Newest first; workshop papers and other tracks are marked under the title.
 
 ## 2026
 
@@ -97,8 +97,12 @@
   <sub>listed under [L2 Execution](../../README.md#l2-executable-and-simulated-loops)</sub>
 - **ALE-Bench**: [A Benchmark for Long-Horizon Objective-Driven Algorithm Engineering](https://arxiv.org/abs/2506.09050)<br>
   <sub>Datasets and Benchmarks · listed under [Benchmarks](../../README.md#benchmarks)</sub>
+- ★ **RD-Agent(Q)**: [R&D-Agent-Quant: A Multi-Agent Framework for Data-Centric Factors and Model Joint Optimization](https://arxiv.org/abs/2505.15155) · [code](https://github.com/microsoft/RD-Agent)<br>
+  <sub>listed under [Finance](../../topics/finance.md)</sub>
 - **MLR-Bench**: [Evaluating AI Agents on Open-Ended Machine Learning Research](https://arxiv.org/abs/2505.19955) · [code](https://github.com/chchenhui/mlrbench) · [project](https://chchenhui.github.io/mlrbench/)<br>
   <sub>Datasets and Benchmarks · listed under [Benchmarks](../../README.md#benchmarks)</sub>
+- **DeepFund**: [Time Travel is Cheating: Going Live with DeepFund for Real-Time Fund Investment Benchmarking](https://arxiv.org/abs/2505.11065) · [code](https://github.com/HKUSTDial/DeepFund)<br>
+  <sub>Datasets and Benchmarks · listed under [Finance](../../topics/finance.md)</sub>
 - **AI-Researcher**: [Autonomous Scientific Innovation](https://arxiv.org/abs/2505.18705) · [code](https://github.com/HKUDS/AI-Researcher) · [project](https://autoresearcher.github.io/)<br>
   <sub>listed under [Precursors](../../README.md#precursors)</sub>
 - **Absolute Zero**: [Reinforced Self-play Reasoning with Zero Data](https://arxiv.org/abs/2505.03335) · [code](https://github.com/LeapLabTHU/Absolute-Zero-Reasoner) · [project](https://andrewzh112.github.io/absolute-zero-reasoner/)<br>
@@ -116,6 +120,8 @@
   <sub>listed under [L2 Execution](../../README.md#l2-executable-and-simulated-loops)</sub>
 - **SciCode**: [A Research Coding Benchmark Curated by Scientists](https://arxiv.org/abs/2407.13168) · [code](https://github.com/scicode-bench/SciCode) · [project](https://scicode-bench.github.io/)<br>
   <sub>Datasets and Benchmarks · listed under [Benchmarks](../../README.md#benchmarks)</sub>
+- **FinCon**: [A Synthesized LLM Multi-Agent System with Conceptual Verbal Reinforcement for Enhanced Financial Decision Making](https://arxiv.org/abs/2407.06567) · [code](https://github.com/The-FinAI/FinCon)<br>
+  <sub>listed under [Finance](../../topics/finance.md)</sub>
 - **StreamBench**: [Towards Benchmarking Continuous Improvement of Language Agents](https://arxiv.org/abs/2406.08747) · [code](https://github.com/stream-bench/stream-bench) · [project](https://stream-bench.github.io/)<br>
   <sub>Datasets and Benchmarks · listed under [Benchmarks](../../README.md#benchmarks)</sub>
 - ★ **Minimo**: [Learning Formal Mathematics From Intrinsic Motivation](https://arxiv.org/abs/2407.00695) · [code](https://github.com/gpoesia/minimo)<br>

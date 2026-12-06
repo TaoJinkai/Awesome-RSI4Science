@@ -33,7 +33,7 @@ ORDERS = [0, 1, 2]
 IMPROVES = ["Artifact", "Weights", "Memory", "Skills", "Code", "Prompt", "Verifier", "WorldModel"]
 VERIFIERS = ["L1", "L2", "L3", "L4"]
 LOOPS = ["open", "partial", "closed"]
-DOMAINS = ["Math", "CS/ML", "Physics", "Chem", "Bio", "Materials", "Medicine", "Earth", "General"]
+DOMAINS = ["Math", "CS/ML", "Physics", "Chem", "Bio", "Materials", "Medicine", "Earth", "Finance", "General"]
 EVIDENCE = ["green", "yellow", "audit"]
 
 # sub-sections of the longest sections, in display order: key, English, Chinese
@@ -91,7 +91,7 @@ T = {
 }
 
 DOMAIN_ZH = {"Math": "数学", "CS/ML": "CS/ML", "Physics": "物理", "Chem": "化学", "Bio": "生物",
-             "Materials": "材料", "Medicine": "医学", "Earth": "地球", "General": "通用"}
+             "Materials": "材料", "Medicine": "医学", "Earth": "地球", "Finance": "金融", "General": "通用"}
 IMPROVES_ZH = {"Artifact": "产物", "Weights": "权重", "Memory": "记忆", "Skills": "技能/工具",
                "Code": "代码/框架", "Prompt": "提示/策略", "Verifier": "验证器", "WorldModel": "世界模型"}
 
@@ -476,15 +476,19 @@ CONFERENCES = [  # slug, display name, pattern; first match wins
     ("cvpr", "CVPR", r"\bCVPR\b"), ("iccv", "ICCV", r"\bICCV\b"), ("eccv", "ECCV", r"\bECCV\b"),
     ("corl", "CoRL", r"\bCoRL\b"), ("icra", "ICRA", r"\bICRA\b"), ("rss", "RSS", r"\bRSS\b"),
     ("sigir", "SIGIR", r"\bSIGIR \d{4}"), ("itp", "ITP", r"\bITP\b"), ("ijcar", "IJCAR", r"\bIJCAR\b"),
-    ("cade", "CADE", r"\bCADE\b"), ("cav", "CAV", r"\bCAV\b"),
+    ("cade", "CADE", r"\bCADE\b"), ("cav", "CAV", r"\bCAV\b"), ("icaif", "ICAIF", r"\bICAIF\b"),
 ]
 JOURNALS = [
     ("nature", "Nature", r"^Nature (19|20)\d\d$"), ("science", "Science", r"^Science\b"), ("cell", "Cell", r"^Cell\b"),
     ("pnas", "PNAS", r"^PNAS\b"), ("jacs", "JACS", r"^JACS\b"),
     ("nature-portfolio", "Nature Portfolio journals", r"^(Nature [A-Z]|npj )"), ("tmlr", "TMLR", r"^TMLR\b"),
+    ("finance-economics", "Finance and economics journals",
+     r"^(Journal of Finance|Journal of Financial|Review of Financial Studies|Review of Finance|Management Science|"
+     r"Annual Review of Financial|Quantitative Finance|Mathematical Finance|American Economic Review|Econometrica|"
+     r"Journal of Political Economy|Quarterly Journal of Economics|Review of Economic Studies|Journal of Economic Literature)\b"),
     ("other-journals", "Other journals", r"."),
 ]
-PREPRINT = r"^(arXiv|bioRxiv|medRxiv|ChemRxiv|Preprints\.org|Research Square)"
+PREPRINT = r"^(arXiv|bioRxiv|medRxiv|ChemRxiv|Preprints\.org|Research Square|SSRN|NBER|CEPR|Zenodo)"
 REPORT = r"GitHub|[Rr]eport|framework|primer|blog"
 SECTION_LINK = {
     "surveys": ("Surveys", "surveys-and-position-papers"), "l1": ("L1 Proof", "l1-formally-verified-loops"),
@@ -524,7 +528,7 @@ def venue_info(e):
         return "other", "other", "Reports and software", e["date"][:4], v
     for slug, name, pat in JOURNALS:
         if re.search(pat, v):
-            return "journal", slug, name, year, journal_name(v) if slug in ("nature-portfolio", "other-journals") else ""
+            return "journal", slug, name, year, journal_name(v) if slug in ("nature-portfolio", "finance-economics", "other-journals") else ""
 
 
 def unique_papers(entries):
@@ -544,6 +548,9 @@ def unique_papers(entries):
 
 
 def listed(e, up):
+    t = separate_topic(e)
+    if t:
+        return "[%s](%stopics/%s.md)" % (TOPIC_OF[t][1], up, TOPIC_OF[t][0])
     return ", ".join("[%s](%sREADME.md#%s)" % (SECTION_LINK[s][0], up, SECTION_LINK[s][1]) for s in e["sections"])
 
 
@@ -663,8 +670,12 @@ TOPIC_PAGES = [  # slug, domain value, English title, Chinese title
     ("materials", "Materials", "Materials", "材料"),
     ("medicine", "Medicine", "Medicine", "医学"),
     ("earth", "Earth", "Earth sciences", "地球科学"),
+    ("finance", "Finance", "Finance", "金融"),
 ]
 TOPIC_OF = {d: (slug, en, zh) for slug, d, en, zh in TOPIC_PAGES}
+# Domains outside the main list's scope (the natural sciences and mathematics). Their entries
+# live only on their topic page and are left out of the main list, its counts and its figures.
+SEPARATE = ["Finance"]
 SECTION_TITLE = {
     "l1": ("L1: Formally verified loops", "L1：形式化验证循环"),
     "l2": ("L2: Executable and simulated loops", "L2：可执行与仿真循环"),
@@ -678,16 +689,48 @@ SECTION_TITLE = {
     "precursors": ("Precursors", "前身工作"),
 }
 TOPIC_SECTIONS = SYSTEM_SECTIONS + ["benchmarks", "risks", "theory", "surveys", "precursors"]
+# Venues of the finance field, shown on its page with the number of entries from each.
+FIELD_VENUES = {"Finance": [
+    ("Finance journals", "金融学期刊", [
+        ("Journal of Finance", r"^Journal of Finance\b"), ("Journal of Financial Economics", r"^Journal of Financial Economics\b"),
+        ("Review of Financial Studies", r"^Review of Financial Studies\b"),
+        ("Journal of Financial and Quantitative Analysis", r"^Journal of Financial and Quantitative Analysis\b"),
+        ("Review of Finance", r"^Review of Finance\b"), ("Management Science", r"^Management Science\b"),
+        ("Annual Review of Financial Economics", r"^Annual Review of Financial Economics\b")]),
+    ("Economics journals", "经济学期刊", [
+        ("American Economic Review", r"^American Economic Review\b"), ("Econometrica", r"^Econometrica\b"),
+        ("Journal of Political Economy", r"^Journal of Political Economy\b"),
+        ("Quarterly Journal of Economics", r"^Quarterly Journal of Economics\b"),
+        ("Review of Economic Studies", r"^Review of Economic Studies\b"),
+        ("Journal of Economic Literature", r"^Journal of Economic Literature\b")]),
+    ("Conferences", "会议", [
+        ("ACM ICAIF", r"\bICAIF\b"), ("KDD", r"\bKDD\b"), ("AAAI", r"\bAAAI\b"), ("NeurIPS", r"\bNeurIPS\b"),
+        ("ICML", r"\bICML\b"), ("ICLR", r"\bICLR\b"), ("ACL, EMNLP and NAACL", r"\b(ACL|EMNLP|NAACL)\b")]),
+    ("Working papers", "工作论文", [("NBER", r"^NBER\b"), ("SSRN", r"^SSRN\b"), ("CEPR", r"^CEPR\b")]),
+]}
 TOPIC_TEXT = {
-    "en": {"all": "All topics", "main": "Main list", "other": "中文",
-           "science": "%d entries in the [main list](../README.md) are tagged %s. They are grouped here by primary verifier, landmarks first and the rest newest first. An entry tagged with several domains appears on each of their pages."},
-    "zh": {"all": "全部主题", "main": "主列表", "other": "English",
-           "science": "[主列表](../../README_zh.md)中有 %d 条标注为%s。这里按主要验证器分组，先列标志性工作，其余按时间由新到旧。标注了多个领域的条目会出现在每个对应的页面上。"},
+    "en": {"all": "All topics", "main": "Main list", "other": "中文", "venues": "Venues",
+           "venues_intro": "The field's main journals, conferences and working-paper series. The number after a venue counts entries on this page that appeared there.",
+           "science": "%d entries in the [main list](../README.md) are tagged %s. They are grouped here by primary verifier, landmarks first and the rest newest first. An entry tagged with several domains appears on each of their pages.",
+           "separate": "Finance lies outside the main list's scope, the natural sciences and mathematics, so its %d entries are kept on this page and are not counted in the main list or its figures. They are annotated in the same way. Backtests on historical market data count as execution (L2). Most reported gains come from a later window of the same market, and several entries under failure modes show how much of that can be leakage or search; they are best read alongside the systems."},
+    "zh": {"all": "全部主题", "main": "主列表", "other": "English", "venues": "期刊与会议",
+           "venues_intro": "该领域主要的期刊、会议和工作论文系列。名称后的数字是本页条目中发表于该处的篇数。",
+           "science": "[主列表](../../README_zh.md)中有 %d 条标注为%s。这里按主要验证器分组，先列标志性工作，其余按时间由新到旧。标注了多个领域的条目会出现在每个对应的页面上。",
+           "separate": "金融不在主列表的收录范围（自然科学与数学）之内，因此这 %d 条单独放在本页，不计入主列表的条目数和图。标注方式与主列表相同，在历史行情上回测算作执行类验证（L2）。多数系统报告的提升来自同一市场较晚时段的回测，失效模式部分的几篇表明，其中不少可能来自信息泄漏或反复搜索，宜与系统部分对照阅读。"},
 }
 
 
+def separate_topic(e):
+    return next((d for d in as_list(e.get("domain")) if d in SEPARATE), None)
+
+
+def in_main_list(e):
+    return separate_topic(e) is None
+
+
 def topic_entries(entries, domain):
-    return [e for e in entries if domain in as_list(e.get("domain"))]
+    pool = entries if domain in SEPARATE else [e for e in entries if in_main_list(e)]
+    return [e for e in pool if domain in as_list(e.get("domain"))]
 
 
 def topic_page(entries, slug, domain, lang):
@@ -698,7 +741,7 @@ def topic_page(entries, slug, domain, lang):
         nav = "[All topics](README.md) · [Main list](../README.md) · [中文](zh/%s.md)" % slug
     else:
         nav = "[全部主题](README.md) · [主列表](../../README_zh.md) · [English](../%s.md)" % slug
-    intro = t["science"] % (len(entries), title)
+    intro = t["separate"] % len(entries) if domain in SEPARATE else t["science"] % (len(entries), title)
     lines = ["# %s" % title, "", nav, "", intro, ""]
     for sec in TOPIC_SECTIONS:
         es = by_date([e for e in entries if e["section"] == sec])
@@ -706,6 +749,15 @@ def topic_page(entries, slug, domain, lang):
             es = [e for e in es if e.get("landmark")] + [e for e in es if not e.get("landmark")]
             lines += ["## %s" % SECTION_TITLE[sec][0 if lang == "en" else 1], ""]
             lines += [render_entry(sec, e, lang) for e in es] + [""]
+    if domain in FIELD_VENUES:
+        lines += ["## %s" % t["venues"], "", t["venues_intro"], ""]
+        for g_en, g_zh, vs in FIELD_VENUES[domain]:
+            names = []
+            for name, pat in vs:
+                n = sum(1 for e in entries if re.search(pat, e["venue"]))
+                names.append("%s (%d)" % (name, n) if n else name)
+            lines.append("- **%s**: %s" % (g_en if lang == "en" else g_zh, ", ".join(names)))
+        lines.append("")
     return "\n".join(lines)
 
 
@@ -718,17 +770,18 @@ def render_topics(entries):
             continue
         out[TOPICS / ("%s.md" % slug)] = topic_page(es, slug, domain, "en")
         out[TOPICS / "zh" / ("%s.md" % slug)] = topic_page(es, slug, domain, "zh")
-        rows["en"].append("- [%s](%s.md) · %d entries" % (en, slug, len(es)))
-        rows["zh"].append("- [%s](%s.md) · %d 条" % (zh, slug, len(es)))
+        apart = domain in SEPARATE
+        rows["en"].append("- [%s](%s.md) · %d entries%s" % (en, slug, len(es), " · kept out of the main list" if apart else ""))
+        rows["zh"].append("- [%s](%s.md) · %d 条%s" % (zh, slug, len(es), " · 不在主列表之内" if apart else ""))
     foot = "<sub>%s [`data/papers.yaml`](%sdata/papers.yaml) %s `scripts/build.py`%s</sub>"
     out[TOPICS / "README.md"] = "\n".join([
         "# Topics", "", "[Main list](../README.md) · [中文](zh/README.md) · [Papers by venue](../papers/README.md)", "",
         "The main list is organized by what verifies each round. These pages regroup its entries by domain, so that a reader "
-        "from one field can find the systems that work on its problems.", "",
+        "from one field can find the systems that work on its problems. Finance has a page of its own and is not part of the main list.", "",
     ] + rows["en"] + ["", foot % ("Generated from", "../", "by", "; please edit the data file rather than these pages."), ""])
     out[TOPICS / "zh" / "README.md"] = "\n".join([
         "# 按领域浏览", "", "[主列表](../../README_zh.md) · [English](../README.md) · [按会议与期刊浏览论文](../../papers/README.md)", "",
-        "主列表按每一轮由什么验证来组织，这里按领域重新归类，方便各领域的读者找到与本领域问题相关的系统。", "",
+        "主列表按每一轮由什么验证来组织，这里按领域重新归类，方便各领域的读者找到与本领域问题相关的系统。金融单独成页，不在主列表之内。", "",
     ] + rows["zh"] + ["", foot % ("由", "../../", "经", " 生成，请修改数据文件，不要直接编辑这些页面。"), ""])
     return out
 
@@ -1235,6 +1288,7 @@ def main():
     args = ap.parse_args()
 
     entries = validate(yaml.safe_load(DATA.read_text(encoding="utf-8")) or [])
+    every, entries = entries, [e for e in entries if in_main_list(e)]
     orgs = validate_orgs(yaml.safe_load(ORGS.read_text(encoding="utf-8")) or [])
     outputs = {}
     for lang, path in READMES.items():
@@ -1248,8 +1302,8 @@ def main():
         doc = replace_block(doc, "orgs", render_orgs(orgs, lang), path)
         doc = replace_block(doc, "example", render_example(entries, lang), path)
         outputs[path] = doc
-    outputs.update(render_papers(entries))
-    outputs.update(render_topics(entries))
+    outputs.update(render_papers(every))
+    outputs.update(render_topics(every))
     suffix = {"en": "", "zh": "-zh"}
     for lang in ["en", "zh"]:
         for mode in ["light", "dark"]:
@@ -1266,14 +1320,14 @@ def main():
         if stale:
             fail("out of date: %s (run `python scripts/build.py`)"
                  % ", ".join(str(p.relative_to(ROOT)) for p in stale))
-        print("ok: %d entries, generated files up to date" % len(entries))
+        print("ok: %d entries (%d in the main list), generated files up to date" % (len(every), len(entries)))
         return
     for p in extra:
         p.unlink()
     for p in stale:
         p.parent.mkdir(parents=True, exist_ok=True)
         p.write_text(outputs[p], encoding="utf-8")
-    print("built %d entries; updated %d file(s)" % (len(entries), len(stale)))
+    print("built %d entries (%d in the main list); updated %d file(s)" % (len(every), len(entries), len(stale)))
 
 
 if __name__ == "__main__":
