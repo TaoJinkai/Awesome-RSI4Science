@@ -2,7 +2,7 @@
 
 [Main list](../README.md) · [中文](../README_zh.md)
 
-All 469 papers in the list, each filed once by where it appeared. Workshop papers are filed under the host conference. Preprints are filed under arXiv by the year of their first version and move to their venue once published. Each entry links to the paper, and to its code, project page and blog post where these exist (213, 71 and 62 papers), and back to the section of the main list that discusses it.
+All 473 papers in the list, each filed once by where it appeared. Workshop papers are filed under the host conference. Preprints are filed under arXiv by the year of their first version and move to their venue once published. Each entry links to the paper, and to its code, project page and blog post where these exist (216, 73 and 62 papers), and back to the section of the main list that discusses it.
 
 本目录按发表的会议或期刊归档列表中的全部论文，每篇只出现一次；workshop 论文归入所属会议。预印本按首个版本的年份放在 arXiv 下，正式发表后移到对应会议或期刊。每条给出论文、代码、项目主页和博客链接，并链回主列表中的相应分区。
 
@@ -66,7 +66,7 @@ Also tracked, with no papers in the list yet: AISTATS, AAMAS, ICCV, ECCV, CoRL, 
 
 ## Preprints
 
-- [2026](arxiv/2026.md) · 137 papers
+- [2026](arxiv/2026.md) · 140 papers
 - [2025](arxiv/2025.md) · 71 papers
 - [2024](arxiv/2024.md) · 7 papers
 - [2023](arxiv/2023.md) · 1 paper
@@ -79,6 +79,6 @@ Also tracked, with no papers in the list yet: AISTATS, AAMAS, ICCV, ECCV, CoRL, 
 
 ## Other
 
-- [Reports and software](other.md) · 18 items
+- [Reports and software](other.md) · 19 items
 
-<sub>229 published, 222 preprints, 18 other. Generated from [`data/papers.yaml`](../data/papers.yaml) by `scripts/build.py`; please edit the data file rather than these pages.</sub>
+<sub>229 published, 225 preprints, 19 other. Generated from [`data/papers.yaml`](../data/papers.yaml) by `scripts/build.py`; please edit the data file rather than these pages.</sub>
