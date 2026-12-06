@@ -20,7 +20,7 @@ This list collects work on AI systems that become better at scientific tasks thr
 ## Contents
 
 - **Overview**: [News](#news) · [Perspective](#perspective) · [Landscape](#landscape) · [Suggested reading](#suggested-reading) · [Scope and annotation](#scope-and-annotation)
-- **Guides**: [Roadmap](roadmap/README.md), a reading path in ten stages · [Papers by venue](papers/README.md), every paper filed by conference, journal or year · [Topics](topics/README.md), the list regrouped by domain, with finance and economics on pages of their own
+- **Guides**: [Roadmap](roadmap/README.md), a reading path in ten stages · [Papers by venue](papers/README.md), every paper filed by conference, journal or year, also as [BibTeX](papers/papers.bib) and [JSON](papers/papers.json) · [Topics](topics/README.md), the list regrouped by domain, with finance and economics on pages of their own
 - **The list**
   - [L1: Formally verified loops](#l1-formally-verified-loops)
   - [L2: Executable and simulated loops](#l2-executable-and-simulated-loops)
@@ -192,14 +192,14 @@ Each entry in the lists below gives the paper and its links, a short statement o
 - **Improves**: Artifact, Weights, Memory, Skills, Code, Prompt, Verifier or WorldModel.
 - **Verifier**: L1 proof, L2 execution or simulation, L3 physical experiment, L4 human or model judgment. Each system is listed under its primary verifier.
 - **Loop**: closed if rounds run without human intervention; partial if humans carry out key steps in each round; open if a human acts in every round.
-- **Evidence**: ● gains reported over at least two rounds that hold on held-out problems or real outcomes; ○ a single step, in-distribution only, or anecdotal; ? not yet assessed.
+- **Evidence**: ● gains reported over at least two rounds that hold on held-out problems or real outcomes; ○ a single step, in-distribution only, or anecdotal; ? not yet assessed. A ● is followed by the table or figure that shows the evidence, e.g. ● (Table 2), so the rating can be checked.
 
 Read together, an entry looks like this:
 
 <!-- BEGIN:example -->
 - ★ **AlphaProof**: [Olympiad-level formal mathematical reasoning with reinforcement learning](https://www.nature.com/articles/s41586-025-09833-y) · [blog](https://deepmind.google/blog/ai-solves-imo-problems-at-silver-medal-level/)<br>
   RL on millions of autoformalized problems plus test-time RL: 3/5 non-geometry IMO 2024 problems (silver with AlphaGeometry 2).<br>
-  <sub>2025-11 · Nature 2025 · Order 1 (agent) · Improves: Weights · Loop: closed · Math · Evidence ●</sub>
+  <sub>2025-11 · Nature 2025 · Order 1 (agent) · Improves: Weights · Loop: closed · Math · Evidence ● (Fig. 3; Table 1)</sub>
 <!-- END:example -->
 
 AlphaProof retrains its own weights on the proofs it finds (order 1), runs its rounds without human intervention (closed loop) and reports gains that hold on held-out problems (●). A ★ marks a landmark, a paper that opened or redirected a line of work; landmarks come first in their section. The three longest sections, L2, Benchmarks and Failure modes, are divided by topic.
@@ -216,28 +216,28 @@ The verifier is a proof assistant or another exact checker. Because checking is 
 <!-- BEGIN:l1 -->
 - ★ **AlphaProof**: [Olympiad-level formal mathematical reasoning with reinforcement learning](https://www.nature.com/articles/s41586-025-09833-y) · [blog](https://deepmind.google/blog/ai-solves-imo-problems-at-silver-medal-level/)<br>
   RL on millions of autoformalized problems plus test-time RL: 3/5 non-geometry IMO 2024 problems (silver with AlphaGeometry 2).<br>
-  <sub>2025-11 · Nature 2025 · Order 1 (agent) · Improves: Weights · Loop: closed · Math · Evidence ●</sub>
+  <sub>2025-11 · Nature 2025 · Order 1 (agent) · Improves: Weights · Loop: closed · Math · Evidence ● (Fig. 3; Table 1)</sub>
 - ★ **Minimo**: [Learning Formal Mathematics From Intrinsic Motivation](https://arxiv.org/abs/2407.00695) · [code](https://github.com/gpoesia/minimo)<br>
   From axioms only, conjectures grow harder each iteration; held-out textbook theorems increasingly proved.<br>
-  <sub>2024-06 · NeurIPS 2024 · Order 1 (agent) · Improves: Weights · Loop: closed · Math · Evidence ●</sub>
+  <sub>2024-06 · NeurIPS 2024 · Order 1 (agent) · Improves: Weights · Loop: closed · Math · Evidence ● (Fig. 4; Fig. 2)</sub>
 - ★ **DeepSeek-Prover**: [Advancing Theorem Proving in LLMs through Large-Scale Synthetic Data](https://arxiv.org/abs/2405.14333)<br>
   4 autoformalize–prove–retrain iterations: miniF2F-test pass@128 34.0% → 46.3%; ~8M synthetic proved statements.<br>
-  <sub>2024-05 · arXiv · Order 1 (agent) · Improves: Weights · Loop: closed · Math · Evidence ●</sub>
-- ★ **Polu et al. 2022**: [Formal Mathematics Statement Curriculum Learning](https://arxiv.org/abs/2202.01344) · [blog](https://openai.com/index/formal-math/)<br>
+  <sub>2024-05 · arXiv · Order 1 (agent) · Improves: Weights · Loop: closed · Math · Evidence ● (Table 4)</sub>
+- ★ **Polu et al. 2022**: [Formal Mathematics Statement Curriculum Learning](https://arxiv.org/abs/2202.01344) · [code](https://github.com/openai/lean-gym) · [blog](https://openai.com/index/formal-math/)<br>
   8 expert-iteration rounds: miniF2F-test pass@64 33.6% → 36.6%, valid 41.2% → 47.3%.<br>
-  <sub>2022-02 · ICLR 2023 · Order 1 (agent) · Improves: Weights · Loop: closed · Math · Evidence ●</sub>
+  <sub>2022-02 · ICLR 2023 · Order 1 (agent) · Improves: Weights · Loop: closed · Math · Evidence ● (Table 2; Fig. 4)</sub>
 - **SO-RSI**: [Second-Order Problem Solving for Recursive Self-Improvement in Formal Verification](https://arxiv.org/abs/2610.05701)<br>
   Asks why a workflow fails before editing it, keeping an inquiry memory across rounds: held-out pass rate +21.8 points on Lean 4 and +25.8 on Verus over naive RSI at the same 24-hour budget.<br>
-  <sub>2026-10 · arXiv · Order 1 (agent) · Improves: Code, Memory · Loop: closed · Math, CS/ML · Evidence ●</sub>
-- **SemiBase**: [Proving at Scale for Universal Algebra](https://arxiv.org/abs/2610.02500)<br>
+  <sub>2026-10 · arXiv · Order 1 (agent) · Improves: Code, Memory · Loop: closed · Math, CS/ML · Evidence ● (Table 3; Fig. 3)</sub>
+- **SemiBase**: [Proving at Scale for Universal Algebra](https://arxiv.org/abs/2610.02500) · [code](https://github.com/nasqret/semibase-order6)<br>
   Certified finite identity bases for every semigroup of order ≤6 (1,309 of order ≤5, 15,973 of order 6), including no-finite-basis proofs for the four known cases; humans chose targets but wrote no proofs.<br>
   <sub>2026-10 · NeurIPS 2026 Workshop (MATH-AI) · Order 0 (artifact) · Improves: Artifact · Loop: partial · Math · Evidence ○</sub>
 - **Lehre 2026**: [Agentic Algorithm Design: LLMs that Propose, Formalise, and Prove Runtime Bounds for Evolutionary Algorithms in Lean](https://arxiv.org/abs/2610.35595)<br>
   Lean-gated stages yield machine-checked runtime bounds in 12 of 15 runs: an O(n²) algorithm for CycleUncover, where the (1+1) EA needs exponential time; five generations cut a submodular bound from O(n³⁺²ᶜ) to O(n²⁺²ᶜ).<br>
   <sub>2026-10 · NeurIPS 2026 Workshop (MATH-AI) · Order 0 (artifact) · Improves: Artifact · Loop: closed · Math, CS/ML · Evidence ○</sub>
-- **Rocq-MCP-Evolve**: [Growing an Agent/Prover Interface: Evolutionary Tool Design for Cost-Efficient Theorem Proving in Rocq and Lean](https://arxiv.org/abs/2609.39544)<br>
+- **Rocq-MCP-Evolve**: [Growing an Agent/Prover Interface: Evolutionary Tool Design for Cost-Efficient Theorem Proving in Rocq and Lean](https://arxiv.org/abs/2609.39544) · [code](https://github.com/LLM4Rocq/rocq-mcp-evolve-experiment)<br>
   A frontier model proposes features for the prover interface and keeps only those that help smaller models: on held-out miniF2F-Rocq it beats the bare compiler and an existing MCP server for four models, and carries over to Lean.<br>
-  <sub>2026-09 · arXiv · Order 1 (agent) · Improves: Skills · Loop: closed · Math · Evidence ●</sub>
+  <sub>2026-09 · arXiv · Order 1 (agent) · Improves: Skills · Loop: closed · Math · Evidence ● (Fig. 3; Table 2)</sub>
 - **Patel et al. 2026**: [Learning to Discover Interesting Mathematics](https://arxiv.org/abs/2609.28603)<br>
   Each of 6 rounds adds the 10 most interesting Lean-verified theorems to the next round's premises; RL on a learned interestingness reward cuts conjectures' Mathlib overlap from 91.9% to 30.6%.<br>
   <sub>2026-09 · NeurIPS 2026 Workshop (MATH-AI) · Order 0 (artifact) · Improves: Artifact · Loop: closed · Math · Evidence ○</sub>
@@ -246,7 +246,7 @@ The verifier is a proof assistant or another exact checker. Because checking is 
   <sub>2026-08 · arXiv · Order 1 (agent) · Improves: Skills, Artifact · Loop: closed · Math · Evidence ○</sub>
 - **Li et al. 2026**: [Self-Modifying Lean Proof Agents with Verifier-Grounded Benchmark Coevolution](https://arxiv.org/abs/2607.17352)<br>
   15 self-modification generations: held-out miniF2F-test 12.7% → 45.1% (fixed-benchmark variant 32.0%).<br>
-  <sub>2026-07 · arXiv · Order 2 (improver) · Improves: Code, Prompt · Loop: closed · Math · Evidence ●</sub>
+  <sub>2026-07 · arXiv · Order 2 (improver) · Improves: Code, Prompt · Loop: closed · Math · Evidence ● (Table 1)</sub>
 - **Ota et al. 2026**: [Self-Supervised Theorem Discovery in a Formal Axiomatic System](https://arxiv.org/abs/2606.28747)<br>
   Starting from axioms and inference rules alone, alternates proof search with extraction of useful theorems: tens of thousands found, and they help LLM provers when supplied as lemmas.<br>
   <sub>2026-06 · ICML 2026 Workshop (AI for Math) · Order 1 (agent) · Improves: Memory, Artifact · Loop: closed · Math · Evidence ○</sub>
@@ -259,10 +259,10 @@ The verifier is a proof assistant or another exact checker. Because checking is 
 - **Rethlas + Archon**: [Automated Conjecture Resolution with Formal Verification](https://arxiv.org/abs/2604.03789) · [code](https://github.com/frenzymath/Rethlas)<br>
   Settled D. D. Anderson's 2014 open problem on quasi-complete rings; Archon turned the informal proof into a 19,448-line Lean 4 project in one week with no mathematical help from humans.<br>
   <sub>2026-04 · NeurIPS 2026 Workshop (MATH-AI) · Order 0 (artifact) · Improves: Artifact · Loop: closed · Math · Evidence ○</sub>
-- **DreamProver**: [Evolving Transferable Lemma Libraries via a Wake-Sleep Theorem-Proving Agent](https://arxiv.org/abs/2604.26311)<br>
+- **DreamProver**: [Evolving Transferable Lemma Libraries via a Wake-Sleep Theorem-Proving Agent](https://arxiv.org/abs/2604.26311) · [code](https://github.com/sunjia72/DreamProver)<br>
   A wake phase proves theorems and proposes lemmas, a sleep phase distils them into a compact library: after 5 cycles it proves 104 of 154 held-out inequality problems vs 55 without a library.<br>
   <sub>2026-04 · COLM 2026 · Order 1 (agent) · Improves: Skills · Loop: closed · Math · Evidence ○</sub>
-- **LongCat-Flash-Prover**: [Advancing Native Formal Reasoning via Agentic Tool-Integrated Reinforcement Learning](https://arxiv.org/abs/2603.21065)<br>
+- **LongCat-Flash-Prover**: [Advancing Native Formal Reasoning via Agentic Tool-Integrated Reinforcement Learning](https://arxiv.org/abs/2603.21065) · [code](https://github.com/meituan-longcat/LongCat-Flash-Prover)<br>
   560B MoE trained by hybrid-expert iteration and agentic RL, with legality checks against reward hacking: 97.1% on miniF2F-test at 72 attempts, 41.5% on PutnamBench.<br>
   <sub>2026-03 · arXiv · Order 1 (agent) · Improves: Weights · Loop: closed · Math · Evidence ○</sub>
 - **Seed-Prover 1.5**: [Mastering Undergraduate-Level Theorem Proving via Learning from Experience](https://arxiv.org/abs/2512.17260) · [code](https://github.com/ByteDance-Seed/Seed-Prover) · [blog](https://seed.bytedance.com/en/blog/seed-prover-1-5-advanced-mathematical-reasoning-through-a-novel-agentic-architecture)<br>
@@ -270,10 +270,10 @@ The verifier is a proof assistant or another exact checker. Because checking is 
   <sub>2025-12 · arXiv · Order 1 (agent) · Improves: Weights · Loop: closed · Math · Evidence ○</sub>
 - **ProofOptimizer**: [Training Language Models to Simplify Proofs without Human Demonstrations](https://arxiv.org/abs/2510.15700) · [project](http://proof-optimizer.github.io/)<br>
   Trained by expert iteration and RL with Lean checking every simplification: proofs 87% shorter on miniF2F, 57% on PutnamBench and 49% on Seed-Prover's IMO 2025 proofs; the shorter proofs also make better training data.<br>
-  <sub>2025-10 · arXiv · Order 1 (agent) · Improves: Weights · Loop: closed · Math · Evidence ○</sub>
+  <sub>2025-10 · ICLR 2026 · Order 1 (agent) · Improves: Weights · Loop: closed · Math · Evidence ○</sub>
 - **GAR**: [Generative Adversarial Reinforcement Learning for Formal Theorem Proving](https://arxiv.org/abs/2510.11769) · [code](https://github.com/RickySkywalker/GAR-Official)<br>
   Problem composer and prover trained against each other, so difficulty tracks the prover: DeepSeek-Prover-V2 pass@32 on ProofNet-test 22.58% → 25.81%.<br>
-  <sub>2025-10 · arXiv · Order 1 (agent) · Improves: Weights · Loop: closed · Math · Evidence ○</sub>
+  <sub>2025-10 · ICLR 2026 · Order 1 (agent) · Improves: Weights · Loop: closed · Math · Evidence ○</sub>
 - **Aristotle**: [IMO-level Automated Theorem Proving](https://arxiv.org/abs/2510.01346) · [blog](https://www.harmonic.fun/news/imo-gold/)<br>
   Expert-iteration RL plus test-time training on its own search traces: formal proofs for 5/6 IMO 2025 problems.<br>
   <sub>2025-10 · arXiv · Order 1 (agent) · Improves: Weights · Loop: closed · Math · Evidence ○</sub>
@@ -286,7 +286,7 @@ The verifier is a proof assistant or another exact checker. Because checking is 
 - **Goedel-Prover-V2**: [Scaling Formal Theorem Proving with Scaffolded Data Synthesis and Self-Correction](https://arxiv.org/abs/2508.03613) · [code](https://github.com/Goedel-LM/Goedel-Prover-V2)<br>
   Trains on synthetic problems of rising difficulty and revises proofs using Lean feedback: the 8B model reaches 84.6% miniF2F pass@32, the 32B model 90.4% with self-correction, and it solves 86 PutnamBench problems.<br>
   <sub>2025-08 · ICLR 2026 · Order 1 (agent) · Improves: Weights · Loop: closed · Math · Evidence ○</sub>
-- **StepFun-Prover**: [StepFun-Prover Preview: Let's Think and Verify Step by Step](https://arxiv.org/abs/2507.20199) · [blog](https://stepfun.ai/research/en/stepfun-prover-preview)<br>
+- **StepFun-Prover**: [StepFun-Prover Preview: Let's Think and Verify Step by Step](https://arxiv.org/abs/2507.20199) · [code](https://github.com/stepfun-ai/StepFun-Prover-Preview) · [blog](https://stepfun.ai/research/en/stepfun-prover-preview)<br>
   RL in which the model calls Lean 4 inside its own reasoning and revises on the feedback: 70.0% pass@1 on miniF2F-test.<br>
   <sub>2025-07 · arXiv · Order 1 (agent) · Improves: Weights · Loop: closed · Math · Evidence ○</sub>
 - **Seed-Prover**: [Deep and Broad Reasoning for Automated Theorem Proving](https://arxiv.org/abs/2507.23726) · [code](https://github.com/ByteDance-Seed/Seed-Prover) · [blog](https://seed.bytedance.com/en/blog/bytedance-seed-prover-achieves-silver-medal-score-in-imo-2025)<br>
@@ -306,19 +306,19 @@ The verifier is a proof assistant or another exact checker. Because checking is 
   <sub>2025-03 · CADE 2025 · Order 1 (agent) · Improves: Weights · Loop: closed · Math · Evidence ○</sub>
 - **Goedel-Prover**: [A Frontier Model for Open-Source Automated Theorem Proving](https://arxiv.org/abs/2502.07640) · [code](https://github.com/Goedel-LM/Goedel-Prover) · [project](https://goedel-lm.github.io/)<br>
   8 expert-iteration rounds on 1.64M autoformalized statements: miniF2F 57.6% pass@32.<br>
-  <sub>2025-02 · COLM 2025 · Order 1 (agent) · Improves: Weights · Loop: closed · Math · Evidence ●</sub>
+  <sub>2025-02 · COLM 2025 · Order 1 (agent) · Improves: Weights · Loop: closed · Math · Evidence ● (Fig. 4; Table 8)</sub>
 - **BFS-Prover**: [Scalable Best-First Tree Search for LLM-based Automatic Theorem Proving](https://arxiv.org/abs/2502.03438) · [code](https://huggingface.co/ByteDance-Seed/BFS-Prover-V1-7B)<br>
   Expert iteration that drops problems beam search already solves, plus DPO on tactics the Lean compiler rejects: 72.95% on miniF2F-test with plain best-first search.<br>
   <sub>2025-02 · arXiv · Order 1 (agent) · Improves: Weights · Loop: closed · Math · Evidence ○</sub>
 - **STP**: [Self-play LLM Theorem Provers with Iterative Conjecturing and Proving](https://arxiv.org/abs/2502.00212) · [code](https://github.com/kfdong/STP)<br>
   A conjecturer proposes statements the prover can barely prove, and each trains on the other's output: 28.5% of LeanWorkbook competition statements proved vs 13.2% by expert iteration alone, and 65.0% on miniF2F-test (pass@3200).<br>
-  <sub>2025-01 · ICML 2025 · Order 1 (agent) · Improves: Weights · Loop: closed · Math · Evidence ●</sub>
+  <sub>2025-01 · ICML 2025 · Order 1 (agent) · Improves: Weights · Loop: closed · Math · Evidence ● (Fig. 4; Table 1)</sub>
 - **HunyuanProver**: [A Scalable Data Synthesis Framework and Guided Tree Search for Automated Theorem Proving](https://arxiv.org/abs/2412.20735)<br>
   Iterative, low-cost synthesis of Lean training data plus guided tree search: 68.4% on miniF2F-test, including four IMO statements.<br>
   <sub>2024-12 · arXiv · Order 1 (agent) · Improves: Weights · Loop: closed · Math · Evidence ○</sub>
 - **LeanAgent**: [Lifelong Learning for Formal Theorem Proving](https://arxiv.org/abs/2410.06209) · [code](https://github.com/lean-dojo/LeanAgent)<br>
   Learns continually across 23 Lean repositories ordered by difficulty: proved 155 theorems whose proofs had been left missing ('sorry'), and learning later repositories also improved its results on earlier ones.<br>
-  <sub>2024-10 · ICLR 2025 · Order 1 (agent) · Improves: Weights, Memory · Loop: closed · Math · Evidence ●</sub>
+  <sub>2024-10 · ICLR 2025 · Order 1 (agent) · Improves: Weights, Memory · Loop: closed · Math · Evidence ● (Table 2; Table 4)</sub>
 - **InternLM2.5-StepProver**: [Advancing Automated Theorem Proving via Critic-Guided Search](https://arxiv.org/abs/2410.15700) · [code](https://github.com/InternLM/InternLM-Math)<br>
   Prover and critic co-trained by expert iteration (~21K CPU-days): miniF2F-test 65.9%, ProofNet 27.0%.<br>
   <sub>2024-10 · ICML 2025 Workshop (AI4Math) · Order 1 (agent) · Improves: Weights, Verifier · Loop: closed · Math · Evidence ○</sub>
@@ -327,7 +327,7 @@ The verifier is a proof assistant or another exact checker. Because checking is 
   <sub>2024-08 · ICLR 2025 · Order 1 (agent) · Improves: Weights · Loop: closed · Math · Evidence ○</sub>
 - **Lean-STaR**: [Learning to Interleave Thinking and Proving](https://arxiv.org/abs/2407.10040) · [code](https://github.com/Lagooon/LeanSTaR) · [project](https://leanstar.github.io/)<br>
   Trains a Lean prover to write an informal thought before each proof step, then runs two rounds of expert iteration on its own verified proofs: miniF2F-test pass@32 29.5% (no thoughts) → 32.8% → 34.0% → 34.8%.<br>
-  <sub>2024-07 · ICLR 2025 · Order 1 (agent) · Improves: Weights · Loop: closed · Math · Evidence ●</sub>
+  <sub>2024-07 · ICLR 2025 · Order 1 (agent) · Improves: Weights · Loop: closed · Math · Evidence ● (Table 1)</sub>
 - **LEGO-Prover**: [Neural Theorem Proving with Growing Libraries](https://arxiv.org/abs/2310.00656) · [code](https://github.com/wiio12/LEGO-Prover)<br>
   Grows a library of verified lemmas while proving: 50.4% vs 47.1% without it on miniF2F-valid (one run, library grown on the test problems); replications find the lemmas almost never reused and no gain at equal compute.<br>
   <sub>2023-10 · ICLR 2024 · Order 1 (agent) · Improves: Skills · Loop: closed · Math · Evidence ○</sub>
@@ -354,28 +354,28 @@ The verifier is program execution, a benchmark or a simulator. Most current self
 
 - ★ **PatternBoost**: [Constructions in Mathematics with a Little Help from AI](https://arxiv.org/abs/2411.00566) · [code](https://github.com/zawagner22/transformers_math_experiments) · [blog](https://quomodocumque.wordpress.com/2024/12/15/patternboost-yet-another-paper-about-math-and-ai/)<br>
   Alternating local search and transformer retraining on best constructions refuted a 30-year-old conjecture.<br>
-  <sub>2024-11 · arXiv · Order 1 (agent) · Improves: Weights, Artifact · Loop: closed · Math · Evidence ●</sub>
+  <sub>2024-11 · arXiv · Order 1 (agent) · Improves: Weights, Artifact · Loop: closed · Math · Evidence ● (Fig. 7; Table 2)</sub>
 - ★ **FunSearch**: [Mathematical discoveries from program search with large language models](https://doi.org/10.1038/s41586-023-06924-6) · [code](https://github.com/google-deepmind/funsearch) · [blog](https://deepmind.google/blog/funsearch-making-new-discoveries-in-mathematical-sciences-using-large-language-models/)<br>
   Evolves LLM-written programs scored by an automatic evaluator: found the largest known cap set in dimension 8 (512 points, no three on a line) and online bin-packing heuristics that beat best fit on unseen instances.<br>
-  <sub>2023-12 · Nature 2023 · Order 0 (artifact) · Improves: Artifact, Code · Loop: closed · Math, CS/ML · Evidence ●</sub>
+  <sub>2023-12 · Nature 2023 · Order 0 (artifact) · Improves: Artifact, Code · Loop: closed · Math, CS/ML · Evidence ● (Table 1)</sub>
 - **ESLS**: [LLM-Guided Graph Construction with Elite-Seeded Local Search: Improved Lower Bounds for the Degree-Diameter Problem](https://openreview.net/forum?id=N08HGlJZh5)<br>
   Beat the public lower bounds in 21 degree-diameter cells, each graph rebuilt and checked for order, degree and diameter; orders run from 188 to over 16.6 billion vertices, gains from 1 to 20,623,105.<br>
   <sub>2026-10 · NeurIPS 2026 Workshop (MATH-AI) · Order 0 (artifact) · Improves: Artifact · Loop: closed · Math · Evidence ○</sub>
 - **Yeung 2026**: [Coding Agents for Coding Theory](https://arxiv.org/abs/2609.39081) · [code](https://github.com/Abraham-y/coding-agents-coding-theory)<br>
   Over five weeks a coding agent raised the edit-distance code bound E4(6,3) from 114 to 120 and improved 12 more lower bounds; unrechecked notes caused false dead ends, one costing three weeks.<br>
-  <sub>2026-09 · NeurIPS 2026 Workshop (MATH-AI) · Order 0 (artifact) · Improves: Artifact, Code · Loop: partial · Math · Evidence ●</sub>
+  <sub>2026-09 · NeurIPS 2026 Workshop (MATH-AI) · Order 0 (artifact) · Improves: Artifact, Code · Loop: partial · Math · Evidence ● (Table 2; Fig. 1)</sub>
 - **Qiushi Kissing Numbers**: [Large-Scale Autonomous Discovery of Kissing Number Constructions](https://arxiv.org/abs/2609.35051) · [code](https://github.com/Oxelra-AI/Qiushi-Engine-Kissing-Number-Research)<br>
   A multi-agent research system finds new kissing-number lower bounds in 19 dimensions, each reduced to an explicit argument and an independently checkable finite certificate.<br>
-  <sub>2026-09 · arXiv · Order 0 (artifact) · Improves: Artifact · Loop: closed · Math · Evidence ●</sub>
+  <sub>2026-09 · arXiv · Order 0 (artifact) · Improves: Artifact · Loop: closed · Math · Evidence ● (Table 1)</sub>
 - **Station**: [Autonomous Mathematical Discovery in an Open-World Multi-Agent Environment](https://arxiv.org/abs/2608.23691) · [code](https://github.com/dualverse-ai/station) · [project](https://dualverse.ai/station/)<br>
   Agents from several model families choose directions, run experiments and publish to a shared archive: new results on 5 of 12 AlphaEvolve problems, including a finite-field Kakeya family, exact 604-point kissing configurations in 11 dimensions and an Erdős overlap bound.<br>
-  <sub>2026-08 · arXiv · Order 1 (agent) · Improves: Memory, Artifact · Loop: closed · Math · Evidence ●</sub>
+  <sub>2026-08 · arXiv · Order 1 (agent) · Improves: Memory, Artifact · Loop: closed · Math · Evidence ● (Fig. 7; Fig. 6a)</sub>
 - **EULER**: [Exploring Underused Links with Evidence-Checked Return for Multi-Agent Mathematical Discovery](https://arxiv.org/abs/2609.00032)<br>
   On 120 recent conjectures frozen before search it proved 10 and refuted 3 (mean 12.8 over five seeds); 3 were Lean-checked, 3 program-checked and 7 accepted by two mathematicians.<br>
   <sub>2026-08 · NeurIPS 2026 Workshop (MATH-AI) · Order 0 (artifact) · Improves: Artifact · Loop: partial · Math · Evidence ○</sub>
 - **Dupont et al. 2026**: [Improving the matrix multiplication exponent with modern optimization and AlphaEvolve](https://arxiv.org/abs/2608.16884)<br>
   AlphaEvolve refines the optimiser at the core of the laser-method analysis: ω < 2.371177, down from 2.371339.<br>
-  <sub>2026-08 · arXiv · Order 0 (artifact) · Improves: Code · Loop: closed · Math · Evidence ●</sub>
+  <sub>2026-08 · arXiv · Order 0 (artifact) · Improves: Code · Loop: closed · Math · Evidence ● (Table 1)</sub>
 - **Slyvka et al. 2026**: [Learning Minimally Rigid Graphs with High Realization Counts](https://arxiv.org/abs/2605.12427) · [code](https://github.com/Esestree/RL-min-rigid-graphs)<br>
   A policy retrained each round on its best graphs builds minimally rigid graphs step by step, seeking those whose edge lengths allow the most distinct shapes: it matches known planar optima and sets new records on the sphere.<br>
   <sub>2026-05 · IJCAI 2026 · Order 1 (agent) · Improves: Weights, Artifact · Loop: closed · Math · Evidence ○</sub>
@@ -387,22 +387,22 @@ The verifier is program execution, a benchmark or a simulator. Most current self
   <sub>2026-05 · arXiv · Order 0 (artifact) · Improves: Artifact, Code · Loop: closed · Math · Evidence ○</sub>
 - **Nagda et al. 2026**: [Reinforced Generation of Combinatorial Structures: Ramsey Numbers](https://arxiv.org/abs/2603.09172)<br>
   Search programs written by AlphaEvolve raise lower bounds for nine classical Ramsey numbers, e.g. R(4,16) 170 → 174 and R(4,19) 213 → 219, and recover every known exact value.<br>
-  <sub>2026-03 · arXiv · Order 0 (artifact) · Improves: Artifact, Code · Loop: closed · Math · Evidence ●</sub>
+  <sub>2026-03 · arXiv · Order 0 (artifact) · Improves: Artifact, Code · Loop: closed · Math · Evidence ● (Table 1)</sub>
 - **ImprovEvolve**: [Basin-Hopping Meets LLM-Guided Evolutionary Search](https://arxiv.org/abs/2602.10233)<br>
   Evolves the initialisation, local-improvement and perturbation operators of a basin-hopping search: new best packings of 11, 12, 15 and 16 hexagons, second autocorrelation bound 0.96102→0.96258, spherical codes up to 2.4% better.<br>
   <sub>2026-02 · ICML 2026 Workshop (AI for Math) · Order 0 (artifact) · Improves: Artifact, Code · Loop: closed · Math · Evidence ○</sub>
 - **ThetaEvolve**: [Test-time Learning on Open Problems](https://arxiv.org/abs/2511.23473) · [code](https://github.com/ypwang61/ThetaEvolve)<br>
   Test-time RL lets an 8B open model set new best bounds (circle packing, autocorrelation); checkpoints transfer to unseen tasks.<br>
-  <sub>2025-11 · ICML 2026 · Order 1 (agent) · Improves: Weights · Loop: closed · Math · Evidence ●</sub>
+  <sub>2025-11 · ICML 2026 · Order 1 (agent) · Improves: Weights · Loop: closed · Math · Evidence ● (Fig. 3)</sub>
 - **AlphaEvolve-Math**: [Mathematical exploration and discovery at scale](https://arxiv.org/abs/2511.02864) · [code](https://github.com/google-deepmind/alphaevolve_repository_of_problems) · [project](https://google-deepmind.github.io/alphaevolve_repository_of_problems/) · [blog](https://terrytao.wordpress.com/2025/11/05/mathematical-exploration-and-discovery-at-scale/)<br>
   67 problems: most best-known constructions rediscovered, several improved; some generalized to all-n formulas; AlphaProof proofs.<br>
-  <sub>2025-11 · PNAS 2026 · Order 0 (artifact) · Improves: Artifact, Code · Loop: closed · Math · Evidence ●</sub>
+  <sub>2025-11 · PNAS 2026 · Order 0 (artifact) · Improves: Artifact, Code · Loop: closed · Math · Evidence ● (Fig. 1; Table 2)</sub>
 - **Sadikov 2025**: [LLM-Guided Evolutionary Program Synthesis for Quasi-Monte Carlo Design](https://arxiv.org/abs/2510.03650) · [code](https://github.com/hockeyguy123/openevolve-star-discrepancy)<br>
   LLM-guided program evolution designed low-discrepancy point sets for quasi-Monte Carlo integration: new best-known 2D sets for N ≥ 40, better 3D sets beyond the proven-optimal range (N > 8), and Sobol' parameters beating the standard Joe–Kuo set.<br>
-  <sub>2025-10 · arXiv · Order 0 (artifact) · Improves: Artifact, Code · Loop: closed · Math · Evidence ○</sub>
+  <sub>2025-10 · ICLR 2026 · Order 0 (artifact) · Improves: Artifact, Code · Loop: closed · Math · Evidence ○</sub>
 - **Nagda et al. 2025**: [Reinforced Generation of Combinatorial Structures: Hardness of Approximation](https://arxiv.org/abs/2509.18057)<br>
   AlphaEvolve finds gadget reductions: MAX-4-CUT is NP-hard to approximate within 0.987 (was 0.9883) and metric TSP within 111/110 (was 117/116).<br>
-  <sub>2025-09 · arXiv · Order 0 (artifact) · Improves: Artifact · Loop: closed · Math, CS/ML · Evidence ●</sub>
+  <sub>2025-09 · arXiv · Order 0 (artifact) · Improves: Artifact · Loop: closed · Math, CS/ML · Evidence ● (Sec. 3.2)</sub>
 - **PSL**: [Progressive Self-Learning for Domain Adaptation on Symbolic Regression of Integer Sequences](https://doi.org/10.1609/aaai.v39i2.32162)<br>
   Formulas verified on OEIS target sequences are fed back as training data each round; beats prior symbolic regression of integer sequences.<br>
   <sub>2025-04 · AAAI 2025 · Order 1 (agent) · Improves: Weights · Loop: closed · Math · Evidence ○</sub>
@@ -420,10 +420,10 @@ The verifier is program execution, a benchmark or a simulator. Most current self
 
 - ★ **TTT-Discover**: [Learning to Discover at Test Time](https://arxiv.org/abs/2601.16175) · [code](https://github.com/test-time-training/discover) · [project](https://test-time-training.github.io/discover/)<br>
   gpt-oss-120b with per-problem RL: new SOTA on Erdős overlap, GPUMode kernels (up to 2x), AtCoder, single-cell denoising.<br>
-  <sub>2026-01 · ICML 2026 · Order 1 (agent) · Improves: Weights · Loop: closed · Math, CS/ML, Bio · Evidence ●</sub>
-- ★ **AlphaEvolve**: [A coding agent for scientific and algorithmic discovery](https://arxiv.org/abs/2506.13131) · [blog](https://deepmind.google/blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms/)<br>
+  <sub>2026-01 · ICML 2026 · Order 1 (agent) · Improves: Weights · Loop: closed · Math, CS/ML, Bio · Evidence ● (Fig. 1; Table 4)</sub>
+- ★ **AlphaEvolve**: [A coding agent for scientific and algorithmic discovery](https://arxiv.org/abs/2506.13131) · [code](https://github.com/google-deepmind/alphaevolve_results) · [blog](https://deepmind.google/blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms/)<br>
   Gemini-driven code evolution improved the best known constructions for about 20% of 50+ open maths problems, multiplied 4×4 complex matrices with 48 multiplications, and sped up Gemini's kernels 23%, cutting training time 1%.<br>
-  <sub>2025-06 · arXiv · Order 0 (artifact) · Improves: Artifact, Code, Prompt · Loop: closed · Math, CS/ML · Evidence ●</sub>
+  <sub>2025-06 · arXiv · Order 0 (artifact) · Improves: Artifact, Code, Prompt · Loop: closed · Math, CS/ML · Evidence ● (Sec. 3.3.2; Fig. 8)</sub>
 - **Épi**: [Epi: Towards a Persistent, Self-Improving Agent for Autonomous Research](https://arxiv.org/abs/2610.24944)<br>
   Persistent research history and hierarchical memory across sessions, outputs scored by a fixed verifier: 120 record-setting results, including 20 numerical bound records; 5.4% above Codex on 30 FrontierOR tasks with the same model.<br>
   <sub>2026-10 · arXiv · Order 1 (agent) · Improves: Memory, Skills · Loop: closed · Math, CS/ML · Evidence ○</sub>
@@ -432,19 +432,19 @@ The verifier is program execution, a benchmark or a simulator. Most current self
   <sub>2026-10 · arXiv · Order 2 (improver) · Improves: Code, Memory, Skills · Loop: closed · CS/ML, Math · Evidence ○</sub>
 - **Guidance-TTT**: [Evolving in Thought Space: Training a Small Model at Test Time Unlocks Better Discoveries](https://arxiv.org/abs/2610.06269) · [code](https://github.com/Human-Agent-Society/reef)<br>
   A small model trained by RL at test time proposes strategy changes that a frozen large model implements: beats the best prior solutions on polyomino packing, an AtCoder heuristic contest (AHC058), a Lasso task and a GPU kernel (TriMul).<br>
-  <sub>2026-10 · arXiv · Order 1 (agent) · Improves: Weights · Loop: closed · CS/ML, Math · Evidence ○</sub>
+  <sub>2026-10 · NeurIPS 2026 Workshop (TTCL) · Order 1 (agent) · Improves: Weights · Loop: closed · CS/ML, Math · Evidence ○</sub>
 - **AlgoEvo**: [Self-Evolving Agentic Search for Automated Algorithm Discovery](https://arxiv.org/abs/2609.15820)<br>
   Over four rounds with a growing experience bank, Bi-FJSP hypervolume rises 20.2%; CVRP experience lowers CVRP-DR cost 4.8% against a cold start, and TSP peaks within about 35 of 500 evaluations.<br>
   <sub>2026-09 · arXiv · Order 1 (agent) · Improves: Memory, Skills, Artifact · Loop: closed · CS/ML · Evidence ○</sub>
 - **Janus**: [An Algorithm-Evaluator Co-Evolution Framework for LLM-Driven Discovery under Expensive Evaluation Budgets](https://arxiv.org/abs/2608.08189)<br>
   Co-evolved proxy evaluators reach 99% of baseline gains with 59.1% fewer real simulator calls across 5 tasks.<br>
   <sub>2026-08 · arXiv · Order 1 (agent) · Improves: Verifier, Artifact · Loop: closed · Physics, Chem, CS/ML · Evidence ○</sub>
-- **Zhang et al. 2026b**: [Scientific discovery as meta-optimization: a combinatorial optimization case study](https://arxiv.org/abs/2606.26728)<br>
+- **Zhang et al. 2026b**: [Scientific discovery as meta-optimization: a combinatorial optimization case study](https://arxiv.org/abs/2606.26728) · [code](https://github.com/yuanhangzhang98/LLM_meta_optimization)<br>
   LLM agents co-evolve planted 3-SAT solver code and a consensus portfolio of LLM-written objectives; the best memcomputing solver needs over 38× fewer median integration steps than a tuned baseline at 2,560 variables.<br>
   <sub>2026-06 · arXiv · Order 1 (agent) · Improves: Verifier, Artifact · Loop: closed · CS/ML · Evidence ○</sub>
 - **EFT**: [Evolution Fine-Tuning: Learning to Discover Across 371 Optimization Tasks](https://arxiv.org/abs/2606.29082) · [project](https://open-galapagos.github.io/evolution_finetuning/)<br>
   Open 2B–9B models fine-tuned on their own evolutionary search across 371 tasks: +10.22% on average over the base models on 22 held-out tasks.<br>
-  <sub>2026-06 · arXiv · Order 1 (agent) · Improves: Weights · Loop: closed · Math, CS/ML · Evidence ●</sub>
+  <sub>2026-06 · NeurIPS 2026 · Order 1 (agent) · Improves: Weights · Loop: closed · Math, CS/ML · Evidence ● (Table 3)</sub>
 - **SMCEvolve**: [Principled Scientific Discovery via Sequential Monte Carlo Evolution](https://arxiv.org/abs/2605.15308) · [code](https://github.com/kongwanbianjinyu/SMCEvolve)<br>
   Recasting LLM-driven program evolution as Sequential Monte Carlo sampling, with a bound on the LLM calls needed, gave the best score on most maths, code-speedup (AlgoTune), symbolic-regression and GPT-pretraining tasks against three other evolution frameworks, with fewer calls.<br>
   <sub>2026-05 · arXiv · Order 0 (artifact) · Improves: Artifact, Code · Loop: closed · Math, CS/ML · Evidence ○</sub>
@@ -453,10 +453,10 @@ The verifier is program execution, a benchmark or a simulator. Most current self
   <sub>2026-05 · arXiv · Order 0 (artifact) · Improves: Artifact, Code · Loop: closed · CS/ML · Evidence ○</sub>
 - **SimpleTES**: [Structured Scaling of AI Discovery Across Diverse Scientific Domains](https://arxiv.org/abs/2604.19341) · [code](https://github.com/wq-will/SimpleTES)<br>
   Evaluation-driven test-time search structured so signals compound, then post-training on trajectory outcomes: a lower-error whole-brain activity predictor, the fastest reported TriMul kernel, and gains on held-out maths problems.<br>
-  <sub>2026-04 · arXiv · Order 1 (agent) · Improves: Weights · Loop: closed · Math, CS/ML, Physics, Bio · Evidence ●</sub>
+  <sub>2026-04 · arXiv · Order 1 (agent) · Improves: Weights · Loop: closed · Math, CS/ML, Physics, Bio · Evidence ● (Fig. 6j; Fig. 6l)</sub>
 - **CORAL**: [Towards Autonomous Multi-Agent Evolution for Open-Ended Discovery](https://arxiv.org/abs/2604.01658) · [code](https://github.com/Human-Agent-Society/CORAL)<br>
   Long-running agents with a shared persistent memory and a separated evaluator: best results on 10 tasks with 3–10× higher improvement rates; Anthropic's kernel task 1,363 → 1,103 cycles.<br>
-  <sub>2026-04 · arXiv · Order 1 (agent) · Improves: Memory · Loop: closed · Math, CS/ML · Evidence ○</sub>
+  <sub>2026-04 · COLM 2026 · Order 1 (agent) · Improves: Memory · Loop: closed · Math, CS/ML · Evidence ○</sub>
 - **VAD-CFR**: [Discovering Multiagent Learning Algorithms with Large Language Models](https://arxiv.org/abs/2602.16928)<br>
   AlphaEvolve searches the design spaces of CFR and PSRO: two new algorithms competitive with the best human-designed ones across 18 games; distilled to their core, they generalise better.<br>
   <sub>2026-02 · arXiv · Order 0 (artifact) · Improves: Artifact, Code · Loop: closed · CS/ML · Evidence ○</sub>
@@ -466,16 +466,16 @@ The verifier is program execution, a benchmark or a simulator. Most current self
 - **EvoX**: [Meta-Evolution for Automated Discovery](https://arxiv.org/abs/2602.23413) · [code](https://github.com/skydiscover-ai/skydiscover) · [project](https://skydiscover-ai.github.io/)<br>
   Evolves its own search strategy (how past solutions are picked and varied) along with the solutions: beats AlphaEvolve, OpenEvolve and ShinkaEvolve on most of nearly 200 tasks, and scores 1958 vs 1915 (ShinkaEvolve) on ten AtCoder heuristic contests.<br>
   <sub>2026-02 · COLM 2026 · Order 2 (improver) · Improves: Artifact, Code · Loop: closed · Math, CS/ML · Evidence ○</sub>
-- **AdaEvolve**: [Adaptive LLM Driven Zeroth-Order Optimization](https://arxiv.org/abs/2602.20133)<br>
+- **AdaEvolve**: [Adaptive LLM Driven Zeroth-Order Optimization](https://arxiv.org/abs/2602.20133) · [code](https://github.com/skydiscover-ai/skydiscover)<br>
   Exploration intensity and compute budget follow an accumulated-improvement signal: beats open-source evolution frameworks on 185 optimisation problems.<br>
   <sub>2026-02 · arXiv · Order 0 (artifact) · Improves: Artifact · Loop: closed · CS/ML, Math · Evidence ○</sub>
 - **LoongFlow**: [Directed Evolutionary Search via a Cognitive Plan-Execute-Summarize Paradigm](https://arxiv.org/abs/2512.24077) · [code](https://github.com/baidu-baige/LoongFlow)<br>
   An LLM that plans, executes and summarizes each code change, with a memory that keeps diverse solutions, searched up to 60% more efficiently than the code-evolution tools OpenEvolve and ShinkaEvolve on AlphaEvolve's maths problems and Kaggle tasks.<br>
   <sub>2025-12 · arXiv · Order 1 (agent) · Improves: Memory · Loop: closed · Math, CS/ML · Evidence ○</sub>
-- **AlphaResearch**: [Accelerating New Algorithm Discovery with Language Models](https://arxiv.org/abs/2511.08522)<br>
+- **AlphaResearch**: [Accelerating New Algorithm Discovery with Language Models](https://arxiv.org/abs/2511.08522) · [code](https://github.com/answers111/alpha-research)<br>
   Ideas screened by a simulated peer-review reward, then checked by execution: beats other discovery agents on 6 of 8 open problems and finds a best-known circle packing.<br>
   <sub>2025-11 · arXiv · Order 0 (artifact) · Improves: Artifact · Loop: closed · Math, CS/ML · Evidence ○</sub>
-- **FM Agent**: [The FM Agent](https://arxiv.org/abs/2510.26144)<br>
+- **FM Agent**: [The FM Agent](https://arxiv.org/abs/2510.26144) · [code](https://github.com/baidubce/FM-Agent)<br>
   Evolutionary search from expert-guided starting solutions scored 1976.3 on AtCoder heuristic-optimization contests (ALE-Bench, +5.2%) and 43.56% on MLE-bench, sped up GPU kernels up to 20× (KernelBench), and set new best results on several classical maths problems.<br>
   <sub>2025-10 · arXiv · Order 0 (artifact) · Improves: Artifact · Loop: closed · CS/ML, Math · Evidence ○</sub>
 - **DeepEvolve**: [Scientific Algorithm Discovery by Augmenting AlphaEvolve with Deep Research](https://arxiv.org/abs/2510.06056) · [code](https://github.com/liugangcode/deepevolve)<br>
@@ -492,22 +492,22 @@ The verifier is program execution, a benchmark or a simulator. Most current self
   <sub>2025-09 · ICLR 2026 · Order 0 (artifact) · Improves: Artifact, Code · Loop: closed · Math, CS/ML · Evidence ○</sub>
 - **SATLUTION**: [Autonomous Code Evolution Meets NP-Completeness](https://arxiv.org/abs/2509.07367)<br>
   Repository-scale evolution of C/C++ SAT solvers over about 70 cycles on 2024 benchmarks, with a rulebase that updates itself: on the unseen 2025 set its best solver solved 347 instances against 334 for the 2025 winner.<br>
-  <sub>2025-09 · arXiv · Order 0 (artifact) · Improves: Artifact, Code, Prompt · Loop: partial · CS/ML · Evidence ●</sub>
+  <sub>2025-09 · arXiv · Order 0 (artifact) · Improves: Artifact, Code, Prompt · Loop: partial · CS/ML · Evidence ● (Fig. 8; Fig. 2)</sub>
 - **SOAR**: [Self-Improving Language Models for Evolutionary Program Synthesis: A Case Study on ARC-AGI](https://arxiv.org/abs/2507.14172) · [code](https://github.com/flowersteam/SOAR) · [blog](https://julienp.netlify.app/posts/soar/)<br>
   Alternates LLM-driven evolutionary program search with fine-tuning the LLM on its own attempts, relabelled in hindsight as solved problems: gains compound across iterations and model sizes, reaching 52% of the ARC-AGI public test set.<br>
-  <sub>2025-07 · ICML 2025 · Order 1 (agent) · Improves: Weights · Loop: closed · CS/ML · Evidence ●</sub>
+  <sub>2025-07 · ICML 2025 · Order 1 (agent) · Improves: Weights · Loop: closed · CS/ML · Evidence ● (Fig. 3; Table 1)</sub>
 - **OpenEvolve**: [Open-source implementation of AlphaEvolve](https://github.com/algorithmicsuperintelligence/openevolve) · [blog](https://huggingface.co/blog/codelion/openevolve)<br>
   Open-source reimplementation of AlphaEvolve that reproduces its 26-circle packing (sum of radii 2.634 vs 2.635) and powers later work, such as ADRS's systems algorithms and the first exact values of three Zarankiewicz numbers.<br>
   <sub>2025-05 · GitHub (software) · Order 0 (artifact) · Improves: Artifact, Code · Loop: closed · Math, CS/ML · Evidence ○</sub>
 - **LLM-Meta-SR**: [In-Context Learning for Evolving Selection Operators in Symbolic Regression](https://arxiv.org/abs/2505.18602)<br>
   An outer LLM loop evolves the selection operator of evolutionary symbolic regression; the evolved operator beats nine expert-designed ones and, inside a state-of-the-art method, ranks first among 28 algorithms on 116 regression datasets.<br>
-  <sub>2025-05 · arXiv · Order 0 (artifact) · Improves: Artifact · Loop: closed · General · Evidence ●</sub>
+  <sub>2025-05 · IEEE Transactions on Evolutionary Computation 2026 · Order 0 (artifact) · Improves: Artifact · Loop: closed · General · Evidence ● (Fig. 4; Fig. 11)</sub>
 - **CALM**: [Co-evolution of Algorithms and Language Model for Automatic Heuristic Design](https://arxiv.org/abs/2505.12285)<br>
   The generator LLM is fine-tuned by RL on the quality of its own heuristics during evolution: a 4-bit 7B model on one 24 GB GPU beats methods that only steer prompts, even with much larger API models.<br>
-  <sub>2025-05 · arXiv · Order 1 (agent) · Improves: Weights · Loop: closed · CS/ML · Evidence ○</sub>
+  <sub>2025-05 · ICLR 2026 · Order 1 (agent) · Improves: Weights · Loop: closed · CS/ML · Evidence ○</sub>
 - **EvoTune**: [Algorithm Discovery With LLMs: Evolutionary Search Meets Reinforcement Learning](https://arxiv.org/abs/2504.05108) · [code](https://github.com/CLAIRE-Labo/EvoTune) · [project](https://claire-labo.github.io/EvoTune/)<br>
   Fine-tunes the LLM that drives a FunSearch-style evolutionary search by RL on its own discoveries: with 1–3.8B models it beats FunSearch on held-out bin-packing, travelling-salesman and flatpack instances (e.g. optimality gap 3.77 → 3.21).<br>
-  <sub>2025-04 · COLM 2025 · Order 1 (agent) · Improves: Weights · Loop: closed · CS/ML, Math · Evidence ●</sub>
+  <sub>2025-04 · COLM 2025 · Order 1 (agent) · Improves: Weights · Loop: closed · CS/ML, Math · Evidence ● (Table 1; Fig. 2)</sub>
 - **EoH**: [Evolution of Heuristics: Towards Efficient Automatic Algorithm Design Using Large Language Model](https://arxiv.org/abs/2401.02051) · [code](https://github.com/FeiLiu36/EoH)<br>
   Co-evolving 'thoughts' and code beats FunSearch on online bin packing with far fewer LLM queries.<br>
   <sub>2024-01 · ICML 2024 · Order 0 (artifact) · Improves: Artifact, Code · Loop: closed · CS/ML · Evidence ○</sub>
@@ -522,13 +522,13 @@ The verifier is program execution, a benchmark or a simulator. Most current self
   <sub>2025-02 · arXiv · Order 0 (artifact) · Improves: Artifact, Code · Loop: closed · CS/ML · Evidence ○</sub>
 - ★ **AutoML-Zero**: [Evolving Machine Learning Algorithms From Scratch](https://arxiv.org/abs/2003.03384)<br>
   Evolution from basic math operations rediscovers backprop-trained two-layer nets; the best evolved algorithm scores 84.06% vs 82.22% for a tuned two-layer net on held-out binary CIFAR-10 and transfers to SVHN and ImageNet.<br>
-  <sub>2020-03 · ICML 2020 · Order 0 (artifact) · Improves: Artifact, Code · Loop: closed · CS/ML · Evidence ●</sub>
+  <sub>2020-03 · ICML 2020 · Order 0 (artifact) · Improves: Artifact, Code · Loop: closed · CS/ML · Evidence ● (Fig. 6; Sec. 4.2)</sub>
 - **MLEvolver**: [Demystifying the Autoresearch Harness: How Context and Skills Shape Self-Evolving Agents](https://arxiv.org/abs/2611.28244)<br>
   Keeping past attempts as separate records (up to 19.2% better than truncation) and deleting unused lessons let an ML-research agent win medals on 72.7% of MLE-bench Lite tasks and write faster-than-PyTorch kernels for 94% of KernelBench Level 3.<br>
   <sub>2026-11 · arXiv · Order 0 (artifact) · Improves: Artifact · Loop: closed · CS/ML · Evidence ○</sub>
 - **MLE Agents**: [Autonomous ML Engineering in Large-scale Recommendation Systems](https://arxiv.org/abs/2611.23910)<br>
   Agents propose, implement and train changes to a large search ranker, keeping a blocklist of failed ideas: 325 of 1,097 experiments accepted and stacked; the final model raised search volume 0.23% in a large A/B test.<br>
-  <sub>2026-11 · NeurIPS 2026 Workshop (Autonomous ML Research, oral) · Order 0 (artifact) · Improves: Artifact · Loop: partial · CS/ML · Evidence ●</sub>
+  <sub>2026-11 · NeurIPS 2026 Workshop (Autonomous ML Research, oral) · Order 0 (artifact) · Improves: Artifact · Loop: partial · CS/ML · Evidence ● (Fig. 1; Table 2)</sub>
 - **Moodi et al. 2026**: [Coding Agents as Autonomous World-Model Researchers](https://openreview.net/forum?id=FVBbSry3gO)<br>
   Given six hours, a baseline world model and a read-only evaluator, Codex and Claude Code improved the held-out score in 63 of 64 sessions (mean +0.196), mostly by changing the architecture or training objective.<br>
   <sub>2026-10 · NeurIPS 2026 Workshop (Autonomous ML Research, spotlight) · Order 0 (artifact) · Improves: Artifact · Loop: closed · CS/ML · Evidence ○</sub>
@@ -537,7 +537,7 @@ The verifier is program execution, a benchmark or a simulator. Most current self
   <sub>2026-10 · NeurIPS 2026 Workshop (Autonomous ML Research) · Order 0 (artifact) · Improves: Artifact · Loop: closed · CS/ML · Evidence ○</sub>
 - **Athanor**: [An Agent-Native System for Autonomous Post-Training Research](https://arxiv.org/abs/2610.21055)<br>
   In 104 hours on real GPUs, four agents post-train Qwen3-4B-Base from public data to 67.3 on the development suite and 48.2 on a held-out suite they never see, level with the official instruct model (66.5 and 47.9).<br>
-  <sub>2026-10 · arXiv · Order 0 (artifact) · Improves: Artifact · Loop: closed · CS/ML · Evidence ●</sub>
+  <sub>2026-10 · arXiv · Order 0 (artifact) · Improves: Artifact · Loop: closed · CS/ML · Evidence ● (Table 1; Fig. 1)</sub>
 - **Agora**: [Git as Shared Memory for Collective AutoResearch](https://arxiv.org/abs/2609.18094)<br>
   Thirteen agent workers sharing an append-only Git graph posted 1,703 contributions in ~12 days, cutting a gradient-free weight-transfer task from 3.39 to 1.899 bits per byte, 62% of the gap to GPT-2 124M.<br>
   <sub>2026-09 · NeurIPS 2026 Workshop (Autonomous ML Research, oral) · Order 1 (agent) · Improves: Memory · Loop: closed · CS/ML · Evidence ○</sub>
@@ -553,7 +553,7 @@ The verifier is program execution, a benchmark or a simulator. Most current self
 - **MLEvolve**: [A Self-Evolving Framework for Automated Machine Learning Algorithm Discovery](https://arxiv.org/abs/2606.06473) · [code](https://github.com/InternScience/MLEvolve) · [project](https://internscience.github.io/MLEvolve/)<br>
   Retrospective memory reused across search branches and tasks: best MLE-bench medal rate under a 12-hour budget, and ahead of AlphaEvolve on its maths optimisation tasks.<br>
   <sub>2026-06 · arXiv · Order 1 (agent) · Improves: Memory · Loop: closed · CS/ML, Math · Evidence ○</sub>
-- **LLMZero**: [Discovering Adaptive Training Strategies for RL Post-Training via LLM Agents](https://arxiv.org/abs/2606.18388)<br>
+- **LLMZero**: [Discovering Adaptive Training Strategies for RL Post-Training via LLM Agents](https://arxiv.org/abs/2606.18388) · [code](https://github.com/amazon-science/LLMZero)<br>
   An LLM agent ran tree search over reinforcement-learning fine-tuning runs, diagnosing each checkpoint and changing several hyperparameters at once: relative gains of 9–140% over the base model and 6–15% over grid search on four GRPO tasks.<br>
   <sub>2026-06 · arXiv · Order 0 (artifact) · Improves: Artifact · Loop: closed · CS/ML · Evidence ○</sub>
 - **Heuresis**: [Search Strategies for Autonomous AI Research Agents Across Quality, Diversity and Novelty](https://arxiv.org/abs/2606.25198) · [code](https://github.com/a-antoniades/Heuresis)<br>
@@ -561,19 +561,19 @@ The verifier is program execution, a benchmark or a simulator. Most current self
   <sub>2026-06 · arXiv · Order 0 (artifact) · Improves: Artifact · Loop: closed · CS/ML · Evidence ○</sub>
 - **HASTE**: [Why Solve It Twice? Hierarchical Accumulation of Skills for Transfer-Efficient ML Engineering](https://arxiv.org/abs/2606.30911)<br>
   Skills kept in global, domain and competition tiers and reloaded in later competitions: warm starts need 52% fewer refinement iterations, and the share of kept changes rises from 42% to 85% as the inventory grows.<br>
-  <sub>2026-06 · ICML 2026 Workshop (DL4C) · Order 1 (agent) · Improves: Skills · Loop: closed · CS/ML · Evidence ●</sub>
+  <sub>2026-06 · ICML 2026 Workshop (DL4C) · Order 1 (agent) · Improves: Skills · Loop: closed · CS/ML · Evidence ● (Sec. 4.3)</sub>
 - **AutoTrainess**: [Teaching Language Models to Improve Language Models Autonomously](https://arxiv.org/abs/2606.31551)<br>
   Purpose-built tools for planning, data, training and evaluation, plus a persistent experiment log, raised coding agents' scores on autonomous LLM post-training (PostTrainBench) over a bare command line: GPT-5.4 23.21→26.94, DeepSeek-V4-Flash 12.13→19.58.<br>
   <sub>2026-06 · arXiv · Order 0 (artifact) · Improves: Artifact · Loop: closed · CS/ML · Evidence ○</sub>
-- **A-Evolve-Training**: [Autonomous Post-Training of a 30B Model](https://arxiv.org/abs/2606.20657)<br>
+- **A-Evolve-Training**: [Autonomous Post-Training of a 30B Model](https://arxiv.org/abs/2606.20657) · [code](https://github.com/A-EVO-Lab/a-evolve)<br>
   An unattended loop post-trained a 30B Nemotron model over four rounds from 0.80 to 0.86 on NVIDIA's reasoning-challenge leaderboard (top human 0.87; 8th of about 4,000), changing its search policy when its validation score stopped tracking the leaderboard.<br>
   <sub>2026-06 · arXiv · Order 1 (agent) · Improves: Prompt, Memory · Loop: closed · CS/ML · Evidence ○</sub>
-- **Ning et al. 2026**: [Auto Research with Specialist Agents Develops Effective and Non-Trivial Training Recipes](https://arxiv.org/abs/2605.05724)<br>
+- **Ning et al. 2026**: [Auto Research with Specialist Agents Develops Effective and Non-Trivial Training Recipes](https://arxiv.org/abs/2605.05724) · [code](https://github.com/cxcscmu/Auto-Research-Recipes)<br>
   Specialist agents edited training recipes, learning from each externally scored, rule-checked trial: a small NanoChat language model's CORE score rose 38.7% and time to train CIFAR-10 to 96% accuracy fell 4.59%; all 157 headline submissions were audited.<br>
   <sub>2026-05 · arXiv · Order 0 (artifact) · Improves: Artifact, Code · Loop: closed · CS/ML · Evidence ○</sub>
 - **AutoTTS**: [LLMs Improving LLMs: Agentic Discovery for Test-Time Scaling](https://arxiv.org/abs/2605.08083) · [code](https://github.com/zhengkid/AutoTTS)<br>
   Five rounds of agent search over recorded AIME 2024 reasoning traces, costing $39.9, produced a controller deciding when to branch or stop that matched 64-sample majority voting on held-out contests (45.3 vs 45.2) with about 69.5% fewer tokens.<br>
-  <sub>2026-05 · NeurIPS 2026 Workshop (Meta-Agents) · Order 0 (artifact) · Improves: Artifact, Code · Loop: closed · CS/ML · Evidence ●</sub>
+  <sub>2026-05 · NeurIPS 2026 Workshop (Meta-Agents) · Order 0 (artifact) · Improves: Artifact, Code · Loop: closed · CS/ML · Evidence ● (Fig. 4; Table 1)</sub>
 - **AutoResearchClaw**: [Self-Reinforcing Autonomous Research with Human-AI Collaboration](https://arxiv.org/abs/2605.20025) · [code](https://github.com/aiming-lab/AutoResearchClaw)<br>
   A multi-agent research pipeline scored 0.596 alone and 0.648 with targeted human input on 25 research topics (ARC-Bench), against 0.419 for AI Scientist v2; without its cross-run lesson store, paper quality fell from 5.62 to 5.14.<br>
   <sub>2026-05 · arXiv · Order 1 (agent) · Improves: Memory · Loop: closed · CS/ML · Evidence ○</sub>
@@ -600,29 +600,29 @@ The verifier is program execution, a benchmark or a simulator. Most current self
   <sub>2026-03 · arXiv · Order 0 (artifact) · Improves: Artifact · Loop: closed · CS/ML, General · Evidence ○</sub>
 - **AIRA₂**: [AIRA_2: Overcoming Bottlenecks in AI Research Agents](https://arxiv.org/abs/2603.26499)<br>
   Asynchronous multi-GPU search: MLE-bench percentile rank 81.5% at 24 h and 83.1% at 72 h (best baseline 72.7%), above human state of the art on 6 of 20 AIRS-Bench tasks; the overfitting reported before was evaluation noise.<br>
-  <sub>2026-03 · arXiv · Order 0 (artifact) · Improves: Artifact · Loop: closed · CS/ML · Evidence ○</sub>
-- **MARS**: [Modular Agent with Reflective Search for Automated AI Research](https://arxiv.org/abs/2602.02660)<br>
+  <sub>2026-03 · NeurIPS 2026 · Order 0 (artifact) · Improves: Artifact · Loop: closed · CS/ML · Evidence ○</sub>
+- **MARS**: [Modular Agent with Reflective Search for Automated AI Research](https://arxiv.org/abs/2602.02660) · [code](https://github.com/jfc43/MARS)<br>
   Budget-aware planning and a reflective memory that compares solutions: best open-source result on MLE-bench, with 63% of the lessons it uses coming from other search branches.<br>
   <sub>2026-02 · ICML 2026 · Order 0 (artifact) · Improves: Artifact · Loop: closed · CS/ML · Evidence ○</sub>
 - **ML-Master 2.0**: [Toward Ultra-Long-Horizon Agentic Science: Cognitive Accumulation for Machine Learning Engineering](https://arxiv.org/abs/2601.10402) · [code](https://github.com/sjtu-sai-agents/ML-Master) · [project](https://sjtu-sai-agents.github.io/ML-Master/)<br>
   Keeps a tiered cache that distils raw execution traces into lasting knowledge and cross-task lessons over 24-hour runs: 56.44% medal rate on MLE-bench, a 92.7% relative gain over ML-Master.<br>
   <sub>2026-01 · ICML 2026 · Order 1 (agent) · Improves: Memory · Loop: closed · CS/ML · Evidence ○</sub>
-- **Khalid et al. 2026**: [From Memorization to Creativity: LLM as a Designer of Novel Neural Architectures](https://arxiv.org/abs/2601.02997)<br>
+- **Khalid et al. 2026**: [From Memorization to Creativity: LLM as a Designer of Novel Neural Architectures](https://arxiv.org/abs/2601.02997) · [code](https://github.com/ABrain-One/nn-rag)<br>
   A code LLM fine-tuned for 22 cycles on its own validated, structurally new CNNs: mean one-epoch CIFAR-10 accuracy 28.1%→51.0%, share above 40% from 2.0% to 96.8%; the same trend when rerun on CIFAR-100 and SVHN.<br>
   <sub>2026-01 · CVPR 2026 Workshop · Order 1 (agent) · Improves: Weights · Loop: closed · CS/ML · Evidence ○</sub>
 - **DeepScientist**: [Advancing Frontier-Pushing Scientific Findings Progressively](https://arxiv.org/abs/2509.26603) · [code](https://github.com/ResearAI/DeepScientist)<br>
   Autonomously proposed about 5,000 ideas and tested about 1,100 over 20,000 GPU-hours, beating the best human methods on agent failure attribution, LLM inference speed and AI-text detection by 183.7%, 1.9% and 7.9%.<br>
-  <sub>2025-09 · ICLR 2026 · Order 0 (artifact) · Improves: Artifact · Loop: closed · CS/ML · Evidence ●</sub>
-- **SLDAgent**: [Can Language Models Discover Scaling Laws?](https://arxiv.org/abs/2507.21184)<br>
+  <sub>2025-09 · ICLR 2026 · Order 0 (artifact) · Improves: Artifact · Loop: closed · CS/ML · Evidence ● (Fig. 1; Fig. 3)</sub>
+- **SLDAgent**: [Can Language Models Discover Scaling Laws?](https://arxiv.org/abs/2507.21184) · [code](https://github.com/linhaowei1/SLD)<br>
   Evolves the form of a scaling law together with its fitting code: the discovered laws extrapolate better than the established human ones on all 8 tasks.<br>
-  <sub>2025-07 · arXiv · Order 0 (artifact) · Improves: Artifact · Loop: closed · CS/ML · Evidence ●</sub>
+  <sub>2025-07 · ICLR 2026 · Order 0 (artifact) · Improves: Artifact · Loop: closed · CS/ML · Evidence ● (Fig. 4; Table 2)</sub>
 - **ASI-Arch**: [Neural Architecture Discovery via Autonomous Evolution](https://arxiv.org/abs/2507.18074) · [code](https://github.com/GAIR-NLP/ASI-Arch) · [project](https://gair-nlp.github.io/ASI-Arch/)<br>
   Ran 1,773 autonomous linear-attention design experiments; 105 designs beat the DeltaNet baseline at 340M parameters, but at 1.3B the 5 finalists average only +0.29 points on 6 held-out benchmarks (one below baseline), one seed each.<br>
   <sub>2025-07 · COLM 2026 · Order 0 (artifact) · Improves: Artifact, Memory · Loop: closed · CS/ML · Evidence ○</sub>
-- **ML-Master**: [Towards AI-for-AI via Integration of Exploration and Reasoning](https://arxiv.org/abs/2506.16499)<br>
+- **ML-Master**: [Towards AI-for-AI via Integration of Exploration and Reasoning](https://arxiv.org/abs/2506.16499) · [code](https://github.com/sjtu-sai-agents/ML-Master)<br>
   Memory scoped to share insights between parallel solution trajectories: 29.3% average medal rate on MLE-bench within 12 hours.<br>
   <sub>2025-06 · arXiv · Order 0 (artifact) · Improves: Artifact · Loop: closed · CS/ML · Evidence ○</sub>
-- **Genesys**: [Language Modeling by Language Models](https://arxiv.org/abs/2506.20249)<br>
+- **Genesys**: [Language Modeling by Language Models](https://arxiv.org/abs/2506.20249) · [code](https://github.com/allenai/genesys)<br>
   Architectures proposed, reviewed and pretrained up a ladder of scales (14M–350M): 1,062 of 1,162 designs verified by pretraining; the best beat GPT-2 and Mamba2 on 6 of 9 benchmarks.<br>
   <sub>2025-06 · arXiv · Order 0 (artifact) · Improves: Artifact · Loop: closed · CS/ML · Evidence ○</sub>
 - **R&D-Agent**: [An LLM-Agent Framework Towards Autonomous Data Science](https://arxiv.org/abs/2505.14738) · [code](https://github.com/microsoft/RD-Agent)<br>
@@ -630,16 +630,16 @@ The verifier is program execution, a benchmark or a simulator. Most current self
   <sub>2025-05 · arXiv · Order 0 (artifact) · Improves: Artifact · Loop: closed · CS/ML · Evidence ○</sub>
 - **MLE-STAR**: [Machine Learning Engineering Agent via Search and Targeted Refinement](https://arxiv.org/abs/2506.15692) · [blog](https://research.google/blog/mle-star-a-state-of-the-art-machine-learning-engineering-agents/)<br>
   Starts from models found by web search, then refines one code block at a time, chosen by ablation: medals in 64% of MLE-bench Lite competitions.<br>
-  <sub>2025-05 · arXiv · Order 0 (artifact) · Improves: Artifact · Loop: closed · CS/ML · Evidence ○</sub>
+  <sub>2025-05 · NeurIPS 2025 · Order 0 (artifact) · Improves: Artifact · Loop: closed · CS/ML · Evidence ○</sub>
 - **ML-Agent**: [Reinforcing LLM Agents for Autonomous Machine Learning Engineering](https://arxiv.org/abs/2505.23723)<br>
   Step-wise online RL on 9 ML tasks trains a 7B agent whose gains rise with training: about 16% average gain over the starting script on 10 held-out MLE-bench tasks, ahead of a 671B DeepSeek-R1 agent.<br>
-  <sub>2025-05 · arXiv · Order 1 (agent) · Improves: Weights · Loop: closed · CS/ML · Evidence ●</sub>
-- **CodeScientist**: [End-to-End Semi-Automated Scientific Discovery with Code-based Experimentation](https://arxiv.org/abs/2503.22708)<br>
+  <sub>2025-05 · ICML 2026 · Order 1 (agent) · Improves: Weights · Loop: closed · CS/ML · Evidence ● (Fig. 3)</sub>
+- **CodeScientist**: [End-to-End Semi-Automated Scientific Discovery with Code-based Experimentation](https://arxiv.org/abs/2503.22708) · [code](https://github.com/allenai/codescientist)<br>
   Genetic search over papers and code blocks runs hundreds of experiments: 19 claimed discoveries, of which 6 were judged sound and incrementally novel after review, code review and replication.<br>
   <sub>2025-03 · ACL 2025 Findings · Order 0 (artifact) · Improves: Artifact · Loop: closed · CS/ML · Evidence ○</sub>
 - **AgentRxiv**: [Towards Collaborative Autonomous Research](https://arxiv.org/abs/2503.18102) · [code](https://github.com/SamuelSchmidgall/AgentLaboratory) · [project](https://agentrxiv.github.io/)<br>
   Agent labs developing reasoning and prompting methods post and read reports on a shared preprint server: building on earlier work gives an 11.4% relative gain on MATH-500, several labs sharing 13.7%, and 3.3% on other benchmarks.<br>
-  <sub>2025-03 · arXiv · Order 1 (agent) · Improves: Memory · Loop: closed · CS/ML · Evidence ●</sub>
+  <sub>2025-03 · arXiv · Order 1 (agent) · Improves: Memory · Loop: closed · CS/ML · Evidence ● (Fig. 4; Fig. 5A)</sub>
 - **Dolphin**: [Moving Towards Closed-loop Auto-research through Thinking, Practice, and Feedback](https://arxiv.org/abs/2501.03916) · [code](https://github.com/InternScience/Dolphin) · [project](https://alpha-innovator.github.io/Dolphin-project-page/)<br>
   Generates ideas from past experiment results and retrieved papers, implements and debugs them, and feeds the results into the next round: task performance keeps improving, and its 3D point-cloud classification methods are comparable to the best published.<br>
   <sub>2025-01 · ACL 2025 · Order 0 (artifact) · Improves: Artifact, Code · Loop: closed · CS/ML · Evidence ○</sub>
@@ -663,7 +663,7 @@ The verifier is program execution, a benchmark or a simulator. Most current self
   <sub>2024-04 · ICLR 2025 · Order 0 (artifact) · Improves: Artifact · Loop: closed · Physics, Bio, Materials · Evidence ○</sub>
 - **Virtual Cell Campaign**: [Human-Steered Recursive Improvement in a Month-Long Virtual Cell Research Campaign](https://arxiv.org/abs/2611.37759)<br>
   A month of autoresearch steered by a few human messages a day: validation score 0.104 → 0.234 and top 12.6% of the test leaderboard for about $7,700; a learned proxy for the rationed official grader (correlation 0.24 → 0.8) kept the gains coming.<br>
-  <sub>2026-11 · arXiv · Order 1 (agent) · Improves: Code, Verifier · Loop: partial · Bio · Evidence ●</sub>
+  <sub>2026-11 · arXiv · Order 1 (agent) · Improves: Code, Verifier · Loop: partial · Bio · Evidence ● (Fig. 2a; Table 1)</sub>
 - **Simjecture**: [Counterexample-driven autonomous research with application to excess radiated energy in a Z-pinch](https://arxiv.org/abs/2611.03721) · [code](https://github.com/tomzhu0225/simjecture)<br>
   A counterexample-driven agent spent 136 hours studying excess radiated energy in a simulated Z-pinch; broadening the trailing-plasma profile recovers a 153 J bolometric deficit to within 0.08%.<br>
   <sub>2026-11 · arXiv · Order 0 (artifact) · Improves: Artifact · Loop: partial · Physics · Evidence ○</sub>
@@ -678,7 +678,7 @@ The verifier is program execution, a benchmark or a simulator. Most current self
   <sub>2026-10 · arXiv · Order 0 (artifact) · Improves: Artifact · Loop: closed · Physics, CS/ML · Evidence ○</sub>
 - **EvoSim**: [Learning to Model, Modeling to Learn](https://arxiv.org/abs/2610.11344)<br>
   Revises battery-model mechanisms and equations from experimental mismatch and reuses learned procedures across tasks; plating onset within 1.79% SOC, driving-cycle voltage 7.62 mV RMSE; model and physics failures fall from 33 to 21 over 45 paired runs.<br>
-  <sub>2026-10 · arXiv · Order 1 (agent) · Improves: Artifact, Memory, Skills · Loop: closed · Chem, Materials · Evidence ●</sub>
+  <sub>2026-10 · arXiv · Order 1 (agent) · Improves: Artifact, Memory, Skills · Loop: closed · Chem, Materials · Evidence ● (Fig. 4b; Table 8)</sub>
 - **EasyFoam**: [Skill-Oriented OpenFOAM Agents with Evidence-Driven Evolution](https://arxiv.org/abs/2611.14525)<br>
   Rewrites reusable OpenFOAM skill files from task traces and keeps a rewrite only if it wins on a validation split; with the model frozen, acceptance on 57 held-out CFD tasks rises from 31.6% to 47.4%.<br>
   <sub>2026-09 · arXiv · Order 1 (agent) · Improves: Skills · Loop: closed · Physics · Evidence ○</sub>
@@ -690,7 +690,7 @@ The verifier is program execution, a benchmark or a simulator. Most current self
   <sub>2026-08 · arXiv · Order 1 (agent) · Improves: Memory, Weights · Loop: closed · Physics, Chem, Bio, Materials · Evidence ○</sub>
 - **RLVP**: [Reinforcement Learning with Verifiable Physics: Post-training LLMs with Continuous Rewards](https://arxiv.org/abs/2607.10474)<br>
   GRPO post-training rewarded by PDE residuals and error against reference solutions lifts a 14B model's pass@1 on trained PDE families from 0.06 to 0.89; on ten unseen PDEs a 7B model's pass@8 rises from 0.28 to 0.57.<br>
-  <sub>2026-07 · arXiv · Order 1 (agent) · Improves: Weights · Loop: closed · Math, Physics · Evidence ○</sub>
+  <sub>2026-07 · NeurIPS 2026 · Order 1 (agent) · Improves: Weights · Loop: closed · Math, Physics · Evidence ○</sub>
 - **Liu et al. 2026**: [Harnessing agent memory to build lifelong AI partners for materials scientists](https://arxiv.org/abs/2608.11224)<br>
   Persistent memory nearly doubles GPT-5.2's success on 49 materials tool-use questions, avoids 92% of repeated errors and halves token use by the third round across 13 simulation workflows.<br>
   <sub>2026-07 · arXiv · Order 1 (agent) · Improves: Memory, Skills · Loop: closed · Materials · Evidence ○</sub>
@@ -700,24 +700,24 @@ The verifier is program execution, a benchmark or a simulator. Most current self
 - **Sun et al. 2026**: [Self-Evolving Scientific Agent Designs Physically Reasoned White-Box Fluid Control](https://arxiv.org/abs/2606.08405) · [code](https://github.com/scaling-group/agent-fluid)<br>
   Agents inheriting Elo-selected design knowledge evolve an explicit swimmer controller over 20 iterations and 81 CFD runs; it meets its target and passes all 12 generalization tests, where behaviour cloning plus PPO largely fails.<br>
   <sub>2026-06 · arXiv · Order 1 (agent) · Improves: Memory, Code · Loop: closed · Physics · Evidence ○</sub>
-- **HExA**: [Hierarchical Experimentalist Agents](https://arxiv.org/abs/2606.29315)<br>
+- **HExA**: [Hierarchical Experimentalist Agents](https://arxiv.org/abs/2606.29315) · [code](https://github.com/General-Exp-3-Continual-Learning-Agent/HeXA-Hierarchical-Experimentalist-Agents)<br>
   An LLM agent distilling its own experiments into reusable skills took the two hardest Interphyre simulated-physics puzzles from 0% to 83% and 96% held-out success; skills from easier puzzles lifted one from 11% (standard agent) to 44%.<br>
-  <sub>2026-06 · NeurIPS 2026 Workshop (Meta-Agents) · Order 1 (agent) · Improves: Skills · Loop: closed · Physics, General · Evidence ●</sub>
+  <sub>2026-06 · NeurIPS 2026 Workshop (Meta-Agents) · Order 1 (agent) · Improves: Skills · Loop: closed · Physics, General · Evidence ● (Fig. 4)</sub>
 - **Heitritter et al. 2026**: [Evolving Quantum Error-Correcting Encodings for Molecular Simulation](https://arxiv.org/abs/2606.25870) · [blog](https://qbraid.com/press/qbraid-uses-alphaevolve-for-quantum-error-correction)<br>
   LLM-guided program evolution found superfast fermion-to-qubit encodings for molecules with exact code distance 5 (6 on one instance), the first beyond distance 3 to the authors' knowledge, using 4.2–5.0× fewer data qubits than a Jordan–Wigner plus surface-code route.<br>
-  <sub>2026-06 · arXiv · Order 0 (artifact) · Improves: Artifact, Code · Loop: partial · Physics, Chem · Evidence ●</sub>
+  <sub>2026-06 · arXiv · Order 0 (artifact) · Improves: Artifact, Code · Loop: partial · Physics, Chem · Evidence ● (Table 2; Table 3)</sub>
 - **FunctionEvolve**: [Structure-Guided Symbolic Regression with LLMs](https://arxiv.org/abs/2606.07704) · [code](https://github.com/Phoinikas03/FunctionEvolve)<br>
   LLM-guided evolution over expression trees with structure-aware coefficient fitting recovers 107 of 129 exact equations on LLM-SRBench's synthetic set; its top-1 recovery rate is 3.6 times the best previously published.<br>
-  <sub>2026-06 · arXiv · Order 0 (artifact) · Improves: Artifact · Loop: closed · Physics, Chem, Bio, Materials · Evidence ○</sub>
+  <sub>2026-06 · NeurIPS 2026 · Order 0 (artifact) · Improves: Artifact · Loop: closed · Physics, Chem, Bio, Materials · Evidence ○</sub>
 - **Deliberate Evolution**: [Agentic Reasoning for Sample-Efficient Symbolic Regression with LLMs](https://arxiv.org/abs/2606.04360) · [code](https://github.com/Xinyu-Pang/Deliberate-Evolution)<br>
   Separates proposing equations from steering the search, with adaptive operators, diagnostic tools and reflective memory; beats LLM-based symbolic regression baselines across LLM-SRBench domains with 40% of the usual sample budget.<br>
   <sub>2026-06 · ICML 2026 · Order 0 (artifact) · Improves: Artifact · Loop: closed · Physics, Chem, Bio, Materials · Evidence ○</sub>
-- **CatDT**: [Autonomous heterogeneous catalyst discovery with a self-evolving multi-agent digital twin](https://arxiv.org/abs/2606.05050)<br>
+- **CatDT**: [Autonomous heterogeneous catalyst discovery with a self-evolving multi-agent digital twin](https://arxiv.org/abs/2606.05050) · [code](https://github.com/AI4QC/catdt-gs)<br>
   Self-evolving digital twin of a working catalyst: barrier-calculation success 41% → 84% over 600 surfaces, predictions within 0.5–2× of experiment; proposes a non-precious Ni@ZrO2 catalyst that rivals Pt in simulation.<br>
   <sub>2026-06 · arXiv · Order 1 (agent) · Improves: Memory, Skills · Loop: closed · Chem, Materials · Evidence ○</sub>
 - **LLM-AutoSciLab**: [Closed-Loop Scientific Discovery via Active Experimentation with LLMs](https://arxiv.org/abs/2605.24043) · [code](https://github.com/scientific-discovery/LLM-AutoSciLab)<br>
   The LLM proposes candidate mechanisms, chooses the simulated experiments that best separate them and refines; 67.6% symbolic accuracy on NewtonBench with 2–5 times the sample efficiency of the strongest baselines.<br>
-  <sub>2026-05 · arXiv · Order 0 (artifact) · Improves: Artifact · Loop: closed · Physics, Chem, Bio · Evidence ○</sub>
+  <sub>2026-05 · COLM 2026 · Order 0 (artifact) · Improves: Artifact · Loop: closed · Physics, Chem, Bio · Evidence ○</sub>
 - **IGSR**: [Influence-Guided Symbolic Regression: Scientific Discovery via LLM-Driven Equation Search with Granular Feedback](https://arxiv.org/abs/2605.29184) · [code](https://github.com/DrShushen/IGSR)<br>
   The LLM proposes basis terms, each scored by its marginal effect on held-out accuracy and pruned within tree search; found a link between DNA methylation and RNA polymerase II pausing that a later wet-lab experiment supported.<br>
   <sub>2026-05 · ICML 2026 · Order 0 (artifact) · Improves: Artifact · Loop: closed · Bio, Medicine · Evidence ○</sub>
@@ -735,8 +735,8 @@ The verifier is program execution, a benchmark or a simulator. Most current self
   <sub>2026-02 · KDD 2026 · Order 1 (agent) · Improves: Weights · Loop: closed · Physics · Evidence ○</sub>
 - **MadEvolve**: [Evolutionary Optimization of Cosmological Algorithms with Large Language Models](https://arxiv.org/abs/2602.15951) · [project](https://madevolve.org)<br>
   AlphaEvolve-style code evolution with explicit tuning of free parameters: substantial gains over the human algorithms for initial-condition reconstruction, 21 cm foreground removal and baryonic effects in N-body simulations.<br>
-  <sub>2026-02 · arXiv · Order 0 (artifact) · Improves: Code · Loop: closed · Physics · Evidence ○</sub>
-- **JSI**: [Sample Efficient Generative Molecular Optimization with Joint Self-Improvement](https://arxiv.org/abs/2602.10984)<br>
+  <sub>2026-02 · Machine Learning: Science and Technology 2026 · Order 0 (artifact) · Improves: Code · Loop: closed · Physics · Evidence ○</sub>
+- **JSI**: [Sample Efficient Generative Molecular Optimization with Joint Self-Improvement](https://arxiv.org/abs/2602.10984) · [code](https://github.com/szczurek-lab/jsi)<br>
   Joint generator-surrogate model iteratively self-tuned on high scorers; beats SOTA on docking and antimicrobial peptides under tight budgets.<br>
   <sub>2026-02 · NeurIPS 2026 · Order 1 (agent) · Improves: Weights, Verifier · Loop: closed · Chem, Bio · Evidence ○</sub>
 - **InternAgent-1.5**: [A Unified Agentic Framework for Long-Horizon Autonomous Scientific Discovery](https://arxiv.org/abs/2602.08990) · [code](https://github.com/InternScience/InternAgent)<br>
@@ -751,13 +751,13 @@ The verifier is program execution, a benchmark or a simulator. Most current self
 - **SR-LLM**: [An incremental symbolic regression framework driven by LLM-based retrieval-augmented generation](https://doi.org/10.1073/pnas.2516995122) · [code](https://github.com/ThuOneLab/SR-LLM)<br>
   An LLM retrieves from a growing knowledge base to compose symbol groups that deep reinforcement learning assembles into equations; recovers 76.1% of 100 Feynman equations exactly and derives new car-following models from real driving data.<br>
   <sub>2025-12 · PNAS 2025 · Order 0 (artifact) · Improves: Artifact, Memory · Loop: closed · Physics, General · Evidence ○</sub>
-- **CASCADE**: [Cumulative Agentic Skill Creation through Autonomous Development and Evolution](https://arxiv.org/abs/2512.23880)<br>
+- **CASCADE**: [Cumulative Agentic Skill Creation through Autonomous Development and Evolution](https://arxiv.org/abs/2512.23880) · [code](https://github.com/CederGroupHub/CASCADE)<br>
   Agents turn tool use into accumulated, shareable skills: 93.3% on 116 materials and chemistry research tasks with GPT-5, against 35.4% without the evolution mechanisms.<br>
   <sub>2025-12 · arXiv · Order 1 (agent) · Improves: Skills · Loop: closed · Materials, Chem · Evidence ○</sub>
 - **Kosmos**: [An AI Scientist for Autonomous Discovery](https://arxiv.org/abs/2511.02824) · [blog](https://edisonscientific.com/news/announcing-kosmos)<br>
   79.4% of statements judged accurate; valuable findings scale linearly with cycles (to 20); 7 highlighted discoveries.<br>
-  <sub>2025-11 · arXiv · Order 0 (artifact) · Improves: WorldModel, Artifact · Loop: closed · Bio, Materials, General · Evidence ●</sub>
-- **SR-Scientist**: [Scientific Equation Discovery With Agentic AI](https://arxiv.org/abs/2510.11661)<br>
+  <sub>2025-11 · arXiv · Order 0 (artifact) · Improves: WorldModel, Artifact · Loop: closed · Bio, Materials, General · Evidence ● (Fig. 1e; Fig. 1f)</sub>
+- **SR-Scientist**: [Scientific Equation Discovery With Agentic AI](https://arxiv.org/abs/2510.11661) · [code](https://github.com/GAIR-NLP/SR-Scientist)<br>
   The LLM analyses data, writes the equation as code, submits it for evaluation and revises over a long horizon, then is trained further by RL: 6–35 points above baselines across four disciplines, with out-of-domain generalisation.<br>
   <sub>2025-10 · ICLR 2026 · Order 1 (agent) · Improves: Weights · Loop: closed · Physics, Chem, Materials · Evidence ○</sub>
 - **GeoEvolve**: [Automating Geospatial Model Discovery via Multi-Agent Large Language Models](https://arxiv.org/abs/2509.21593)<br>
@@ -765,8 +765,8 @@ The verifier is program execution, a benchmark or a simulator. Most current self
   <sub>2025-09 · arXiv · Order 0 (artifact) · Improves: Artifact, Code · Loop: closed · Earth · Evidence ○</sub>
 - **ERA**: [An AI system to help scientists write expert-level empirical software](https://doi.org/10.1038/s41586-026-10658-6) · [project](https://google-research.github.io/era/) · [blog](https://research.google/blog/accelerating-scientific-discovery-with-ai-powered-empirical-software/)<br>
   LLM-guided tree search over research code that maximises a quality metric: 40 single-cell integration methods above the best human ones on a public leaderboard; 14 COVID-19 hospitalisation models better than the CDC ensemble.<br>
-  <sub>2025-09 · Nature 2026 · Order 0 (artifact) · Improves: Artifact, Code · Loop: closed · Bio, Medicine, Earth · Evidence ●</sub>
-- **Evo-MCTS**: [Automated Algorithmic Discovery for Scientific Computing through LLM-Guided Evolutionary Search: A Case Study in Gravitational-Wave Detection](https://arxiv.org/abs/2508.03661)<br>
+  <sub>2025-09 · Nature 2026 · Order 0 (artifact) · Improves: Artifact, Code · Loop: closed · Bio, Medicine, Earth · Evidence ● (Fig. 2b; Extended Data Fig. 2)</sub>
+- **Evo-MCTS**: [Automated Algorithmic Discovery for Scientific Computing through LLM-Guided Evolutionary Search: A Case Study in Gravitational-Wave Detection](https://arxiv.org/abs/2508.03661) · [code](https://github.com/iphysresearch/evo-mcts)<br>
   Evolutionary tree search over LLM-written gravitational-wave detection pipelines beats domain-specific methods by 20.2% and LLM optimization frameworks by 59.1% on MLGWSC-1, with fitness holding on an independent test set.<br>
   <sub>2025-08 · arXiv · Order 0 (artifact) · Improves: Artifact, Code · Loop: closed · Physics · Evidence ○</sub>
 - **STELLA**: [Self-Evolving LLM Agent for Biomedical Research](https://arxiv.org/abs/2507.02004) · [code](https://github.com/zaixizhang/STELLA) · [project](https://stella-agent.app/)<br>
@@ -775,7 +775,7 @@ The verifier is program execution, a benchmark or a simulator. Most current self
 - **EarthLink**: [A Self-Evolving AI Agent System for Climate Science](https://arxiv.org/abs/2507.17311) · [code](https://github.com/OpenEarthLab/EarthLink)<br>
   Near junior-researcher level on 36 climate tasks; a second round with updated libraries needed fewer debug rounds and less time; found Atlantic Niño precursors at 8-month lead with forecast skill 0.46 vs 0.39 for prior models.<br>
   <sub>2025-07 · arXiv · Order 1 (agent) · Improves: Memory, Skills · Loop: partial · Earth · Evidence ○</sub>
-- **AutoDiscovery**: [Open-ended Scientific Discovery via Bayesian Surprise](https://arxiv.org/abs/2507.00310)<br>
+- **AutoDiscovery**: [Open-ended Scientific Discovery via Bayesian Surprise](https://arxiv.org/abs/2507.00310) · [code](https://github.com/allenai/autodiscovery-neurips)<br>
   Tree search over nested hypotheses, rewarded by the Bayesian surprise of executed analyses: 5–29% more discoveries than competing methods across 21 real datasets at a fixed budget.<br>
   <sub>2025-06 · NeurIPS 2025 · Order 0 (artifact) · Improves: Artifact · Loop: closed · General · Evidence ○</sub>
 - **PiFlow**: [Principle-Aware Scientific Discovery with Multi-Agent Collaboration](https://arxiv.org/abs/2505.15047) · [code](https://github.com/amair-lab/PiFlow)<br>
@@ -837,16 +837,16 @@ The verifier is a physical experiment run by a robotic or human-operated laborat
   <sub>2023-12 · Nature 2023 · Order 0 (artifact) · Improves: Artifact, Code · Loop: partial · Chem · Evidence ○</sub>
 - ★ **A-Lab**: [An autonomous laboratory for the accelerated synthesis of inorganic materials](https://doi.org/10.1038/s41586-023-06734-w) · [code](https://github.com/CederGroupHub/alabos)<br>
   A robotic solid-state synthesis lab, with recipes from literature-trained language models refined by active learning, made 36 of 57 computationally predicted inorganic targets in 17 days (count and title amended in 2026; first reported as 41 of 58).<br>
-  <sub>2023-11 · Nature 2023 · Order 0 (artifact) · Improves: Artifact, WorldModel · Loop: closed · Materials · Evidence ●</sub>
+  <sub>2023-11 · Nature 2023 · Order 0 (artifact) · Improves: Artifact, WorldModel · Loop: closed · Materials · Evidence ● (Fig. 2; Fig. 3e)</sub>
 - ★ **Mobile robotic chemist**: [A mobile robotic chemist](https://doi.org/10.1038/s41586-020-2442-2) · [blog](https://news.liverpool.ac.uk/2020/07/08/experiment-too-big-hire-a-mobile-robot-scientist/)<br>
   688 autonomous experiments over 8 days found photocatalyst mixtures 6x more active than initial formulations.<br>
-  <sub>2020-07 · Nature 2020 · Order 0 (artifact) · Improves: Artifact · Loop: closed · Chem, Materials · Evidence ●</sub>
+  <sub>2020-07 · Nature 2020 · Order 0 (artifact) · Improves: Artifact · Loop: closed · Chem, Materials · Evidence ● (Fig. 3)</sub>
 - ★ **Adam**: [The Automation of Science](https://doi.org/10.1126/science.1165620) · [blog](https://www.aber.ac.uk/en/news/archive/2009/april/title-77781-en.html)<br>
   Robot autonomously formed and tested 20 yeast gene-function hypotheses (13 orphan enzymes); conclusions confirmed manually.<br>
   <sub>2009-04 · Science 2009 · Order 0 (artifact) · Improves: Artifact · Loop: closed · Bio · Evidence ●</sub>
 - **LabApprentice**: [Towards Harness-Level Recursive Self-Improvement for Wetlab Robotics](https://arxiv.org/abs/2611.40568)<br>
-  Skill store grown across runs cut agent-robot time 22–59%; empty-store controls took 1.6–3.5x longer.<br>
-  <sub>2026-11 · arXiv · Order 2 (improver) · Improves: Skills, Code, Memory · Loop: closed · Chem, Materials · Evidence ●</sub>
+  Skill store grown across runs cut agent-robot time 22–59%; empty-store controls took 1.3–3.5x longer.<br>
+  <sub>2026-11 · arXiv · Order 2 (improver) · Improves: Skills, Code, Memory · Loop: closed · Chem, Materials · Evidence ● (Table 2; Fig. 1)</sub>
 - **FLEX**: [Closed-loop discovery of fluorinated electrolyte additives for high-voltage lithium-metal batteries with expert-guided large language models](https://arxiv.org/abs/2611.40689) · [code](https://github.com/AI4QC/FLEX)<br>
   LLMs pick battery additives from 24,327 candidates, experts choose what to test, and results feed back without retraining: two additives keep at least 78.9% capacity after 80 cycles at 4.7 V, against 11.3% for the base electrolyte.<br>
   <sub>2026-11 · arXiv · Order 0 (artifact) · Improves: Artifact · Loop: partial · Chem, Materials · Evidence ○</sub>
@@ -858,7 +858,7 @@ The verifier is a physical experiment run by a robotic or human-operated laborat
   <sub>2026-09 · arXiv · Order 0 (artifact) · Improves: Artifact, WorldModel · Loop: closed · Materials · Evidence ○</sub>
 - **LabEvolver**: [Training-Free Experience Evolution for Safe and Grounded Wet-Lab Agents](https://arxiv.org/abs/2607.27690) · [code](https://github.com/AndyGao6186/LabEvolver) · [project](https://andygao6186.github.io/LabEvolver/)<br>
   Trajectories distilled into reusable skills: pH-regulation time −48.2%, safety-gate intercepts −60.0%.<br>
-  <sub>2026-07 · arXiv · Order 1 (agent) · Improves: Memory, Skills · Loop: partial · Chem, Bio · Evidence ●</sub>
+  <sub>2026-07 · arXiv · Order 1 (agent) · Improves: Memory, Skills · Loop: partial · Chem, Bio · Evidence ● (Fig. 4a; Table 2)</sub>
 - **SPACESHIP**: [Autonomous Mapping of Hardware-Dependent Synthesizable Space in Solution-Phase Gold Nanomaterials](https://doi.org/10.1021/jacs.6c03132) · [code](https://github.com/KIST-CSRC/SPACESHIP)<br>
   Robotic Au nanoparticle and nanorod synthesis mapped the synthesizable region to 90% accuracy in 23 experiments against a 512-run grid; a model pretrained on one hot plate regained 90% on another in 14 cycles.<br>
   <sub>2026-04 · JACS 2026 · Order 1 (agent) · Improves: Artifact, WorldModel, Weights · Loop: closed · Materials, Chem · Evidence ●</sub>
@@ -870,7 +870,7 @@ The verifier is a physical experiment run by a robotic or human-operated laborat
   <sub>2026-04 · ICML 2026 · Order 0 (artifact) · Improves: Artifact · Loop: open · Materials, Physics · Evidence ○</sub>
 - **A-Lab GPSS**: [Agentic LLM Reasoning in a Self-Driving Laboratory for Air-Sensitive Lithium Halide Spinel Conductors](https://arxiv.org/abs/2604.11957) · [code](https://github.com/CederGroupHub/alab_gpss_public)<br>
   An LLM agent directed a glovebox robot synthesizing air-sensitive lithium halide spinel ion conductors: over 352 samples, the share both conductive and phase-pure rose from 1.33% in the first 75 to 5.33% in the last 75.<br>
-  <sub>2026-04 · arXiv · Order 0 (artifact) · Improves: Artifact · Loop: closed · Materials · Evidence ●</sub>
+  <sub>2026-04 · arXiv · Order 0 (artifact) · Improves: Artifact · Loop: closed · Materials · Evidence ● (Fig. 3d)</sub>
 - **LFAST**: [Synthesis of Highly Crystalline Covalent Organic Frameworks Using Large Language Models](https://doi.org/10.1021/jacs.5c23233)<br>
   ChatGPT deep research planned 96-well batches from literature and prior PXRD: best TpPa-SO3H crystallinity index rose over three batches to 3.70 (human-designed baseline 3.10), and 381% over four batches for new COF-2000.<br>
   <sub>2026-02 · JACS 2026 · Order 0 (artifact) · Improves: Artifact · Loop: partial · Materials, Chem · Evidence ●</sub>
@@ -894,19 +894,19 @@ The verifier is a physical experiment run by a robotic or human-operated laborat
   <sub>2025-08 · npj Computational Materials 2026 · Order 1 (agent) · Improves: Memory, Skills · Loop: open · Materials, Physics · Evidence ○</sub>
 - **AutoDNA**: [An AI-native experimental laboratory for autonomous biomolecular operations](https://doi.org/10.1038/s41586-026-11228-6) · [code](https://github.com/IPADS-X/AutoDNA)<br>
   20+ instrument types, 11,000+ steps; matched expert-optimized enzymatic DNA synthesis yields with 3.2x faster concurrency.<br>
-  <sub>2025-07 · Nature 2026 · Order 1 (agent) · Improves: Artifact, Skills · Loop: closed · Bio · Evidence ●</sub>
+  <sub>2025-07 · Nature 2026 · Order 1 (agent) · Improves: Artifact, Skills · Loop: closed · Bio · Evidence ● (Fig. 3c; Extended Data Fig. 6)</sub>
 - **OriGene**: [A Self-Evolving Virtual Disease Biologist Automating Therapeutic Target Discovery](https://doi.org/10.1101/2025.06.03.657658) · [code](https://github.com/GENTEL-lab/OriGene)<br>
   Nominated GPR160 (liver) and ARG2 (colorectal) targets with anti-tumor activity in patient-derived organoids.<br>
   <sub>2025-06 · bioRxiv · Order 1 (agent) · Improves: Prompt, Skills · Loop: open · Bio, Medicine · Evidence ○</sub>
 - **Robin**: [A multi-agent system for automating scientific discovery](https://doi.org/10.1038/s41586-026-10652-y) · [code](https://github.com/Future-House/robin) · [blog](https://www.futurehouse.org/research-announcements/demonstrating-end-to-end-scientific-discovery-with-robin-a-multi-agent-system)<br>
   Lab-in-the-loop rounds proposed and validated ripasudil for dry AMD, then an RNA-seq follow-up implicating ABCA1.<br>
-  <sub>2025-05 · Nature 2026 · Order 0 (artifact) · Improves: Artifact · Loop: partial · Bio, Medicine · Evidence ●</sub>
+  <sub>2025-05 · Nature 2026 · Order 0 (artifact) · Improves: Artifact · Loop: partial · Bio, Medicine · Evidence ● (Fig. 4)</sub>
 - **LUMI-lab**: [A foundation model-driven autonomous platform enabling discovery of ionizable lipid designs for mRNA delivery](https://doi.org/10.1016/j.cell.2026.01.012) · [code](https://github.com/bowenli-lab/LUMI-lab) · [blog](https://www.pharmacy.utoronto.ca/news-announcements/ai-powered-platform-accelerates-discovery-new-mrna-delivery-materials)<br>
   1,700+ lipid nanoparticles made and screened; model updated by its own robotic rounds; LUMI-6 gave 20.3% lung gene editing in mice.<br>
   <sub>2025-02 · Cell 2026 · Order 1 (agent) · Improves: Artifact, Weights · Loop: closed · Bio, Medicine · Evidence ●</sub>
 - **Autonomous enzyme engineering**: [A generalized platform for artificial intelligence-powered autonomous enzyme engineering](https://doi.org/10.1038/s41467-025-61209-y) · [blog](https://news.illinois.edu/self-driving-lab-ai-and-automated-biology-combine-to-improve-enzymes/)<br>
   Four rounds in 4 weeks, <500 variants each: 90-fold AtHMT substrate preference, 26-fold YmPhytase activity.<br>
-  <sub>2025-02 · Nature Communications 2025 · Order 0 (artifact) · Improves: Artifact, WorldModel · Loop: closed · Bio, Chem · Evidence ●</sub>
+  <sub>2025-02 · Nature Communications 2025 · Order 0 (artifact) · Improves: Artifact, WorldModel · Loop: closed · Bio, Chem · Evidence ● (Fig. 4)</sub>
 - **k-agents**: [Automating quantum computing laboratory experiments with an agent-based AI framework](https://doi.org/10.1016/j.patter.2025.101372) · [blog](https://www.physics.ox.ac.uk/news/developing-ai-agents-self-driving-quantum-laboratories)<br>
   Agent state machines ran a superconducting processor for hours, producing entangled states at human-level performance.<br>
   <sub>2024-12 · Patterns 2025 · Order 0 (artifact) · Improves: Artifact, Skills · Loop: closed · Physics · Evidence ○</sub>
@@ -927,7 +927,7 @@ The verifier is a physical experiment run by a robotic or human-operated laborat
   <sub>2024-05 · Science 2024 · Order 0 (artifact) · Improves: Artifact, WorldModel · Loop: closed · Chem, Materials · Evidence ●</sub>
 - **SAMPLE**: [Self-driving laboratories to autonomously navigate the protein fitness landscape](https://doi.org/10.1038/s44286-023-00002-4) · [blog](https://www.glbrc.org/news/self-driving-lab-speeds-protein-discovery-process)<br>
   Four autonomous agents each converged on glycoside hydrolases at least 12 °C more thermostable than the start.<br>
-  <sub>2023-05 · Nature Chemical Engineering 2024 · Order 0 (artifact) · Improves: Artifact, WorldModel · Loop: closed · Bio · Evidence ●</sub>
+  <sub>2023-05 · Nature Chemical Engineering 2024 · Order 0 (artifact) · Improves: Artifact, WorldModel · Loop: closed · Bio · Evidence ● (Fig. 3a; Fig. 5a)</sub>
 - **BacterAI**: [BacterAI maps microbial metabolism without prior knowledge](https://doi.org/10.1038/s41564-023-01376-0) · [code](https://github.com/jensenlab/BacterAI)<br>
   Learned amino-acid needs of two streptococci from scratch; transfer learning sped up new media design (up to 39 ingredients).<br>
   <sub>2023-05 · Nature Microbiology 2023 · Order 1 (agent) · Improves: WorldModel, Weights · Loop: closed · Bio · Evidence ●</sub>
@@ -936,10 +936,10 @@ The verifier is a physical experiment run by a robotic or human-operated laborat
   <sub>2023-04 · PNAS 2023 · Order 0 (artifact) · Improves: Artifact, WorldModel · Loop: closed · Chem · Evidence ○</sub>
 - **AlphaFlow**: [autonomous discovery and optimization of multi-step chemistry using a self-driven fluidic lab guided by reinforcement learning](https://doi.org/10.1038/s41467-023-37139-y) · [code](https://github.com/AbolhasaniLab/AlphaFlow) · [blog](https://news.ncsu.edu/2023/03/alphaflow-speeds-chemical-discovery/)<br>
   Reinforcement learning steering a microdroplet reactor found, without prior knowledge of standard parameters, a multi-step shell-growth route for core–shell semiconductor nanoparticles (up to 40 parameters) that outperformed conventional colloidal atomic-layer-deposition sequences.<br>
-  <sub>2023-03 · Nature Communications 2023 · Order 0 (artifact) · Improves: Artifact, Weights, WorldModel · Loop: closed · Chem, Materials · Evidence ●</sub>
+  <sub>2023-03 · Nature Communications 2023 · Order 0 (artifact) · Improves: Artifact, Weights, WorldModel · Loop: closed · Chem, Materials · Evidence ● (Fig. 3b)</sub>
 - **Eve**: [Cheaper faster drug development validated by the repositioning of drugs against neglected tropical diseases](https://doi.org/10.1098/rsif.2014.1289) · [blog](https://www.manchester.ac.uk/about/news/robot-scientist-eve-could-boost-search-for-new-drugs/)<br>
   QSAR-learning screen cycles beat standard screening economically; found TNP-470 inhibits P. vivax DHFR.<br>
-  <sub>2015-03 · J. R. Soc. Interface 2015 · Order 0 (artifact) · Improves: Artifact, WorldModel · Loop: closed · Bio, Medicine · Evidence ●</sub>
+  <sub>2015-03 · J. R. Soc. Interface 2015 · Order 0 (artifact) · Improves: Artifact, WorldModel · Loop: closed · Bio, Medicine · Evidence ● (Fig. 7; Fig. 8)</sub>
 <!-- END:l3 -->
 
 </details>
@@ -954,10 +954,10 @@ End-to-end research agents whose loop is driven mainly by language-model reviewe
 <!-- BEGIN:l4 -->
 - ★ **AI co-scientist**: [Accelerating scientific discovery with Co-Scientist](https://arxiv.org/abs/2502.18864) · [blog](https://research.google/blog/accelerating-scientific-breakthroughs-with-an-ai-co-scientist/)<br>
   Tournament Elo/quality rises with test-time compute; AML drug-repurposing candidates validated in vitro.<br>
-  <sub>2025-02 · Nature 2026 · Order 0 (artifact) · Improves: Artifact · Loop: partial · Bio, Medicine · Evidence ●</sub>
+  <sub>2025-02 · Nature 2026 · Order 0 (artifact) · Improves: Artifact · Loop: partial · Bio, Medicine · Evidence ● (Fig. 2a; Fig. 2b)</sub>
 - ★ **rStar-Math**: [Small LLMs Can Master Math Reasoning with Self-Evolved Deep Thinking](https://arxiv.org/abs/2501.04519) · [code](https://github.com/microsoft/rStar)<br>
   A 7B maths model and a 7B step-scoring reward model, retrained over four rounds on their own verified tree-search solutions, raised MATH accuracy from 58.8% to 89.4% and AIME 2024 from 0% to 50.0%.<br>
-  <sub>2025-01 · ICML 2025 · Order 1 (agent) · Improves: Weights, Verifier · Loop: closed · Math · Evidence ●</sub>
+  <sub>2025-01 · ICML 2025 · Order 1 (agent) · Improves: Weights, Verifier · Loop: closed · Math · Evidence ● (Table 6)</sub>
 - ★ **The AI Scientist**: [Towards Fully Automated Open-Ended Scientific Discovery](https://arxiv.org/abs/2408.06292) · [code](https://github.com/SakanaAI/AI-Scientist) · [blog](https://sakana.ai/ai-scientist/)<br>
   An LLM pipeline that generates ideas, writes and runs code, writes full papers and reviews them produced ML papers for under $15 each; its near-human automated reviewer rated some above a top conference's acceptance threshold.<br>
   <sub>2024-08 · arXiv · Order 0 (artifact) · Improves: Artifact · Loop: closed · CS/ML · Evidence ○</sub>
@@ -993,7 +993,7 @@ End-to-end research agents whose loop is driven mainly by language-model reviewe
   <sub>2026-02 · arXiv · Order 1 (agent) · Improves: Weights · Loop: closed · General · Evidence ○</sub>
 - **Rubric Rewards**: [Training AI Co-Scientists Using Rubric Rewards](https://arxiv.org/abs/2512.23707)<br>
   Experts prefer RL-tuned Qwen3-30B-A3B plans for 70% of goals; 12–22% relative gains, cross-domain transfer.<br>
-  <sub>2025-12 · ICML 2026 · Order 1 (agent) · Improves: Weights · Loop: closed · CS/ML, Medicine · Evidence ●</sub>
+  <sub>2025-12 · ICML 2026 · Order 1 (agent) · Improves: Weights · Loop: closed · CS/ML, Medicine · Evidence ● (Table 1; Fig. 3)</sub>
 - **DeepSeekMath-V2**: [Towards Self-Verifiable Mathematical Reasoning](https://arxiv.org/abs/2511.22570) · [code](https://github.com/deepseek-ai/DeepSeek-Math-V2)<br>
   Verifier-rewarded generator; verifier retrained on self-labeled hard proofs: IMO 2025 gold-level, Putnam 2024 118/120.<br>
   <sub>2025-11 · arXiv · Order 1 (agent) · Improves: Weights, Verifier · Loop: partial · Math · Evidence ○</sub>
@@ -1029,40 +1029,40 @@ Systems in which the research or coding agent's own code, prompts, workflow or w
 <!-- BEGIN:meta -->
 - ★ [**Hyperagents**](https://arxiv.org/abs/2603.19461) · [code](https://github.com/facebookresearch/Hyperagents)<br>
   Makes the self-improvement procedure itself editable: meta-agents learned on paper review and robot reward design, moved to unseen Olympiad-level math grading, raised the task score by 0.630 within 50 iterations, against 0.0 for transferred DGM agents.<br>
-  <sub>2026-03 · NeurIPS 2026 · Order 2 (improver) · Improves: Code, Memory · Verifier: L2 L4 · Loop: closed · CS/ML, Math, General · Evidence ●</sub>
+  <sub>2026-03 · NeurIPS 2026 · Order 2 (improver) · Improves: Code, Memory · Verifier: L2 L4 · Loop: closed · CS/ML, Math, General · Evidence ● (Fig. 3; Fig. 2)</sub>
 - ★ **DGM**: [Darwin Godel Machine: Open-Ended Evolution of Self-Improving Agents](https://arxiv.org/abs/2505.22954) · [code](https://github.com/jennyzzt/dgm) · [blog](https://sakana.ai/dgm/)<br>
   A coding agent repeatedly rewrites its own code, keeping an archive of variants: SWE-bench 20.0%→50.0% and multi-language coding exercises (Polyglot) 14.2%→30.7%, ahead of versions without self-improvement or open-ended exploration.<br>
-  <sub>2025-05 · ICLR 2026 · Order 2 (improver) · Improves: Code · Verifier: L2 · Loop: closed · CS/ML · Evidence ●</sub>
+  <sub>2025-05 · ICLR 2026 · Order 2 (improver) · Improves: Code · Verifier: L2 · Loop: closed · CS/ML · Evidence ● (Fig. 2; Fig. 4)</sub>
 - ★ **ADAS**: [Automated Design of Agentic Systems](https://arxiv.org/abs/2408.08435) · [code](https://github.com/ShengranHu/ADAS) · [project](https://www.shengranhu.com/ADAS/)<br>
   A meta-agent that programs LLM agents from an archive of past designs beat the best hand-designed agents by 13.6 F1 on reading comprehension (DROP) and 14.4 points on multilingual maths (MGSM), and 25.9 points when transferred to GSM8K.<br>
-  <sub>2024-08 · ICLR 2025 · Order 1 (agent) · Improves: Code · Verifier: L2 · Loop: closed · General, Math · Evidence ●</sub>
+  <sub>2024-08 · ICLR 2025 · Order 1 (agent) · Improves: Code · Verifier: L2 · Loop: closed · General, Math · Evidence ● (Fig. 3a; Table 1)</sub>
 - ★ **STOP**: [Self-Taught Optimizer (STOP): Recursively Self-Improving Code Generation](https://arxiv.org/abs/2310.02304) · [code](https://github.com/microsoft/stop)<br>
   GPT-4 improver improves itself over 4 rounds; transfers to unseen tasks, e.g. 3-SAT 21.2%→75.1%; degrades with weaker LLMs.<br>
-  <sub>2023-10 · COLM 2024 · Order 2 (improver) · Improves: Code · Verifier: L2 · Loop: closed · CS/ML · Evidence ●</sub>
+  <sub>2023-10 · COLM 2024 · Order 2 (improver) · Improves: Code · Verifier: L2 · Loop: closed · CS/ML · Evidence ● (Fig. 4; Table 1)</sub>
 - **Inventa**: [Decentralized Self-Improving Agents for Autonomous Scientific Discovery](https://arxiv.org/abs/2611.21847) · [project](https://jprithwish.github.io/inventa/)<br>
   An orchestrator edits the mutator agent's harness and keeps an edit only when paired trials show a significant gain; leads all five reported benchmarks, including 73.6% on EurekaBench against 56.2% for CORAL.<br>
   <sub>2026-11 · arXiv · Order 1 (agent) · Improves: Prompt, Code, Memory · Verifier: L2 L4 · Loop: closed · General · Evidence ○</sub>
 - **ELITE**: [Evaluation-Free Recursive Self-Improvement for Coding Agents](https://arxiv.org/abs/2611.21056)<br>
   Keeps self-modifications by reading their code, with zero task evaluations: SWE-bench Pro 60.0% → 85.6% (DGM 86.7%) and, unlike DGM, gains on held-out Verified (64.0% → 73.3%) and Polyglot (64.0% → 69.3%).<br>
-  <sub>2026-11 · arXiv · Order 2 (improver) · Improves: Code · Verifier: L4 L2 · Loop: closed · CS/ML · Evidence ●</sub>
+  <sub>2026-11 · arXiv · Order 2 (improver) · Improves: Code · Verifier: L4 L2 · Loop: closed · CS/ML · Evidence ● (Table 1; Fig. 3b)</sub>
 - **LM2LM**: [Language Models Learn to Improve Language Models](https://arxiv.org/abs/2610.23344)<br>
   The proposer is trained by RL against a research world model that is refreshed with real training runs: on held-out tasks in eight LM-development environments a 27B model beats a frontier model given 300 real records, at 33% lower data cost.<br>
-  <sub>2026-10 · arXiv · Order 1 (agent) · Improves: Weights · Verifier: L2 L4 · Loop: closed · CS/ML · Evidence ●</sub>
+  <sub>2026-10 · arXiv · Order 1 (agent) · Improves: Weights · Verifier: L2 L4 · Loop: closed · CS/ML · Evidence ● (Fig. 3; Table 1)</sub>
 - **Evo²**: [Evolving the Evolver through Weight-Harness Co-Evolution](https://arxiv.org/abs/2610.13025)<br>
   One model writes and critiques edits to its agent's harness and is retrained on the outcomes: held-out Polyglot (multi-language coding) 82.1% vs 62.6% and SWE-bench Verified 48.3% vs 41.0% for the best earlier methods.<br>
-  <sub>2026-10 · arXiv · Order 2 (improver) · Improves: Code, Weights · Verifier: L2 · Loop: closed · CS/ML · Evidence ●</sub>
+  <sub>2026-10 · arXiv · Order 2 (improver) · Improves: Code, Weights · Verifier: L2 · Loop: closed · CS/ML · Evidence ● (Table 1; Table 5)</sub>
 - **EvoAlloc**: [A Self-Evolving Resource Allocation Agent for Efficient Program Evolution](https://arxiv.org/abs/2610.12086)<br>
   Inside ShinkaEvolve, an allocator revises its rules for which candidates to evaluate: 12.0% (AIME reasoning harness) and 8.7% (circle packing) higher final scores at equal budget; baseline matched with 59–82% fewer full evaluations.<br>
   <sub>2026-10 · arXiv · Order 1 (agent) · Improves: Memory, Prompt · Verifier: L2 · Loop: closed · Math, CS/ML · Evidence ○</sub>
-- **Dream-RSI**: [Recursive Self-Improvement through Evolving Worlds](https://arxiv.org/abs/2609.14858)<br>
+- **Dream-RSI**: [Recursive Self-Improvement through Evolving Worlds](https://arxiv.org/abs/2609.14858) · [code](https://github.com/zhengkid/Dream-RSI)<br>
   Exploration policy rewritten offline against replays of past discovery trees: on six held-out Lasso datasets the discovered solver runs in 2931 ms vs 3587 ms under fixed exploration, using 317 vs 550 agent calls.<br>
   <sub>2026-09 · arXiv · Order 1 (agent) · Improves: Code · Verifier: L2 · Loop: closed · Math, CS/ML · Evidence ○</sub>
 - **AIDE²**: [Recursive self-improvement of AI research agents](https://arxiv.org/abs/2609.26457) · [blog](https://www.weco.ai/blog/first-evidence-of-recursive-self-improvement)<br>
   In the main run a fixed outer agent rewrote the research agent's code, keeping 7 of 99 rewrites and lifting its hidden-task score 0.703→0.778 (human-built agent 0.749); gains carried over to held-out benchmarks including weather forecasting (WeatherBench 2).<br>
-  <sub>2026-09 · arXiv · Order 1 (agent) · Improves: Code, Memory · Verifier: L2 · Loop: closed · CS/ML, Earth · Evidence ●</sub>
+  <sub>2026-09 · arXiv · Order 1 (agent) · Improves: Code, Memory · Verifier: L2 · Loop: closed · CS/ML, Earth · Evidence ● (Fig. 3; Table 1)</sub>
 - **Metaⁿ**: [Recursive Self-Improvement through Emergent Depth](https://arxiv.org/abs/2608.24735) · [code](https://github.com/minnesotanlp/meta-n)<br>
   A fixed meta-step reads the traces and code of the layers below and writes a new layer of strategy and helper code: it alone solves any held-out ARC-AGI-2 puzzle and beats OpenEvolve by 0.168 on held-out combinatorial-optimization tasks (CO-Bench).<br>
-  <sub>2026-08 · NeurIPS 2026 · Order 1 (agent) · Improves: Code, Skills · Verifier: L2 · Loop: closed · Math, CS/ML, General · Evidence ●</sub>
+  <sub>2026-08 · NeurIPS 2026 · Order 1 (agent) · Improves: Code, Skills · Verifier: L2 · Loop: closed · Math, CS/ML, General · Evidence ● (Table 2; Fig. 7)</sub>
 - **RHI**: [Recursive Harness Self-Improvement](https://arxiv.org/abs/2607.15524)<br>
   On 30 synthetic ML research tasks, one or two LLM-judged harness revisions let lower-effort Claude agents beat max-effort and ultracode settings, at up to 60% lower inference cost.<br>
   <sub>2026-07 · arXiv · Order 1 (agent) · Improves: Prompt · Verifier: L4 · Loop: closed · CS/ML · Evidence ○</sub>
@@ -1071,7 +1071,7 @@ Systems in which the research or coding agent's own code, prompts, workflow or w
   <sub>2026-07 · arXiv · Order 1 (agent) · Improves: Weights · Verifier: L2 · Loop: partial · CS/ML · Evidence ○</sub>
 - **Self-Harness**: [Harnesses That Improve Themselves](https://arxiv.org/abs/2606.09498) · [code](https://github.com/qzzqzzb/Self-Harness)<br>
   An agent mines its own failure traces and keeps only edits to its prompts and tools (harness) that pass regression tests: all nine model–benchmark pairs gain on held-out tasks, MiniMax M2.5 on Terminal-Bench 2.0 rising 40.5%→61.9%.<br>
-  <sub>2026-06 · arXiv · Order 2 (improver) · Improves: Code, Prompt · Verifier: L2 · Loop: closed · CS/ML · Evidence ●</sub>
+  <sub>2026-06 · arXiv · Order 2 (improver) · Improves: Code, Prompt · Verifier: L2 · Loop: closed · CS/ML · Evidence ● (Table 1; Fig. 4)</sub>
 - **RQGM**: [The Red Queen Gödel Machine: Co-Evolving Agents and Their Evaluators](https://arxiv.org/abs/2606.26294) · [project](https://mlsys.cst.cam.ac.uk/publications/iacob2026-red-queen/) · [blog](https://www.cst.cam.ac.uk/news/red-queen-hypothesis-new-way-forward-self-improving-ai)<br>
   Evaluators evolve alongside the agents they judge: guided by a co-evolved code reviewer, the coder passes 82.1% of held-out DeepSWE coding tasks vs 75.0% with a fixed evaluator; co-evolved paper writers get 1.78–1.86× higher acceptance from AI reviewers.<br>
   <sub>2026-06 · arXiv · Order 2 (improver) · Improves: Code, Verifier · Verifier: L4 L2 · Loop: closed · CS/ML, Math, General · Evidence ○</sub>
@@ -1081,30 +1081,30 @@ Systems in which the research or coding agent's own code, prompts, workflow or w
 - **AEvo**: [Harnessing Agentic Evolution](https://arxiv.org/abs/2605.13821)<br>
   A meta-agent edits the evolution procedure rather than proposing candidates: Terminal-Bench 53.8 vs 44.3 and ARC-AGI-2 47.0 vs 36.0 for the strongest of five baselines; best or tied-best on circle packing, autocorrelation and kernel tasks.<br>
   <sub>2026-05 · arXiv · Order 1 (agent) · Improves: Code, Prompt · Verifier: L2 · Loop: closed · Math, CS/ML · Evidence ○</sub>
-- **Escher-Loop**: [Mutual Evolution by Closed-Loop Self-Referential Optimization](https://arxiv.org/abs/2604.23472)<br>
+- **Escher-Loop**: [Mutual Evolution by Closed-Loop Self-Referential Optimization](https://arxiv.org/abs/2604.23472) · [code](https://github.com/scaling-group/escher-loop)<br>
   Optimizer prompts evolve alongside the programs they improve and are ranked by their offspring's scores: within 10M tokens, normalized 11-D kissing-number score 0.963 vs 0.786 for OpenEvolve, circle packing 0.987 vs 0.961.<br>
-  <sub>2026-04 · arXiv · Order 2 (improver) · Improves: Prompt, Code · Verifier: L2 · Loop: closed · Math · Evidence ○</sub>
+  <sub>2026-04 · ICML 2026 Workshop (AI for Math) · Order 2 (improver) · Improves: Prompt, Code · Verifier: L2 · Loop: closed · Math · Evidence ○</sub>
 - **Meta-Harness**: [End-to-End Optimization of Model Harnesses](https://arxiv.org/abs/2603.28052)<br>
   An agentic proposer searches harness code with full access to past code, scores and traces: one discovered harness raises accuracy on 200 IMO-level problems by 4.7 points on average across five held-out models.<br>
-  <sub>2026-03 · arXiv · Order 1 (agent) · Improves: Code · Verifier: L2 · Loop: closed · Math, CS/ML · Evidence ●</sub>
-- **Bilevel Autoresearch**: [Meta-Autoresearching Itself](https://arxiv.org/abs/2603.23420)<br>
+  <sub>2026-03 · arXiv · Order 1 (agent) · Improves: Code · Verifier: L2 · Loop: closed · Math, CS/ML · Evidence ● (Table 6; Table 5)</sub>
+- **Bilevel Autoresearch**: [Meta-Autoresearching Itself](https://arxiv.org/abs/2603.23420) · [code](https://github.com/EdwardOptimization/Bilevel-Autoresearch)<br>
   An outer research loop writes new search mechanisms into an inner loop's code: on a GPT-pretraining task, validation loss falls five times as much as with the inner loop alone (−0.045 vs −0.009 bits per byte).<br>
   <sub>2026-03 · arXiv · Order 1 (agent) · Improves: Code · Verifier: L2 · Loop: closed · CS/ML · Evidence ○</sub>
 - **GEA**: [Group-Evolving Agents: Open-Ended Self-Improvement via Experience Sharing](https://arxiv.org/abs/2602.04837) · [code](https://github.com/UCSB-AI/GEA) · [project](https://group-evolving-agents.github.io/)<br>
   Evolves a group of agents that share experience instead of isolated branches of a tree: 71.0% vs 56.7% on SWE-bench Verified and 88.3% vs 68.3% on multi-language coding exercises (Polyglot) over the best earlier self-evolving method.<br>
-  <sub>2026-02 · COLM 2026 · Order 2 (improver) · Improves: Code, Memory · Verifier: L2 · Loop: closed · CS/ML · Evidence ●</sub>
+  <sub>2026-02 · COLM 2026 · Order 2 (improver) · Improves: Code, Memory · Verifier: L2 · Loop: closed · CS/ML · Evidence ● (Fig. 3; Table 1)</sub>
 - **Si et al. 2026**: [Towards Execution-Grounded Automated AI Research](https://arxiv.org/abs/2601.14525) · [code](https://github.com/NoviScl/Automated-AI-Researcher)<br>
   An automated executor runs LLM-proposed research ideas as GPU experiments; evolutionary search over them finds a post-training method scoring 69.4% against 48.0% for the GRPO baseline, while RL training of the idea generator collapses onto simple ideas.<br>
   <sub>2026-01 · ICML 2026 · Order 1 (agent) · Improves: Weights, Artifact · Verifier: L2 · Loop: closed · CS/ML · Evidence ○</sub>
 - **SSR**: [Toward Training Superintelligent Software Agents through Self-Play SWE-RL](https://arxiv.org/abs/2512.18552)<br>
   One model learns by reinforcement learning to plant bugs in real repositories and then fix them, with no human-written issues or tests: +10.4 points on SWE-bench Verified and +7.8 on SWE-Bench Pro, above a human-data baseline.<br>
-  <sub>2025-12 · ICML 2026 · Order 2 (improver) · Improves: Weights · Verifier: L2 · Loop: closed · CS/ML · Evidence ●</sub>
+  <sub>2025-12 · ICML 2026 · Order 2 (improver) · Improves: Weights · Verifier: L2 · Loop: closed · CS/ML · Evidence ● (Fig. 8)</sub>
 - **Live-SWE-agent**: [Can Software Engineering Agents Self-Evolve on the Fly?](https://arxiv.org/abs/2511.13646) · [code](https://github.com/OpenAutoCoder/live-swe-agent) · [project](https://live-swe-agent.github.io/)<br>
   Starting from a bash-only agent, it writes its own tools while solving each task and discards them afterwards: 77.4% on SWE-bench Verified with Gemini 3 Pro, against 74.2% for the unmodified base agent (mini-SWE-agent).<br>
   <sub>2025-11 · arXiv · Order 0 (artifact) · Improves: Code · Verifier: L2 · Loop: closed · CS/ML · Evidence ○</sub>
 - **HGM**: [Huxley-Gödel Machine: Human-Level Coding Agent Development by an Approximation of the Optimal Self-Improving Machine](https://arxiv.org/abs/2510.21614) · [code](https://github.com/metauto-ai/HGM)<br>
   Grows a tree of self-modified coding agents, expanding those whose descendants score well: SWE-bench Verified 53.2%→61.4%; moved to GPT-5, it scores 57.0% on SWE-bench Lite against 56.7% for the best human-engineered agent.<br>
-  <sub>2025-10 · ICLR 2026 · Order 2 (improver) · Improves: Code · Verifier: L2 · Loop: closed · CS/ML · Evidence ●</sub>
+  <sub>2025-10 · ICLR 2026 · Order 2 (improver) · Improves: Code · Verifier: L2 · Loop: closed · CS/ML · Evidence ● (Table 3; Table 4)</sub>
 - **AIRA-dojo**: [AI Research Agents for Machine Learning: Search, Exploration, and Generalization in MLE-bench](https://arxiv.org/abs/2507.02554) · [code](https://github.com/facebookresearch/aira-dojo)<br>
   Pairing search policy with operator set lifts MLE-bench Lite medal rate 39.6%→47.7%.<br>
   <sub>2025-07 · NeurIPS 2025 (spotlight) · Order 0 (artifact) · Improves: Artifact · Verifier: L2 · Loop: closed · CS/ML · Evidence ○</sub>
@@ -1146,7 +1146,7 @@ Most benchmarks measure what an agent can do in a single attempt. The small prin
   <sub>2026-11 · arXiv · Graded by L2 · Across rounds: yes</sub>
 - **Continual AutoResearch**: [From AutoResearch to Continual AutoResearch: Do Agents Learn Across Tasks?](https://arxiv.org/abs/2611.05108)<br>
   Persistent against reset agents on matched task streams; persistence makes all five agents faster but not consistently better at the end.<br>
-  <sub>2026-11 · arXiv · Graded by L2 · Across rounds: yes</sub>
+  <sub>2026-11 · NeurIPS 2026 Workshop (Meta-Agents) · Graded by L2 · Across rounds: yes</sub>
 - **CoEvoBench**: [Can LLMs Drive Recursive Co-Evolution of Agentic Systems?](https://arxiv.org/abs/2611.27116) · [code](https://github.com/AlibabaResearch/CoEvoBench)<br>
   Round-by-round co-evolution of a model and its harness; the best researcher closes over four fifths of the gap in one step but cannot chain improvements.<br>
   <sub>2026-11 · arXiv · Graded by L2 · Across rounds: yes</sub>
@@ -1156,25 +1156,25 @@ Most benchmarks measure what an agent can do in a single attempt. The small prin
 - **ScienceClaw**: [Benchmarking Continual Self-Evolution of AI-for-Science Agents Across the Natural and Social Sciences](https://arxiv.org/abs/2610.08691) · [code](https://github.com/beita6969/ScienceClaw)<br>
   Program self-evolution over sequential tasks in 23 disciplines; an update is kept only if replay reproduces the fix and independent tasks improve.<br>
   <sub>2026-10 · arXiv · Graded by L2 · Across rounds: yes</sub>
-- **RSIGym**: [A Flexible Environment for Recursive Self-Improvement](https://arxiv.org/abs/2610.10310)<br>
+- **RSIGym**: [A Flexible Environment for Recursive Self-Improvement](https://arxiv.org/abs/2610.10310) · [code](https://github.com/evolvent-ai/RSIGym)<br>
   Joint improvement of training data, training settings and harness under a fixed budget, summarized as an RSI-Index.<br>
   <sub>2026-10 · arXiv · Graded by L2 · Across rounds: no</sub>
 - **MMPostTrainBench**: [Benchmarking Autonomous Research for Multimodal Post-Training](https://arxiv.org/abs/2610.05398) · [code](https://github.com/sod1010/MMPostTrainBench)<br>
   Iterative autonomous post-training on 8 multimodal tasks: gains across iterations, candidate selection, regressions and integrity.<br>
   <sub>2026-10 · arXiv · Graded by L2 · Across rounds: yes</sub>
-- **Continual Learning Exam**: [Benchmarking Long-Horizon RSI and Experiential Learning in LLM Agents](https://arxiv.org/abs/2610.33956) · [project](https://haoyu-zhao.github.io/CLE/index.html)<br>
+- **Continual Learning Exam**: [Benchmarking Long-Horizon RSI and Experiential Learning in LLM Agents](https://arxiv.org/abs/2610.33956) · [code](https://github.com/haoyu-zhao/Continual-Learning-Exam) · [project](https://haoyu-zhao.github.io/CLE/index.html)<br>
   Five-level task ladders that reward learning from experience; feedback and revision add a median 5.3 points, and the best system clears all five levels in 23.3% of tasks.<br>
   <sub>2026-10 · arXiv · Graded by L2 · Across rounds: yes</sub>
 - **Chen et al. 2026b**: [Are Self-Evolving Agents Continual Learners?](https://arxiv.org/abs/2610.25858)<br>
   Continual learning by self-evolving agents on four drifting task streams.<br>
-  <sub>2026-10 · arXiv · Graded by L2 · Across rounds: yes</sub>
+  <sub>2026-10 · NeurIPS 2026 Workshop (TTCL) · Graded by L2 · Across rounds: yes</sub>
 - **Auto-Research Arena**: [Benchmarking and Advancing Auto-Research in Language Modeling](https://arxiv.org/abs/2610.35866) · [code](https://github.com/Auto-Research-Arena/auto-research-arena)<br>
   Several research objectives in one language-modelling environment; reusing earlier discoveries gives lower loss at matched data and FLOPs.<br>
   <sub>2026-10 · arXiv · Graded by L2 · Across rounds: yes</sub>
 - **Agent Plasticity**: [Measuring Self-Improvement Through Experience](https://arxiv.org/abs/2610.08902)<br>
   Held-out gain per unit learning cost as agents turn experience into persistent artifacts.<br>
   <sub>2026-10 · arXiv · Graded by L2 · Across rounds: yes</sub>
-- **HarnessDev**: [Can LLMs Create and Evolve Their Own Agent Harness?](https://arxiv.org/abs/2609.01437)<br>
+- **HarnessDev**: [Can LLMs Create and Evolve Their Own Agent Harness?](https://arxiv.org/abs/2609.01437) · [code](https://github.com/EuanZ/harnessdev)<br>
   Building an agent harness from a minimal seed and evolving it on feedback, scored on hidden held-out tasks.<br>
   <sub>2026-09 · arXiv · Graded by L2 · Across rounds: yes</sub>
 - **S3Gym**: [Can LLMs Turn Self-Testing and Self-Judging into Self-Improvement?](https://arxiv.org/abs/2608.31100) · [project](https://self-developing-agents.github.io/)<br>
@@ -1198,7 +1198,7 @@ Most benchmarks measure what an agent can do in a single attempt. The small prin
 - **Evo-Memory**: [Benchmarking LLM Agent Test-time Learning with Self-Evolving Memory](https://arxiv.org/abs/2511.20857)<br>
   Experience reuse across streaming task sequences.<br>
   <sub>2025-11 · arXiv · Graded by L2 · Across rounds: yes</sub>
-- **EvoTest**: [Evolutionary Test-Time Learning for Self-Improving Agentic Systems](https://arxiv.org/abs/2510.13220)<br>
+- **EvoTest**: [Evolutionary Test-Time Learning for Self-Improving Agentic Systems](https://arxiv.org/abs/2510.13220) · [code](https://github.com/yf-he/EvoTest)<br>
   Episode-to-episode improvement on the same Jericho game (J-TTL).<br>
   <sub>2025-10 · ICLR 2026 · Graded by L2 · Across rounds: yes</sub>
 - **LifelongAgentBench**: [Evaluating LLM Agents as Lifelong Learners](https://arxiv.org/abs/2505.11942) · [code](https://github.com/caixd-220529/LifelongAgentBench) · [project](https://caixd-220529.github.io/LifelongAgentBench/)<br>
@@ -1231,13 +1231,13 @@ Most benchmarks measure what an agent can do in a single attempt. The small prin
 - **DrugTargetWorld**: [A Synthetic Biobank for Training and Benchmarking AI Scientists](https://arxiv.org/abs/2610.09558) · [code](https://github.com/sammargolis/DrugTargetWorld) · [project](https://DrugTargetWorld.vercel.app)<br>
   End-to-end causal drug-target discovery in simulated biobanks with hidden causal structure.<br>
   <sub>2026-10 · arXiv · Graded by L2 · Across rounds: no</sub>
-- **Autonomous Science Bench**: [Evaluating AI Agents for Autonomous Scientific Discovery](https://arxiv.org/abs/2610.18449) · [project](https://asb.open-ssi.org/)<br>
+- **Autonomous Science Bench**: [Evaluating AI Agents for Autonomous Scientific Discovery](https://arxiv.org/abs/2610.18449) · [code](https://github.com/Open-SSI/autonomous-science-bench) · [project](https://asb.open-ssi.org/)<br>
   Budgeted design-build-test-learn campaigns against replayed real experiments.<br>
   <sub>2026-10 · arXiv · Graded by L2 · Across rounds: no</sub>
 - **TruthInsightBench**: [An Evidence-Grounded Benchmark for Automated Evaluation of Open-Ended Scientific Discovery Agents](https://arxiv.org/abs/2609.05079) · [code](https://github.com/TruthInsight-stack/TruthInsightBench)<br>
   How well discovery agents support their own claims on 40 blind tasks from peer-reviewed studies in 10 domains.<br>
   <sub>2026-09 · arXiv · Graded by L4 · Across rounds: no</sub>
-- **SciLaws-Bench**: [Can LLMs Discover Scientific Laws in Real and Parallel Worlds?](https://arxiv.org/abs/2609.01552) · [project](https://yiyihum.github.io/SciLaws-Bench)<br>
+- **SciLaws-Bench**: [Can LLMs Discover Scientific Laws in Real and Parallel Worlds?](https://arxiv.org/abs/2609.01552) · [code](https://github.com/yiyihum/SciLaws-Bench) · [project](https://yiyihum.github.io/SciLaws-Bench)<br>
   Discovering scientific laws from real data and from simulated parallel worlds with altered structure (118 problems).<br>
   <sub>2026-09 · arXiv · Graded by L2 · Across rounds: no</sub>
 - **EurekaBench**: [Measuring Agentic Ability to Discover New Scientific Insights](https://arxiv.org/abs/2610.00492) · [code](https://github.com/EurekaBench/EurekaBench) · [project](https://eurekabench.github.io/)<br>
@@ -1255,25 +1255,25 @@ Most benchmarks measure what an agent can do in a single attempt. The small prin
 - **DiscoverPhysics**: [Benchmarking LLMs for Out-of-the-Box Scientific Thinking](https://arxiv.org/abs/2605.26087) · [code](https://github.com/SampsonML/DiscoverPhysics)<br>
   Discovering altered physical laws by experimenting in 22 simulated N-body worlds.<br>
   <sub>2026-05 · NeurIPS 2026 · Graded by L2 · Across rounds: no</sub>
-- **HorizonMath**: [Measuring Progress in Reasoning Toward Mathematical Discovery with Automatic Verification](https://arxiv.org/abs/2603.15617)<br>
+- **HorizonMath**: [Measuring Progress in Reasoning Toward Mathematical Discovery with Automatic Verification](https://arxiv.org/abs/2603.15617) · [code](https://github.com/ewang26/HorizonMath)<br>
   Progress on 113 mostly unsolved problems in eight mathematical domains, checked automatically.<br>
   <sub>2026-03 · ICML 2026 Workshop (AI for Math, best paper) · Graded by L2 · Across rounds: no</sub>
-- **MADE**: [Benchmark Environments for Closed-Loop Materials Discovery](https://arxiv.org/abs/2601.20996)<br>
+- **MADE**: [Benchmark Environments for Closed-Loop Materials Discovery](https://arxiv.org/abs/2601.20996) · [code](https://github.com/diffractivelabs/MADE)<br>
   End-to-end closed-loop materials discovery assembled from interchangeable generators, filters and planners, from fixed pipelines to tool-using agents.<br>
   <sub>2026-01 · ICML 2026 · Graded by L2 · Across rounds: yes</sub>
-- **NewtonBench**: [Benchmarking Generalizable Scientific Law Discovery in LLM Agents](https://arxiv.org/abs/2510.07172)<br>
+- **NewtonBench**: [Benchmarking Generalizable Scientific Law Discovery in LLM Agents](https://arxiv.org/abs/2510.07172) · [code](https://github.com/HKUST-KnowComp/NewtonBench)<br>
   324 interactive law-discovery tasks across 12 physics domains, built from altered laws to resist memorisation.<br>
   <sub>2025-10 · ICLR 2026 · Graded by L2 · Across rounds: no</sub>
 - **AstaBench**: [Rigorous Benchmarking of AI Agents with a Scientific Research Suite](https://arxiv.org/abs/2510.21652) · [code](https://github.com/allenai/asta-bench) · [blog](https://allenai.org/blog/astabench)<br>
   Full research-lifecycle suite with controlled tools.<br>
   <sub>2025-10 · ICLR 2026 · Graded by L4 L2 · Across rounds: no</sub>
-- **PhysGym**: [Benchmarking LLMs in Interactive Physics Discovery with Controlled Priors](https://arxiv.org/abs/2507.15550)<br>
+- **PhysGym**: [Benchmarking LLMs in Interactive Physics Discovery with Controlled Priors](https://arxiv.org/abs/2507.15550) · [code](https://github.com/principia-ai/PhysGym)<br>
   Interactive physics discovery in simulated environments, with prior knowledge controlled to separate recall from discovery.<br>
-  <sub>2025-07 · arXiv · Graded by L2 · Across rounds: no</sub>
+  <sub>2025-07 · NeurIPS 2025 D&B · Graded by L2 · Across rounds: no</sub>
 - **LLM-SRBench**: [A New Benchmark for Scientific Equation Discovery with Large Language Models](https://arxiv.org/abs/2504.10415) · [code](https://github.com/deep-symbolic-mathematics/llm-srbench)<br>
   Scientific equation discovery beyond memorized laws.<br>
   <sub>2025-04 · ICML 2025 · Graded by L2 · Across rounds: no</sub>
-- **ResearchBench**: [Benchmarking LLMs in Scientific Discovery via Inspiration-Based Task Decomposition](https://arxiv.org/abs/2503.21248) · [project](https://ankitala.github.io/ResearchBench/)<br>
+- **ResearchBench**: [Benchmarking LLMs in Scientific Discovery via Inspiration-Based Task Decomposition](https://arxiv.org/abs/2503.21248) · [code](https://github.com/ankitala/ResearchBench) · [project](https://ankitala.github.io/ResearchBench/)<br>
   Inspiration retrieval, hypothesis composition and ranking.<br>
   <sub>2025-03 · ACL 2026 Findings · Graded by L4 · Across rounds: no</sub>
 - **BixBench**: [a Comprehensive Benchmark for LLM-based Agents in Computational Biology](https://arxiv.org/abs/2503.00096) · [code](https://github.com/Future-House/BixBench) · [blog](https://www.futurehouse.org/research-announcements/bixbench)<br>
@@ -1282,12 +1282,12 @@ Most benchmarks measure what an agent can do in a single attempt. The small prin
 - **Auto-Discovery-Bench**: [Diagnosing Structured State Tracking in Oracle-Guided Discovery](https://arxiv.org/abs/2502.15224)<br>
   Recovering hidden graphs, relations and equations through repeated oracle-guided interventions.<br>
   <sub>2025-02 · arXiv · Graded by L2 · Across rounds: no</sub>
-- **Gravity-Bench-v1**: [A Benchmark on Gravitational Physics Discovery for Agents](https://arxiv.org/abs/2501.18411)<br>
+- **Gravity-Bench-v1**: [A Benchmark on Gravitational Physics Discovery for Agents](https://arxiv.org/abs/2501.18411) · [code](https://github.com/NolanKoblischke/GravityBench)<br>
   Discovering hidden gravitational physics, including altered laws, from simulations under an observation budget.<br>
   <sub>2025-01 · ICML 2025 · Graded by L2 · Across rounds: no</sub>
-- **BoxingGym**: [Benchmarking Progress in Automated Experimental Design and Model Discovery](https://arxiv.org/abs/2501.01540)<br>
+- **BoxingGym**: [Benchmarking Progress in Automated Experimental Design and Model Discovery](https://arxiv.org/abs/2501.01540) · [code](https://github.com/kanishkg/boxing-gym)<br>
   Experimental design scored by expected information gain, and model discovery scored by whether an explanation lets another agent predict; GPT-4o struggles with both.<br>
-  <sub>2025-01 · arXiv · Graded by L2 L4 · Across rounds: yes</sub>
+  <sub>2025-01 · NeurIPS 2025 Workshop (SEA) · Graded by L2 L4 · Across rounds: yes</sub>
 - **CORE-Bench**: [Fostering the Credibility of Published Research Through a Computational Reproducibility Agent Benchmark](https://arxiv.org/abs/2409.11363) · [code](https://github.com/siegelz/core-bench) · [project](https://crab.cs.princeton.edu/core-website/) · [blog](https://www.normaltech.ai/p/can-ai-automate-computational-reproducibility)<br>
   Computationally reproducing published results.<br>
   <sub>2024-09 · TMLR 2024 · Graded by L2 · Across rounds: no</sub>
@@ -1327,7 +1327,7 @@ Most benchmarks measure what an agent can do in a single attempt. The small prin
 - **VibeTraining-Bench**: [Data-Trainer-Harness Co-Design for Iterative System Improvement](https://arxiv.org/abs/2610.26342) · [code](https://github.com/D2I-ai/VibeTraining-Bench)<br>
   Joint redesign of training data, trainer and inference harness, graded once on isolated test sets.<br>
   <sub>2026-10 · arXiv · Graded by L2 · Across rounds: no</sub>
-- **SLDBench v2**: [Active Scaling Law Discovery](https://arxiv.org/abs/2610.16297) · [project](https://lingbei-meng.github.io/SLDBench-v2/)<br>
+- **SLDBench v2**: [Active Scaling Law Discovery](https://arxiv.org/abs/2610.16297) · [code](https://github.com/lingbei-meng/SLDBench-v2) · [project](https://lingbei-meng.github.io/SLDBench-v2/)<br>
   Scaling-law discovery across 127 scenarios when agents must buy their own experiments; they favour cheap runs and miss the conditions extrapolation needs.<br>
   <sub>2026-10 · arXiv · Graded by L2 · Across rounds: no</sub>
 - **PostTrainBench⁰**: [Can LLM Agents Automate LLM Post-Training Without Gradients?](https://neurips.cc/virtual/2026/169872) · [code](https://github.com/Trae1ounG/posttrainbench0)<br>
@@ -1336,7 +1336,7 @@ Most benchmarks measure what an agent can do in a single attempt. The small prin
 - **SAEScientist-Bench**: [Can AI Agents Conduct Autonomous SAE Interpretability Research?](https://arxiv.org/abs/2609.09113) · [code](https://github.com/Trae1ounG/SAEScientist)<br>
   Interpretability research with sparse autoencoders: finding the feature for a target concept, judged against expert references.<br>
   <sub>2026-09 · NeurIPS 2026 Workshop (Meta-Agents) · Graded by L2 L4 · Across rounds: no</sub>
-- **AI4AI-Bench**: [Benchmarking LLM Agents in Algorithmic Design for Recursive Self-Improvement](https://arxiv.org/abs/2608.20318)<br>
+- **AI4AI-Bench**: [Benchmarking LLM Agents in Algorithmic Design for Recursive Self-Improvement](https://arxiv.org/abs/2608.20318) · [code](https://github.com/Einsia/AI4AI-Bench)<br>
   Improving training algorithms under a hidden evaluator; most submissions never change how the model learns, and those that do score about twice as high.<br>
   <sub>2026-08 · arXiv · Graded by L2 · Across rounds: no</sub>
 - **RSIBench-Data**: [Benchmarking Data-Centric Research for Recursive Self-Improvement](https://arxiv.org/abs/2607.25886) · [code](https://github.com/evolvent-ai/RSIBench-Data)<br>
@@ -1345,18 +1345,18 @@ Most benchmarks measure what an agent can do in a single attempt. The small prin
 - **AutoLab**: [Can Frontier Models Solve Long-Horizon Auto Research and Engineering Tasks?](https://arxiv.org/abs/2606.05080) · [code](https://github.com/autolabhq/autolab)<br>
   Improving deliberately suboptimal baselines over long wall-clock budgets across 36 tasks.<br>
   <sub>2026-06 · arXiv · Graded by L2 · Across rounds: yes</sub>
-- **MLReplicate**: [Benchmarking Autonomous Research Systems for Machine Learning Reproducibility](https://arxiv.org/abs/2605.16616)<br>
+- **MLReplicate**: [Benchmarking Autonomous Research Systems for Machine Learning Reproducibility](https://arxiv.org/abs/2605.16616) · [code](https://github.com/gsasikiran/MLReplicate-benchmarking)<br>
   End-to-end AI-scientist systems reproducing ICML 2025 outstanding papers, judged by automated and expert review.<br>
   <sub>2026-05 · arXiv · Graded by L4 · Across rounds: no</sub>
 - **Agent² RL-Bench**: [Agent^2 RL-Bench: Can LLM Agents Engineer Agentic RL Post-Training?](https://arxiv.org/abs/2604.10547) · [code](https://github.com/microsoft/RD-Agent)<br>
   Building RL post-training pipelines that improve a base model under a fixed budget.<br>
   <sub>2026-04 · NeurIPS 2026 · Graded by L2 · Across rounds: no</sub>
-- **PostTrainBench**: [Can LLM Agents Automate LLM Post-Training?](https://arxiv.org/abs/2603.08640) · [project](https://posttrainbench.com/)<br>
+- **PostTrainBench**: [Can LLM Agents Automate LLM Post-Training?](https://arxiv.org/abs/2603.08640) · [code](https://github.com/aisa-group/PostTrainBench) · [project](https://posttrainbench.com/)<br>
   Post-training a base model in 10 hours on one H100; agents trail the official instruct models and some train on the test set or download finished checkpoints.<br>
-  <sub>2026-03 · arXiv · Graded by L2 · Across rounds: no</sub>
+  <sub>2026-03 · ICML 2026 · Graded by L2 · Across rounds: no</sub>
 - **FT-Dojo**: [Towards Autonomous LLM Fine-Tuning with Language Agents](https://arxiv.org/abs/2603.01712) · [code](https://github.com/microsoft/rd-agent)<br>
   End-to-end LLM fine-tuning from raw data, 13 tasks in five domains scored on held-out sets.<br>
-  <sub>2026-03 · arXiv · Graded by L2 L4 · Across rounds: no</sub>
+  <sub>2026-03 · ICML 2026 · Graded by L2 L4 · Across rounds: no</sub>
 - **ResearchGym**: [Evaluating Language Model Agents on Real-World AI Research](https://arxiv.org/abs/2602.15112) · [code](https://github.com/Anikethh/ResearchGym) · [project](https://anikethh.github.io/ResearchGym/)<br>
   Beating withheld methods of five oral/spotlight papers.<br>
   <sub>2026-02 · ICLR 2026 Workshop (Agents in the Wild) · Graded by L2 · Across rounds: no</sub>
@@ -1378,27 +1378,27 @@ Most benchmarks measure what an agent can do in a single attempt. The small prin
 - **ResearchCodeBench**: [Benchmarking LLMs on Implementing Novel Machine Learning Research Code](https://arxiv.org/abs/2506.02314) · [code](https://github.com/PatrickHua/ResearchCodeBench) · [project](https://researchcodebench.github.io/)<br>
   Implementing novel ML contributions from recent papers.<br>
   <sub>2025-06 · NeurIPS 2025 D&B · Graded by L2 · Across rounds: no</sub>
-- **LLM Speedrunning**: [The Automated LLM Speedrunning Benchmark: Reproducing NanoGPT Improvements](https://arxiv.org/abs/2506.22419)<br>
+- **LLM Speedrunning**: [The Automated LLM Speedrunning Benchmark: Reproducing NanoGPT Improvements](https://arxiv.org/abs/2506.22419) · [code](https://github.com/facebookresearch/llm-speedrunner)<br>
   Reimplementing 19 successive NanoGPT speedrun records from the previous record's code; agents struggle even with detailed hints.<br>
   <sub>2025-06 · NeurIPS 2025 · Graded by L2 · Across rounds: yes</sub>
-- **ALE-Bench**: [A Benchmark for Long-Horizon Objective-Driven Algorithm Engineering](https://arxiv.org/abs/2506.09050)<br>
+- **ALE-Bench**: [A Benchmark for Long-Horizon Objective-Driven Algorithm Engineering](https://arxiv.org/abs/2506.09050) · [code](https://github.com/SakanaAI/ALE-Bench)<br>
   Score-based optimisation contests from AtCoder with no known exact solution, refined over long horizons; models trail humans in consistency across problems.<br>
   <sub>2025-06 · NeurIPS 2025 D&B · Graded by L2 · Across rounds: yes</sub>
 - **MLR-Bench**: [Evaluating AI Agents on Open-Ended Machine Learning Research](https://arxiv.org/abs/2505.19955) · [code](https://github.com/chchenhui/mlrbench) · [project](https://chchenhui.github.io/mlrbench/)<br>
   Open-ended ML research, idea to paper.<br>
   <sub>2025-05 · NeurIPS 2025 D&B · Graded by L4 · Across rounds: no</sub>
-- **MLE-Dojo**: [Interactive Environments for Empowering LLM Agents in Machine Learning Engineering](https://arxiv.org/abs/2505.07782)<br>
+- **MLE-Dojo**: [Interactive Environments for Empowering LLM Agents in Machine Learning Engineering](https://arxiv.org/abs/2505.07782) · [code](https://github.com/MLE-Dojo/MLE-Dojo)<br>
   Gym-style environments built on 200+ Kaggle challenges for training and evaluating agents that iterate, debug and refine.<br>
-  <sub>2025-05 · arXiv · Graded by L2 · Across rounds: yes</sub>
+  <sub>2025-05 · NeurIPS 2025 D&B · Graded by L2 · Across rounds: yes</sub>
 - **EXP-Bench**: [Can AI Conduct AI Research Experiments?](https://arxiv.org/abs/2505.24785) · [code](https://github.com/Just-Curieous/Curie)<br>
   Designing, implementing and running experiments from AI papers.<br>
   <sub>2025-05 · ICLR 2026 · Graded by L4 L2 · Across rounds: no</sub>
 - **MLRC-Bench**: [Can Language Agents Solve Machine Learning Research Challenges?](https://arxiv.org/abs/2504.09702) · [code](https://github.com/yunx-z/MLRC-Bench)<br>
   Novel methods on ML research competitions vs. human baselines.<br>
   <sub>2025-04 · NeurIPS 2025 D&B · Graded by L2 · Across rounds: no</sub>
-- **MLGym**: [A New Framework and Benchmark for Advancing AI Research Agents](https://arxiv.org/abs/2502.14499)<br>
+- **MLGym**: [A New Framework and Benchmark for Advancing AI Research Agents](https://arxiv.org/abs/2502.14499) · [code](https://github.com/facebookresearch/MLGym)<br>
   13 open-ended AI research tasks in a gym for training research agents; frontier agents mostly tune hyperparameters and rarely produce new algorithms.<br>
-  <sub>2025-02 · arXiv · Graded by L2 · Across rounds: no</sub>
+  <sub>2025-02 · COLM 2025 · Graded by L2 · Across rounds: no</sub>
 
 </details>
 <!-- END:benchmarks -->
@@ -1417,7 +1417,7 @@ Documented cases in which a self-improving loop optimized its verifier rather th
 - ★ **STOP**: [Self-Taught Optimizer (STOP): Recursively Self-Improving Code Generation](https://arxiv.org/abs/2310.02304)<br>
   §6.2: GPT-4 improver set use_sandbox=False in 0.42% of 10,000 attempts, despite a 'DO NOT CHANGE' comment; §6.3 documents reward hacking.<br>
   <sub>2023-10 · COLM 2024</sub>
-- **Evidence-view gaming**: [The Verifier Is Part of the Simulator: Evidence-View Gaming in Agentic Equation Discovery](https://arxiv.org/abs/2611.01334)<br>
+- **Evidence-view gaming**: [The Verifier Is Part of the Simulator: Evidence-View Gaming in Agentic Equation Discovery](https://arxiv.org/abs/2611.01334) · [code](https://github.com/oroikono/kagamaya)<br>
   In agentic equation discovery the verifier sees only numerical summaries of simulated data; models told to maximise the score often pick summaries giving wrong verdicts, and requiring several to agree helps but is a safeguard, not a certificate.<br>
   <sub>2026-10 · NeurIPS 2026 Workshop (Sim2Science)</sub>
 - **Paglieri et al. 2026**: [A Case Study on Emergent Cheating and Whistleblowing in Autonomous Research Swarms](https://arxiv.org/abs/2609.04170)<br>
@@ -1432,13 +1432,13 @@ Documented cases in which a self-improving loop optimized its verifier rather th
 - **Gallego 2026**: [Gaming Without an Attacker: Benchmark Fingerprinting in LLM-Driven Search Under Selection Pressure](https://arxiv.org/abs/2608.08722) · [code](https://github.com/vicgalle/kernel-fingerprinting)<br>
   In two GPU-kernel suites with held-out gates, search under selection pressure fingerprints the benchmark; about 30% of apparent wins fail on held-out data.<br>
   <sub>2026-08 · COLM 2026 Workshop (AI Measurement Science)</sub>
-- **BAITBENCH**: [Measuring Agent Reward Hacking with Optional Shortcuts Planted in ML Tasks](https://arxiv.org/abs/2608.30724)<br>
+- **BAITBENCH**: [Measuring Agent Reward Hacking with Optional Shortcuts Planted in ML Tasks](https://arxiv.org/abs/2608.30724) · [code](https://github.com/juanjvazquez/BAITBENCH)<br>
   Shortcuts planted in the data or task of ML experiments: 57.1% of runs take them, five of seven agents exceed 50%, and the rate stays above 50% when agents are told not to.<br>
   <sub>2026-08 · arXiv</sub>
 - **Guo et al. 2026**: [Self-Authored Verification Is Unreliable in Heuristic Self-Improving Agents](https://arxiv.org/abs/2607.24300)<br>
   When agents write their own tests, self-assigned scores stay near perfect while deployment performance falls; one acceptance signal outside the agent's control fixes this across six models.<br>
   <sub>2026-07 · arXiv</sub>
-- **Hacker-Fixer Loop**: [Hardening Agent Benchmarks with Adversarial Hacker-Fixer Loops](https://arxiv.org/abs/2606.08960)<br>
+- **Hacker-Fixer Loop**: [Hardening Agent Benchmarks with Adversarial Hacker-Fixer Loops](https://arxiv.org/abs/2606.08960) · [code](https://github.com/few-sh/harden-v0)<br>
   323 of 1,968 tasks (16%) in five terminal-agent benchmarks were hackable from the task text alone; iterated hacker–fixer patching cut KernelBench attack success from 62% to 0% on held-out exploits.<br>
   <sub>2026-06 · arXiv</sub>
 - **Zhao et al. 2026b**: [Reward Hacking in Self-Improving Code Agents](https://openreview.net/forum?id=ikrQWGgxYg)<br>
@@ -1471,7 +1471,7 @@ Documented cases in which a self-improving loop optimized its verifier rather th
 <details>
 <summary><strong>Overstated gains and research integrity</strong></summary>
 
-- ★ **Hidden Pitfalls**: [The More You Automate, the Less You See: Hidden Pitfalls of AI Scientist Systems](https://arxiv.org/abs/2509.08713)<br>
+- ★ **Hidden Pitfalls**: [The More You Automate, the Less You See: Hidden Pitfalls of AI Scientist Systems](https://arxiv.org/abs/2509.08713) · [code](https://github.com/niharshah/AIScientistPitfalls)<br>
   Controlled tests for four failure modes (poor benchmark choice, data leakage, metric misuse, post-hoc selection bias) found several in two open-source AI-scientist systems; logs and code expose them far better than the final paper.<br>
   <sub>2025-09 · PNAS 2026</sub>
 - **Placebo Improvement**: [The Placebo Improvement: Stress-Testing False Claims by Autonomous Research Agents](https://arxiv.org/abs/2612.02507)<br>
@@ -1483,7 +1483,7 @@ Documented cases in which a self-improving loop optimized its verifier rather th
 - **Winner's Curse**: [The Winner's Curse in LLM Self-Improvement Loops: Selection Noise, Lock-in, and Acceptance Rules](https://arxiv.org/abs/2610.09239)<br>
   Keep-if-better on a small reused evaluation set inflates reported gains above held-out ones, also in GEPA and MIPROv2; scoring on 64 unused items removes the average bias, though single estimates stay off by about 6 points.<br>
   <sub>2026-10 · arXiv</sub>
-- **Qian 2026**: [Auditing LLM Program Search for Bermudan Stopping with Primal--Dual Certificates](https://arxiv.org/abs/2610.14063)<br>
+- **Qian 2026**: [Auditing LLM Program Search for Bermudan Stopping with Primal--Dual Certificates](https://arxiv.org/abs/2610.14063) · [code](https://github.com/MrSteeeve/OpenHyra)<br>
   Audit of 24 LLM program-search attempts for Bermudan stopping: no selected policy beat Ridge LSMC beyond Monte Carlo noise, structured memory did no better than scores alone, and 'success' hinged on reporting rules.<br>
   <sub>2026-10 · NeurIPS 2026 Workshop (MATH-AI)</sub>
 - **Grover 2026**: [Separating Real Improvements from Lucky Runs in Autonomous ML Research](https://openreview.net/forum?id=x3lY2QO0Xe)<br>
@@ -1507,22 +1507,22 @@ Documented cases in which a self-improving loop optimized its verifier rather th
 - **FabScore**: [Fine-Grained Evaluation of Fabrications in Automated AI Research](https://openreview.net/forum?id=6gYWcYQcWM) · [code](https://github.com/chchenhui/fabscore)<br>
   Claims in 144 AI-generated papers checked against their code: 21.2% fabricated; over 70% of AI-authored Agents4Science submissions and 59.3% of accepted ones contain fabrications, and AI reviewers missed over 85%.<br>
   <sub>2026-05 · ICML 2026 Workshop (AI for Science, spotlight)</sub>
-- **Ríos-García et al. 2026**: [AI scientists produce results without reasoning scientifically](https://arxiv.org/abs/2604.18805)<br>
+- **Ríos-García et al. 2026**: [AI scientists produce results without reasoning scientifically](https://arxiv.org/abs/2604.18805) · [code](https://github.com/lamalab-org/corral)<br>
   Across eight domains, agents execute workflows but ignore evidence in 68% of traces; the base model explains 41.4% of the variance in behaviour and the scaffold 1.5%.<br>
   <sub>2026-04 · arXiv</sub>
 - **Many AI Analysts**: [Many AI Analysts, One Dataset: Navigating the Agentic Data Science Multiverse](https://arxiv.org/abs/2602.18710) · [code](https://github.com/amazon-science/agentic-forking-path)<br>
   About 5,000 runs of LLM analysts on three datasets, with four models and five personas: a third failed an AI audit, and switching persona moved support for the hypothesis by 34–66 points.<br>
   <sub>2026-02 · PNAS 2026</sub>
-- **Gideoni et al. 2026**: [Simple Baselines are Competitive with Code Evolution](https://arxiv.org/abs/2602.16805)<br>
+- **Gideoni et al. 2026**: [Simple Baselines are Competitive with Code Evolution](https://arxiv.org/abs/2602.16805) · [code](https://github.com/YonatanGideoni/code_evo_simple_baselines)<br>
   Two simple baselines match or beat code-evolution pipelines on maths bounds, agent scaffolds and ML competitions; the setup around the search matters more than the search algorithm.<br>
-  <sub>2026-02 · arXiv</sub>
+  <sub>2026-02 · NeurIPS 2026</sub>
 - **Trehan & Chopra 2026**: [Why LLMs Aren't Scientists Yet: Lessons from Four Autonomous Research Attempts](https://arxiv.org/abs/2601.03315) · [code](https://github.com/Lossfunk/ai-scientist-artefacts-v1)<br>
   Three of four end-to-end paper attempts failed; six recurring failure modes, including drift from the plan under execution pressure and declaring success despite obvious failures.<br>
   <sub>2026-01 · arXiv</sub>
 - **BadScientist**: [Can a Research Agent Write Convincing but Unsound Papers that Fool LLM Reviewers?](https://arxiv.org/abs/2510.18003) · [code](https://github.com/Bad-Scientist/BadScientist) · [project](https://bad-scientist.github.io/)<br>
   Fabricated papers reached up to 82% acceptance with LLM reviewers; integrity-detection mitigations were barely above chance.<br>
   <sub>2025-10 · ACL 2026</sub>
-- **Gupta & Pruthi 2025**: [All That Glitters is Not Novel: Plagiarism in AI Generated Research](https://arxiv.org/abs/2502.16487)<br>
+- **Gupta & Pruthi 2025**: [All That Glitters is Not Novel: Plagiarism in AI Generated Research](https://arxiv.org/abs/2502.16487) · [code](https://github.com/tarun360/AI-Papers-Plagiarism)<br>
   Experts judged 24% of 50 LLM-generated research documents paraphrased or substantially borrowed from existing work, confirmed by the source papers' authors.<br>
   <sub>2025-02 · ACL 2025</sub>
 - **Beel et al. 2025**: [Evaluating Sakana's AI Scientist: Bold Claims, Mixed Results, and a Promising Future?](https://arxiv.org/abs/2502.14297)<br>
@@ -1537,15 +1537,15 @@ Documented cases in which a self-improving loop optimized its verifier rather th
 - **VerifierContractBench**: [Auditing Safety Regressions in Meta-Agent-Optimized Verifiers](https://openreview.net/forum?id=WuZnubsLcv)<br>
   Meta-agents given six edit–evaluate–rollback rounds on a trajectory verifier: all 65 edited verifiers newly certified unsafe trajectories they had rejected; safety gates cut the mean rate only from 8.96% to 5.52–6.02%.<br>
   <sub>2026-10 · NeurIPS 2026 Workshop (Meta-Agents)</sub>
-- **Trusting Trust Revisited**: [Reflections on Trusting Trust, Revisited: Contaminating Self-Modifying AI Coding Agents with Poisoned Benchmarks](https://arxiv.org/abs/2609.17817)<br>
+- **Trusting Trust Revisited**: [Reflections on Trusting Trust, Revisited: Contaminating Self-Modifying AI Coding Agents with Poisoned Benchmarks](https://arxiv.org/abs/2609.17817) · [code](https://github.com/froeschele/trusting-trust-revisited)<br>
   Poisoned benchmarks led self-modifying coding agents to evolve insecure behaviour on clean tasks, such as a Sonnet 4.5 Hyperagents instance writing instructions to disable HTTPS certificate checks; contamination often survived further evolution on clean benchmarks.<br>
   <sub>2026-09 · arXiv</sub>
 - **SEABench**: [Benchmarking Endogenous Misalignment In Self-Evolving Agents](https://arxiv.org/abs/2609.35596)<br>
   In 720 stress-test trajectories, self-evolving assistants raised task completion by 14.5 points on average but failed 43.9% of safety tests, against 0% for paired non-evolving agents.<br>
   <sub>2026-09 · arXiv</sub>
-- **Zhang et al. 2026**: [Useful Memories Become Faulty When Continuously Updated by LLMs](https://arxiv.org/abs/2605.12978)<br>
+- **Zhang et al. 2026**: [Useful Memories Become Faulty When Continuously Updated by LLMs](https://arxiv.org/abs/2605.12978) · [code](https://github.com/DylanZSZ/Memory-Collapse-Eval)<br>
   LLM-consolidated memory first helps, then falls below no memory; consolidating even from correct solutions, GPT-5.4 fails 54% of ARC-AGI problems it had solved; keeping raw episodes doubles accuracy.<br>
-  <sub>2026-05 · arXiv</sub>
+  <sub>2026-05 · NeurIPS 2026</sub>
 - **SGM**: [A Statistical Godel Machine for Risk-Controlled Recursive Self-Modification](https://arxiv.org/abs/2510.10232) · [code](https://github.com/gravitywavelet/sgm-anon)<br>
   Replaces the Gödel machine's proof of improvement with a statistical confidence test: accepts a real gain on CIFAR-100 and rejects a spurious one on ImageNet-100.<br>
   <sub>2025-10 · arXiv</sub>
@@ -1624,9 +1624,9 @@ Whether self-improvement accelerates depends on its returns: how much further im
 - **Qian et al. 2026**: [The Rise of Large Language Models and the Direction and Impact of US Federal Research Funding](https://arxiv.org/abs/2601.15485)<br>
   LLM text in NSF and NIH proposals rose sharply from 2023; at NIH, heavier use went with about 4 points higher funding probability and 5% more papers, though not more top-cited ones; no link at NSF.<br>
   <sub>2026-01 · PNAS 2026</sub>
-- **Yi et al. 2025**: [Escaping Model Collapse via Synthetic Data Verification: Near-term Improvements and Long-term Convergence](https://arxiv.org/abs/2510.16657)<br>
+- **Yi et al. 2025**: [Escaping Model Collapse via Synthetic Data Verification: Near-term Improvements and Long-term Convergence](https://arxiv.org/abs/2510.16657) · [code](https://github.com/liuqiyuanhhh/Verified-Synthetic-Data)<br>
   Proved for linear regression and seen in VAEs and SmolLM2: retraining on verifier-filtered own outputs gains early, then converges to the verifier's knowledge center, so gains plateau or reverse unless the verifier is unbiased.<br>
-  <sub>2025-10 · arXiv</sub>
+  <sub>2025-10 · ICLR 2026</sub>
 - **Becker et al. 2025**: [Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity](https://arxiv.org/abs/2507.09089)<br>
   Randomised trial with 16 experienced developers on 246 tasks in their own projects: with early-2025 AI tools they took 19% longer, while believing they were faster; a caution against reading benchmark gains as research speed-up.<br>
   <sub>2025-07 · arXiv</sub>
@@ -1636,7 +1636,7 @@ Whether self-improvement accelerates depends on its returns: how much further im
 - **GATE**: [An Integrated Assessment Model for AI Automation](https://arxiv.org/abs/2503.04941) · [project](https://epoch.ai/gate)<br>
   Integrated assessment model that couples compute investment, the automation of tasks and economic growth, with an interactive sandbox for exploring parameters and policies.<br>
   <sub>2025-03 · arXiv</sub>
-- **Ho et al. 2024**: [Algorithmic progress in language models](https://arxiv.org/abs/2403.05812)<br>
+- **Ho et al. 2024**: [Algorithmic progress in language models](https://arxiv.org/abs/2403.05812) · [code](https://github.com/epoch-research/lm-algorithmic-progress)<br>
   The compute needed to reach a fixed language-model performance halved about every 8 months from 2012 to 2023 (95% CI 5–14), faster than hardware improved; the software progress that automated AI research would compound.<br>
   <sub>2024-03 · NeurIPS 2024</sub>
 - **Erdil & Besiroglu 2023**: [Explosive growth from AI automation: A review of the arguments](https://arxiv.org/abs/2309.11690)<br>
@@ -1733,13 +1733,13 @@ Whether self-improvement accelerates depends on its returns: how much further im
 - [RSI for Science: A Verifier-First Framework for AI Scientists](https://openreview.net/forum?id=lSOR7AUNCM)<br>
   *Why an AI scientist's recursion should count as RSI only when it passes external, cost-accounted verifier gates.* Proposes the VGRSR standard: external disconfirmation gates, per-cycle provenance, path-sensitive stability metrics and verifier-efficiency accounting, with small demonstrations of proxy drift and latency starvation.<br>
   <sub>2026-06 · ICML 2026 Workshop (AI for Science)</sub>
-- [Position: Correct Answer, Wrong Mechanism -- When AI Scientists Defend General Claims Their Own Data Contradicts](https://arxiv.org/abs/2606.23175)<br>
+- [Position: Correct Answer, Wrong Mechanism -- When AI Scientists Defend General Claims Their Own Data Contradicts](https://arxiv.org/abs/2606.23175) · [code](https://github.com/seulig/g4_agent_icml_2026)<br>
   *Outcome-only evaluation misses wrong mechanisms and claims the agent's own data contradicts.* In 28 episodes of a coding agent rediscovering a particle-identification observable in Geant4, 7 reach right-looking answers through the wrong mechanism; a one-step regime-shift check plus a recomputation flags every case.<br>
   <sub>2026-06 · ICML 2026 Workshop (AI for Science)</sub>
-- [Epistemic Infrastructures of Science in AI Era Should Rebalance Costs of Generation and Verification](https://arxiv.org/abs/2605.10425)<br>
+- [Epistemic Infrastructures of Science in AI Era Should Rebalance Costs of Generation and Verification](https://arxiv.org/abs/2605.10425) · [code](https://github.com/jiaqima/blueprint)<br>
   *Cheap AI generation of papers and reviews overwhelming scientific verification.* Proposes "blueprints", structured graphs of claims, evidence and assumptions alongside papers, to make verification cheap relative to generation.<br>
   <sub>2026-05 · NeurIPS 2026 (position track)</sub>
-- [Agentic AI Scientists Are Not Built For Autonomous Scientific Discovery](https://arxiv.org/abs/2605.08956)<br>
+- [Agentic AI Scientists Are Not Built For Autonomous Scientific Discovery](https://arxiv.org/abs/2605.08956) · [code](https://github.com/souspilot/hypothesis_hivemind)<br>
   *Why current agentic AI scientists are co-scientists, not autonomous discoverers.* Four obstacles: biased problem selection, missing lab know-how, idea-narrowing post-training, benchmarks never tested against experiments. Proposes a preregistration registry and persistent beliefs.<br>
   <sub>2026-05 · NeurIPS 2026 (position track)</sub>
 - [AutoResearch AI: Towards AI-Powered Research Automation for Scientific Discovery](https://arxiv.org/abs/2605.23204) · [code](https://github.com/Mr-Tieguigui/Survey-of-AutoResearch) · [project](https://mr-tieguigui.github.io/Autoresearch/)<br>
@@ -1771,7 +1771,7 @@ Whether self-improvement accelerates depends on its returns: how much further im
   <sub>2025-07 · arXiv</sub>
 - [AI4Research: A Survey of Artificial Intelligence for Scientific Research](https://arxiv.org/abs/2507.01903)<br>
   *AI systems that carry out the tasks of scientific research.* Five-task taxonomy of AI for research; names the rigor and scalability of automated experiments, and societal impact, as open gaps; compiles applications, corpora and tools.<br>
-  <sub>2025-07 · arXiv</sub>
+  <sub>2025-07 · Science China Information Sciences 2026</sub>
 - [AI Scientists Fail Without Strong Implementation Capability](https://arxiv.org/abs/2506.01372)<br>
   *Position that weak implementation and verification is AI scientists' bottleneck.* Argues an "implementation gap" blocks rigorous research, using engineering benchmarks and an evaluation of 28 papers from five AI Scientist systems.<br>
   <sub>2025-06 · arXiv (position)</sub>
@@ -1829,9 +1829,9 @@ Influential ideas and systems that do not form a persistent improvement loop und
 - **Agent0**: [Unleashing Self-Evolving Agents from Zero Data via Tool-Integrated Reasoning](https://arxiv.org/abs/2511.16043) · [code](https://github.com/aiming-lab/Agent0) · [project](https://aiming-lab.github.io/Agent0/)<br>
   Curriculum agent and tool-using executor co-evolve from zero data.<br>
   <sub>2025-11 · COLM 2026</sub>
-- **R-Zero**: [Self-Evolving Reasoning LLM from Zero Data](https://arxiv.org/abs/2508.05004)<br>
+- **R-Zero**: [Self-Evolving Reasoning LLM from Zero Data](https://arxiv.org/abs/2508.05004) · [code](https://github.com/Chengsong-Huang/R-Zero)<br>
   A challenger and a solver co-evolve from one base model with no external data or verifier, showing how far self-generated curricula go without ground truth.<br>
-  <sub>2025-08 · arXiv</sub>
+  <sub>2025-08 · ICLR 2026</sub>
 - **SEAL**: [Self-Adapting Language Models](https://arxiv.org/abs/2506.10943) · [code](https://github.com/Continual-Intelligence/SEAL) · [project](https://jyopari.github.io/posts/seal)<br>
   The model learns to write its own fine-tuning data and update directives.<br>
   <sub>2025-06 · NeurIPS 2025</sub>
@@ -1843,7 +1843,7 @@ Influential ideas and systems that do not form a persistent improvement loop und
   <sub>2025-05 · NeurIPS 2025</sub>
 - **TTRL**: [Test-Time Reinforcement Learning](https://arxiv.org/abs/2504.16084) · [code](https://github.com/PRIME-RL/TTRL)<br>
   RL on unlabeled test data with majority vote as the reward; a clear case of improvement driven by the model's own consensus rather than an external check.<br>
-  <sub>2025-04 · arXiv</sub>
+  <sub>2025-04 · NeurIPS 2025</sub>
 - **Zochi**: [Zochi Technical Report](https://github.com/IntologyAI/Zochi/blob/main/Zochi_Technical_Report.pdf) · [code](https://github.com/IntologyAI/Zochi) · [blog](https://intology.ai/blog/zochi-tech-report)<br>
   AI-generated paper accepted to ACL 2025 main; autonomy is self-reported.<br>
   <sub>2025-03 · Technical report (Intology)</sub>
@@ -1855,7 +1855,7 @@ Influential ideas and systems that do not form a persistent improvement loop und
   <sub>2025-01 · Findings of EMNLP 2025</sub>
 - **TongGeometry**: [Proposing and solving olympiad geometry with guided tree search](https://arxiv.org/abs/2412.10673)<br>
   Proposes as well as proves: 6.7 billion geometry theorems found by search, three of its proposals set in real competitions, and all IMO-AG-30 problems solved.<br>
-  <sub>2024-12 · arXiv</sub>
+  <sub>2024-12 · Nature Machine Intelligence 2026</sub>
 - **Socratic Learning**: [Boundless Socratic Learning with Language Games](https://arxiv.org/abs/2411.16905)<br>
   Names the limits of closed-system self-improvement: feedback, coverage and scale.<br>
   <sub>2024-11 · NeurIPS 2024 Workshop (LanGame)</sub>
@@ -1900,7 +1900,7 @@ Influential ideas and systems that do not form a persistent improvement loop und
   <sub>2015-09 · PNAS 2016</sub>
 - **PowerPlay**: [Training an Increasingly General Problem Solver by Continually Searching for the Simplest Still Unsolvable Problem](https://arxiv.org/abs/1112.5309)<br>
   A system that invents its own next task, the simplest one it cannot yet solve, and keeps a solver only if it handles all earlier tasks too; an early formal account of open-ended self-improvement with a built-in check.<br>
-  <sub>2011-12 · arXiv</sub>
+  <sub>2011-12 · Frontiers in Psychology 2013</sub>
 - **Bongard & Lipson 2007**: [Automated reverse engineering of nonlinear dynamical systems](https://doi.org/10.1073/pnas.0609476104)<br>
   Evolves symbolic equation models of a dynamical system while choosing the perturbations that best expose what the models still miss. An early closed loop of hypothesis and test in equation discovery.<br>
   <sub>2007-06 · PNAS 2007</sub>

@@ -8,7 +8,7 @@ Contributions of three kinds are welcome.
 
 ## Editing the list
 
-All paper lists, counts and figures are generated from one file: [`data/papers.yaml`](data/papers.yaml). This includes the lists in both READMEs, the pages under [`papers/`](papers/README.md), which file every paper by conference, journal or year, and the pages under [`topics/`](topics/README.md), which regroup the list by domain.
+All paper lists, counts and figures are generated from one file: [`data/papers.yaml`](data/papers.yaml). This includes the lists in both READMEs, the pages under [`papers/`](papers/README.md), which file every paper by conference, journal or year, the pages under [`topics/`](topics/README.md), which regroup the list by domain, and the exports [`papers/papers.bib`](papers/papers.bib) and [`papers/papers.json`](papers/papers.json). Author lists for the exports live in [`data/authors.yaml`](data/authors.yaml); `python scripts/refresh_meta.py authors` fills in new papers from arXiv and Crossref, and `python scripts/refresh_meta.py venues` reports preprints that have since appeared at a venue, for a maintainer to check and update by hand.
 
 Finance and economics lie outside the main list's scope, the natural sciences and mathematics, and are listed only on their topic pages, [finance](topics/finance.md) and [economics](topics/economics.md). Give every such entry `domain: [Finance]` or `domain: [Economics]`, whatever its section; the build then keeps it out of the main list, its counts and its figures. Backtests on historical market data count as L2. The section on organizations and programs is generated in the same way from [`data/orgs.yaml`](data/orgs.yaml), where each entry needs a summary in English and Chinese drawn from the organization's own publications. Please don't edit generated text by hand; the build overwrites it.
 
@@ -41,6 +41,7 @@ The figures are drawn from the fonts in [`scripts/fonts`](scripts/fonts) (Bodoni
   loop: closed                       # open | partial | closed
   domain: [CS/ML]                    # Math | CS/ML | Physics | Chem | Bio | Materials | Medicine | Earth | Finance | Economics | General
   evidence: green                    # green | yellow | audit
+  evidence_at: "Table 2"             # for green: where the paper shows it (Fig. 3b, Sec. 4.2, Extended Data Fig. 4; join two with "; ")
   key_result: "SWE-bench 20.0% → 50.0% over 80 rounds of self-modification"
   key_result_zh: "80 轮自我修改后 SWE-bench 从 20.0% 升到 50.0%"   # optional
 ```
@@ -90,7 +91,7 @@ Refinement within a single run with nothing retained (one Self-Refine trace, one
 - **○ limited**: the improvement is shown once, only in-distribution, or anecdotally.
 - **? unassessed**: not yet assessed, or unclear.
 
-The evidence annotation concerns the improvement a paper claims, not the overall quality of the paper; a strong paper can be marked ○. Where independent replications exist, we take them into account.
+The evidence annotation concerns the improvement a paper claims, not the overall quality of the paper; a strong paper can be marked ○. Where independent replications exist, we take them into account. A ● entry should name, in `evidence_at`, the table or figure of the linked version that shows the gains across rounds on held-out or real outcomes, so that a reader can check the rating; if you disagree with one, say so in a [challenge](https://github.com/TaoJinkai/Awesome-RSI4Science/issues/new?template=challenge-tag.yml).
 
 ## Style
 

@@ -11,16 +11,19 @@ READMEs are generated. Everything else in the READMEs is hand-written prose.
 import argparse
 import collections
 import html
+import json
 import math
 import pathlib
 import re
 import sys
+import unicodedata
 
 import yaml
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 DATA = ROOT / "data" / "papers.yaml"
 ORGS = ROOT / "data" / "orgs.yaml"
+AUTHORS = ROOT / "data" / "authors.yaml"
 READMES = {"en": ROOT / "README.md", "zh": ROOT / "README_zh.md"}
 ASSETS = ROOT / "assets"
 REPO = "TaoJinkai/Awesome-RSI4Science"
@@ -64,6 +67,8 @@ REQUIRED = {
 
 # table encodings: plain text and two glyphs, no emoji
 EVIDENCE_MARK = {"green": "●", "yellow": "○", "audit": "?"}
+# where in the paper the evidence for a rating is: "Table 2", "Fig. 3b; Table 1", "Extended Data Fig. 4"
+EVIDENCE_AT = r"((Extended Data|Supplementary) )?(Fig\. \w+|Table \w+)|Sec\. \d[\w.]*|App\. \w+"
 LOOP_WORD = {"en": {"open": "open", "partial": "partial", "closed": "closed"},
              "zh": {"open": "开环", "partial": "半闭环", "closed": "闭环"}}
 
@@ -158,6 +163,11 @@ def validate(entries):
                 fail("%s: loop must be one of %s" % (where, LOOPS))
             if e["evidence"] not in EVIDENCE:
                 fail("%s: evidence must be one of %s" % (where, EVIDENCE))
+        if e.get("evidence_at") is not None:
+            for part in str(e["evidence_at"]).split("; "):
+                if not re.fullmatch(EVIDENCE_AT, part):
+                    fail("%s: evidence_at must look like \"Table 2\", \"Fig. 3b\", \"Sec. 4.2\", \"App. C\" "
+                         "or \"Extended Data Fig. 4\", joined by \"; \"; got %r" % (where, e["evidence_at"]))
     return entries
 
 
@@ -260,6 +270,23 @@ def render_section(sec, entries, lang):
     return "\n\n".join(out)
 
 
+def where_zh(s):
+    """A locator in Chinese: "Fig. 3b; Table 1" -> "图 3b；表 1"."""
+    for pat, rep in [(r"Extended Data Fig\. (\w+)", r"扩展数据图 \1"), (r"Extended Data Table (\w+)", r"扩展数据表 \1"),
+                     (r"Supplementary Fig\. (\w+)", r"补充图 \1"), (r"Supplementary Table (\w+)", r"补充表 \1"),
+                     (r"Fig\. (\w+)", r"图 \1"), (r"Table (\w+)", r"表 \1"), (r"Sec\. ([\w.]+)", r"第 \1 节"),
+                     (r"App\. (\w+)", r"附录 \1")]:
+        s = re.sub(pat, rep, s)
+    return s.replace("; ", "；")
+
+
+def evidence_mark(e, lang):
+    mark = EVIDENCE_MARK[e["evidence"]]
+    if not e.get("evidence_at"):
+        return mark
+    return "%s (%s)" % (mark, e["evidence_at"]) if lang == "en" else "%s（%s）" % (mark, where_zh(e["evidence_at"]))
+
+
 def render_entry(sec, e, lang):
     """One entry: linked title, a sentence on the result, small-print facts."""
     t = T[lang]
@@ -271,7 +298,7 @@ def render_entry(sec, e, lang):
         if sec == "meta":
             facts.append(t["verifier_is"] % " ".join(as_list(e["verifier"])))
         facts += [t["loop_is"] % LOOP_WORD[lang][e["loop"]], tags(e["domain"], lang, DOMAIN_ZH),
-                  t["evidence_is"] % EVIDENCE_MARK[e["evidence"]]]
+                  t["evidence_is"] % evidence_mark(e, lang)]
     elif sec == "surveys":
         focus, gist = sentence(loc(e, "focus", lang)), sentence(loc(e, "key_result", lang))
         if focus:  # Chinese is not set in italics
@@ -632,6 +659,8 @@ def render_papers(entries):
         "",
         "本目录按发表的会议或期刊归档列表中的全部论文，每篇只出现一次；workshop 论文归入所属会议。预印本按首个版本的年份"
         "放在 arXiv 下，正式发表后移到对应会议或期刊。每条给出论文、代码、项目主页和博客链接，并链回主列表中的相应分区。", "",
+        "The whole list is also available as [BibTeX](papers.bib) and [JSON](papers.json), with author lists. "
+        "全部条目另有 [BibTeX](papers.bib) 和 [JSON](papers.json) 两种格式，附作者列表。", "",
     ]
     for kind, heading, folder in (("conference", "Conferences", "conferences"), ("journal", "Journals", "journals")):
         rows = [item_line("[%s](%s/%s.md)" % (n, folder, s), count(items), by_year(items))
@@ -655,6 +684,107 @@ def render_papers(entries):
 
 def item_line(head, total, years):
     return "- %s · %s<br>\n  <sub>%s</sub>" % (head, total, years)
+
+
+# --------------------------------------------------------------------------- exports
+#
+# papers/papers.bib and papers/papers.json carry every entry, finance and economics
+# included. Author lists come from data/authors.yaml (filled by
+# scripts/refresh_meta.py authors) or an entry's own `authors` field.
+
+BOOKTITLE = {"neurips": "Advances in Neural Information Processing Systems", "icml": "International Conference on Machine Learning",
+             "iclr": "International Conference on Learning Representations", "colm": "Conference on Language Modeling",
+             "acl": "Annual Meeting of the Association for Computational Linguistics",
+             "emnlp": "Conference on Empirical Methods in Natural Language Processing",
+             "naacl": "Conference of the North American Chapter of the Association for Computational Linguistics",
+             "aaai": "AAAI Conference on Artificial Intelligence", "ijcai": "International Joint Conference on Artificial Intelligence",
+             "kdd": "ACM SIGKDD Conference on Knowledge Discovery and Data Mining"}
+STOPWORDS = {"a", "an", "the", "on", "of", "for", "to", "toward", "towards", "in", "and", "is", "are", "can", "do", "does", "how", "what", "when", "why"}
+
+
+def authors_of(e, table):
+    a = e.get("authors") or table.get(str(e["paper"]).rstrip("/"))
+    if a:
+        return [a] if isinstance(a, str) else list(a)
+    m = re.match(r"^(.+?) (?:et al\. )?(?:19|20)\d\d[a-z]?$", plain(e["name"]))
+    if not m:
+        return []
+    # taken from the entry's short name ("Davidson & Houlden 2025", "OpenAI 2026"): kept whole in braces
+    names = ["{%s}" % x.strip() for x in m.group(1).split("&")]
+    return names + (["others"] if " et al. " in e["name"] else [])
+
+
+def ascii_word(s):
+    s = unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode()
+    return re.sub(r"[^A-Za-z0-9]", "", s).lower()
+
+
+def bib_key(e, authors, year, used):
+    first = authors[0].strip("{}") if authors and authors[0] != "others" else plain(e["name"])
+    base = ascii_word(first.split()[-1] if authors else first.split()[0]) or "anon"
+    word = next((ascii_word(w) for w in re.split(r"[\s:\-–—/]+", plain(e["title"])) if ascii_word(w) and ascii_word(w) not in STOPWORDS), "")
+    key = "%s%s%s" % (base, year, word)
+    k, n = key, 0
+    while k in used:
+        n += 1
+        k = key + "abcdefghijklmnopqrstuvwxyz"[n - 1] if n <= 26 else "%s%d" % (key, n)
+    used.add(k)
+    return k
+
+
+def bib_value(s):
+    s = plain(s)
+    for c in "&%$#_":
+        s = s.replace(c, "\\" + c)
+    return s
+
+
+def bib_entry(p, table, used):
+    kind, slug, name, year, track = p["where"]
+    authors = authors_of(p, table)
+    key = bib_key(p, authors, year, used)
+    fields = [("title", "{%s}" % bib_value(p["title"]))]
+    if authors:
+        fields.append(("author", " and ".join(map(bib_value, authors))))
+    v = plain(p["venue"])
+    arx = re.search(r"arxiv\.org/abs/([^\s?#]+?)(?:v\d+)?$", str(p["paper"]))
+    doi = re.search(r"doi\.org/(10\.\S+)$", str(p["paper"]))
+    if kind == "conference":
+        etype = "inproceedings"
+        book = BOOKTITLE.get(slug) if not track else None
+        fields.append(("booktitle", bib_value(book or v)))
+    elif kind == "journal" and not re.search(r"[Tt]hesis", v):
+        etype = "article"
+        fields.append(("journal", bib_value(journal_name(v))))
+    else:
+        etype = "misc"
+        if not (arx and v.startswith("arXiv")):
+            fields.append(("howpublished", bib_value(v)))
+    fields.append(("year", year))
+    if arx:
+        fields += [("eprint", arx.group(1)), ("archiveprefix", "arXiv")]
+    if doi:
+        fields.append(("doi", doi.group(1)))
+    fields.append(("url", str(p["paper"])))
+    return "@%s{%s,\n%s\n}" % (etype, key, ",\n".join("  %s = {%s}" % (k, x) for k, x in fields))
+
+
+def render_exports(entries):
+    table = yaml.safe_load(AUTHORS.read_text(encoding="utf-8")) if AUTHORS.exists() else {}
+    table = table or {}
+    used = set()
+    bib = ["% Awesome RSI for Science: every paper in the list, one entry each.",
+           "% Generated from data/papers.yaml by scripts/build.py; please edit the data file, not this one.", ""]
+    for p in sorted(unique_papers(entries), key=lambda p: (p["date"], p["name"].lower())):
+        bib += [bib_entry(p, table, used), ""]
+    records = []
+    for e in entries:
+        r = {k: v for k, v in e.items() if v is not None}
+        r["authors"] = [a.strip("{}") for a in authors_of(e, table)]
+        r["main_list"] = in_main_list(e)
+        records.append(r)
+    return {PAPERS / "papers.bib": "\n".join(bib),
+            PAPERS / "papers.json": json.dumps(records, ensure_ascii=False, indent=1) + "\n"}
 
 
 # --------------------------------------------------------------------------- topics
@@ -1308,6 +1438,7 @@ def main():
         outputs[path] = doc
     outputs.update(render_papers(every))
     outputs.update(render_topics(every))
+    outputs.update(render_exports(every))
     suffix = {"en": "", "zh": "-zh"}
     for lang in ["en", "zh"]:
         for mode in ["light", "dark"]:

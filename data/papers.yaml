@@ -159,7 +159,7 @@
   date: 2026-05
   venue: "NeurIPS 2026 (position track)"
   paper: "https://arxiv.org/abs/2605.08956"
-  code: null
+  code: "https://github.com/souspilot/hypothesis_hivemind"
   section: "surveys"
   focus: "Why current agentic AI scientists are co-scientists, not autonomous discoverers"
   focus_zh: "为什么现有 AI 科学家只是合作者而非自主发现者"
@@ -171,7 +171,7 @@
   date: 2026-05
   venue: "NeurIPS 2026 (position track)"
   paper: "https://arxiv.org/abs/2605.10425"
-  code: null
+  code: "https://github.com/jiaqima/blueprint"
   section: "surveys"
   focus: "Cheap AI generation of papers and reviews overwhelming scientific verification"
   focus_zh: "AI 低成本生成论文与评审正在压垮科学验证"
@@ -351,7 +351,7 @@
 - name: "AI4Research"
   title: "AI4Research: A Survey of Artificial Intelligence for Scientific Research"
   date: 2025-07
-  venue: "arXiv"
+  venue: "Science China Information Sciences 2026"
   paper: "https://arxiv.org/abs/2507.01903"
   code: null
   section: "surveys"
@@ -488,7 +488,7 @@
   date: 2026-06
   venue: "ICML 2026 Workshop (AI for Science)"
   paper: "https://arxiv.org/abs/2606.23175"
-  code: null
+  code: "https://github.com/seulig/g4_agent_icml_2026"
   section: "surveys"
   focus: "Outcome-only evaluation misses wrong mechanisms and claims the agent's own data contradicts"
   focus_zh: "只看结果的评估会漏掉机制错误，以及与 agent 自身数据相矛盾的结论"
@@ -517,7 +517,7 @@
   date: 2022-02
   venue: "ICLR 2023"
   paper: "https://arxiv.org/abs/2202.01344"
-  code: null
+  code: "https://github.com/openai/lean-gym"
   blog: "https://openai.com/index/formal-math/"
   section: "l1"
   landmark: true
@@ -527,6 +527,7 @@
   loop: "closed"
   domain: [Math]
   evidence: "green"
+  evidence_at: "Table 2; Fig. 4"
   key_result: "8 expert-iteration rounds: miniF2F-test pass@64 33.6% → 36.6%, valid 41.2% → 47.3%"
   key_result_zh: "8 轮专家迭代：miniF2F-test pass@64 33.6%→36.6%，valid 41.2%→47.3%"
 
@@ -577,6 +578,7 @@
   loop: "closed"
   domain: [Math]
   evidence: "green"
+  evidence_at: "Table 4"
   key_result: "4 autoformalize–prove–retrain iterations: miniF2F-test pass@128 34.0% → 46.3%; ~8M synthetic proved statements"
   key_result_zh: "4 轮「自动形式化–证明–重训」：miniF2F-test pass@128 34.0%→46.3%；约 800 万条合成并证明的语句"
 
@@ -594,6 +596,7 @@
   loop: "closed"
   domain: [Math]
   evidence: "green"
+  evidence_at: "Fig. 4; Fig. 2"
   key_result: "From axioms only, conjectures grow harder each iteration; held-out textbook theorems increasingly proved"
   key_result_zh: "只从公理出发，猜想逐轮变难；留出的教材定理被证明的越来越多"
 
@@ -611,6 +614,7 @@
   loop: "closed"
   domain: [Math]
   evidence: "green"
+  evidence_at: "Table 1"
   key_result: "Trains a Lean prover to write an informal thought before each proof step, then runs two rounds of expert iteration on its own verified proofs: miniF2F-test pass@32 29.5% (no thoughts) → 32.8% → 34.0% → 34.8%"
   key_result_zh: "训练 Lean 证明器在每一步之前先写一段非形式化的思考，再在自己验证通过的证明上做两轮专家迭代：miniF2F-test pass@32 从 29.5%（无思考）依次升到 32.8%、34.0%、34.8%"
 
@@ -659,6 +663,7 @@
   loop: "closed"
   domain: [Math]
   evidence: "green"
+  evidence_at: "Table 2; Table 4"
   key_result: "Learns continually across 23 Lean repositories ordered by difficulty: proved 155 theorems whose proofs had been left missing ('sorry'), and learning later repositories also improved its results on earlier ones"
   key_result_zh: "按难度顺序在 23 个 Lean 仓库上持续学习：证明了 155 个原本缺少证明（标为 sorry）的定理，学习后面的仓库还提升了它在前面仓库上的表现"
 
@@ -675,6 +680,7 @@
   loop: "closed"
   domain: [Math]
   evidence: "green"
+  evidence_at: "Fig. 4; Table 1"
   key_result: "A conjecturer proposes statements the prover can barely prove, and each trains on the other's output: 28.5% of LeanWorkbook competition statements proved vs 13.2% by expert iteration alone, and 65.0% on miniF2F-test (pass@3200)"
   key_result_zh: "猜想器提出证明器勉强能证的命题，二者互为训练信号：LeanWorkbook 竞赛题证出 28.5%（单用专家迭代为 13.2%），miniF2F-test 65.0%（pass@3200）"
 
@@ -692,6 +698,7 @@
   loop: "closed"
   domain: [Math]
   evidence: "green"
+  evidence_at: "Fig. 4; Table 8"
   key_result: "8 expert-iteration rounds on 1.64M autoformalized statements: miniF2F 57.6% pass@32"
   key_result_zh: "在 164 万条自动形式化语句上做 8 轮专家迭代：miniF2F pass@32 57.6%"
 
@@ -809,6 +816,7 @@
   loop: "closed"
   domain: [Math]
   evidence: "green"
+  evidence_at: "Fig. 3; Table 1"
   key_result: "RL on millions of autoformalized problems plus test-time RL: 3/5 non-geometry IMO 2024 problems (silver with AlphaGeometry 2)"
   key_result_zh: "在数百万道自动形式化题上 RL，加测试时 RL：IMO 2024 五道非几何题解出三道（与 AlphaGeometry 2 合计银牌）"
 
@@ -834,7 +842,7 @@
   date: 2026-04
   venue: "COLM 2026"
   paper: "https://arxiv.org/abs/2604.26311"
-  code: null
+  code: "https://github.com/sunjia72/DreamProver"
   section: "l1"
   order: 1
   improves: [Skills]
@@ -890,6 +898,7 @@
   loop: "closed"
   domain: [Math]
   evidence: "green"
+  evidence_at: "Table 1"
   key_result: "15 self-modification generations: held-out miniF2F-test 12.7% → 45.1% (fixed-benchmark variant 32.0%)"
   key_result_zh: "15 代自我修改：留出的 miniF2F-test 12.7%→45.1%（固定基准的变体只到 32.0%）"
 
@@ -945,7 +954,7 @@
 - name: "ProofOptimizer"
   title: "ProofOptimizer: Training Language Models to Simplify Proofs without Human Demonstrations"
   date: 2025-10
-  venue: "arXiv"
+  venue: "ICLR 2026"
   paper: "https://arxiv.org/abs/2510.15700"
   code: null
   project: "http://proof-optimizer.github.io/"
@@ -962,7 +971,7 @@
 - name: "GAR"
   title: "GAR: Generative Adversarial Reinforcement Learning for Formal Theorem Proving"
   date: 2025-10
-  venue: "arXiv"
+  venue: "ICLR 2026"
   paper: "https://arxiv.org/abs/2510.11769"
   code: "https://github.com/RickySkywalker/GAR-Official"
   section: "l1"
@@ -1004,6 +1013,7 @@
   loop: "closed"
   domain: [Math, CS/ML]
   evidence: "green"
+  evidence_at: "Table 3; Fig. 3"
   key_result: "Asks why a workflow fails before editing it, keeping an inquiry memory across rounds: held-out pass rate +21.8 points on Lean 4 and +25.8 on Verus over naive RSI at the same 24-hour budget"
   key_result_zh: "先追问工作流为何失败再动手修改，并在各轮之间保留调查记忆：同样 24 小时预算下，留出集通过率比朴素 RSI 在 Lean 4 上高 21.8 个百分点，在 Verus 上高 25.8 个百分点"
 
@@ -1012,7 +1022,7 @@
   date: 2026-09
   venue: "arXiv"
   paper: "https://arxiv.org/abs/2609.39544"
-  code: null
+  code: "https://github.com/LLM4Rocq/rocq-mcp-evolve-experiment"
   section: "l1"
   order: 1
   improves: [Skills]
@@ -1020,6 +1030,7 @@
   loop: "closed"
   domain: [Math]
   evidence: "green"
+  evidence_at: "Fig. 3; Table 2"
   key_result: "A frontier model proposes features for the prover interface and keeps only those that help smaller models: on held-out miniF2F-Rocq it beats the bare compiler and an existing MCP server for four models, and carries over to Lean"
   key_result_zh: "由前沿模型为证明器接口提出新功能，只保留能帮助小模型的那些：在留出的 miniF2F-Rocq 上，四个模型都优于只用编译器和现有 MCP 服务器的做法，并可迁移到 Lean"
 
@@ -1028,7 +1039,7 @@
   date: 2026-03
   venue: "arXiv"
   paper: "https://arxiv.org/abs/2603.21065"
-  code: null
+  code: "https://github.com/meituan-longcat/LongCat-Flash-Prover"
   section: "l1"
   order: 1
   improves: [Weights]
@@ -1060,7 +1071,7 @@
   date: 2025-07
   venue: "arXiv"
   paper: "https://arxiv.org/abs/2507.20199"
-  code: null
+  code: "https://github.com/stepfun-ai/StepFun-Prover-Preview"
   blog: "https://stepfun.ai/research/en/stepfun-prover-preview"
   section: "l1"
   order: 1
@@ -1173,7 +1184,7 @@
   date: 2026-10
   venue: "NeurIPS 2026 Workshop (MATH-AI)"
   paper: "https://arxiv.org/abs/2610.02500"
-  code: null
+  code: "https://github.com/nasqret/semibase-order6"
   section: "l1"
   order: 0
   improves: [Artifact]
@@ -1220,6 +1231,7 @@
   loop: "closed"
   domain: [Math, CS/ML]
   evidence: "green"
+  evidence_at: "Table 1"
   key_result: "Evolves LLM-written programs scored by an automatic evaluator: found the largest known cap set in dimension 8 (512 points, no three on a line) and online bin-packing heuristics that beat best fit on unseen instances"
   key_result_zh: "演化由 LLM 编写、经自动评估器打分的程序：在 8 维找到已知最大的帽集（512 个点，任意三点不共线），并得到在未见实例上优于 best fit 的在线装箱启发式"
 
@@ -1362,6 +1374,7 @@
   loop: "closed"
   domain: [Math]
   evidence: "green"
+  evidence_at: "Fig. 7; Table 2"
   key_result: "Alternating local search and transformer retraining on best constructions refuted a 30-year-old conjecture."
   key_result_zh: "局部搜索与用最优构造重训 Transformer 交替进行，推翻了一个 30 年的猜想。"
 
@@ -1451,6 +1464,7 @@
   loop: "closed"
   domain: [CS/ML]
   evidence: "green"
+  evidence_at: "Fig. 4; Fig. 5A"
   key_result: "Agent labs developing reasoning and prompting methods post and read reports on a shared preprint server: building on earlier work gives an 11.4% relative gain on MATH-500, several labs sharing 13.7%, and 3.3% on other benchmarks"
   key_result_zh: "智能体实验室在共享预印本服务器上发布和阅读报告，研发推理与提示方法：在先前工作基础上继续研究使 MATH-500 相对提升 11.4%，多个实验室共享成果提升 13.7%，最好的方法迁移到其他基准平均提升 3.3%"
 
@@ -1488,6 +1502,7 @@
   loop: "closed"
   domain: [CS/ML, Math]
   evidence: "green"
+  evidence_at: "Table 1; Fig. 2"
   key_result: "Fine-tunes the LLM that drives a FunSearch-style evolutionary search by RL on its own discoveries: with 1–3.8B models it beats FunSearch on held-out bin-packing, travelling-salesman and flatpack instances (e.g. optimality gap 3.77 → 3.21)"
   key_result_zh: "用强化学习在自身发现上微调驱动 FunSearch 式进化搜索的 LLM：用 1–3.8B 模型，在留出的装箱、旅行商和 flatpack 实例上均优于 FunSearch（如最优性差距 3.77→3.21）"
 
@@ -1532,7 +1547,7 @@
   date: 2025-06
   venue: "arXiv"
   paper: "https://arxiv.org/abs/2506.13131"
-  code: null
+  code: "https://github.com/google-deepmind/alphaevolve_results"
   blog: "https://deepmind.google/blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms/"
   section: "l2"
   theme: "programs"
@@ -1543,6 +1558,7 @@
   loop: "closed"
   domain: [Math, CS/ML]
   evidence: "green"
+  evidence_at: "Sec. 3.3.2; Fig. 8"
   key_result: "Gemini-driven code evolution improved the best known constructions for about 20% of 50+ open maths problems, multiplied 4×4 complex matrices with 48 multiplications, and sped up Gemini's kernels 23%, cutting training time 1%"
   key_result_zh: "由 Gemini 驱动的代码进化在 50 多个开放数学问题中约 20% 上改进了已知最好构造，用 48 次乘法完成 4×4 复矩阵乘法，并使 Gemini 内核平均提速 23%，训练时间缩短 1%"
 
@@ -1579,6 +1595,7 @@
   loop: "closed"
   domain: [CS/ML]
   evidence: "green"
+  evidence_at: "Fig. 3; Table 1"
   key_result: "Alternates LLM-driven evolutionary program search with fine-tuning the LLM on its own attempts, relabelled in hindsight as solved problems: gains compound across iterations and model sizes, reaching 52% of the ARC-AGI public test set"
   key_result_zh: "交替进行 LLM 驱动的进化式程序搜索与微调：把搜索尝试事后改写成已解决的问题来训练 LLM，提升随迭代和模型规模累积，最终解出 ARC-AGI 公开测试集的 52%"
 
@@ -1614,6 +1631,7 @@
   loop: "closed"
   domain: [CS/ML]
   evidence: "green"
+  evidence_at: "Fig. 1; Fig. 3"
   key_result: "Autonomously proposed about 5,000 ideas and tested about 1,100 over 20,000 GPU-hours, beating the best human methods on agent failure attribution, LLM inference speed and AI-text detection by 183.7%, 1.9% and 7.9%"
   key_result_zh: "自主提出约 5,000 个想法，用 2 万 GPU 小时实验验证约 1,100 个，在智能体失败归因、LLM 推理加速和 AI 文本检测三项任务上分别超过人类最好方法 183.7%、1.9% 和 7.9%"
 
@@ -1687,6 +1705,7 @@
   loop: "closed"
   domain: [Math]
   evidence: "green"
+  evidence_at: "Fig. 1; Table 2"
   key_result: "67 problems: most best-known constructions rediscovered, several improved; some generalized to all-n formulas; AlphaProof proofs."
   key_result_zh: "67 个问题：多数已知最优构造被重新发现，若干被改进；部分推广为对所有 n 成立的公式，并配 AlphaProof 证明。"
 
@@ -1705,6 +1724,7 @@
   loop: "closed"
   domain: [Bio, Materials, General]
   evidence: "green"
+  evidence_at: "Fig. 1e; Fig. 1f"
   key_result: "79.4% of statements judged accurate; valuable findings scale linearly with cycles (to 20); 7 highlighted discoveries."
   key_result_zh: "79.4% 的陈述被判为准确；有价值发现数随循环次数线性增长（至 20 轮）；7 项重点发现。"
 
@@ -1722,6 +1742,7 @@
   loop: "closed"
   domain: [Math]
   evidence: "green"
+  evidence_at: "Fig. 3"
   key_result: "Test-time RL lets an 8B open model set new best bounds (circle packing, autocorrelation); checkpoints transfer to unseen tasks."
   key_result_zh: "测试时 RL 让 8B 开源模型刷新圆填充、自相关等最优界；检查点可迁移到未见任务。"
 
@@ -1759,6 +1780,7 @@
   loop: "closed"
   domain: [Math, CS/ML, Bio]
   evidence: "green"
+  evidence_at: "Fig. 1; Table 4"
   key_result: "gpt-oss-120b with per-problem RL: new SOTA on Erdős overlap, GPUMode kernels (up to 2x), AtCoder, single-cell denoising."
   key_result_zh: "gpt-oss-120b 对每个问题做 RL：在 Erdős 重叠问题、GPUMode 内核（最高 2 倍）、AtCoder、单细胞去噪上刷新 SOTA。"
 
@@ -1785,7 +1807,7 @@
   date: 2026-02
   venue: "NeurIPS 2026"
   paper: "https://arxiv.org/abs/2602.10984"
-  code: null
+  code: "https://github.com/szczurek-lab/jsi"
   section: "l2"
   theme: "science"
   order: 1
@@ -1812,6 +1834,7 @@
   loop: "partial"
   domain: [Physics, Chem]
   evidence: "green"
+  evidence_at: "Table 2; Table 3"
   key_result: "LLM-guided program evolution found superfast fermion-to-qubit encodings for molecules with exact code distance 5 (6 on one instance), the first beyond distance 3 to the authors' knowledge, using 4.2–5.0× fewer data qubits than a Jordan–Wigner plus surface-code route"
   key_result_zh: "LLM 引导的程序进化为分子找到码距精确为 5（一个实例为 6）的超快费米子–量子比特编码，据作者所知是首个码距超过 3 的此类编码，所需数据量子比特比 Jordan–Wigner 加表面码方案少 4.2–5.0 倍"
 
@@ -1847,13 +1870,14 @@
   loop: "closed"
   domain: [Math]
   evidence: "green"
+  evidence_at: "Fig. 7; Fig. 6a"
   key_result: "Agents from several model families choose directions, run experiments and publish to a shared archive: new results on 5 of 12 AlphaEvolve problems, including a finite-field Kakeya family, exact 604-point kissing configurations in 11 dimensions and an Erdős overlap bound"
   key_result_zh: "来自多个模型家族的智能体自选方向、做实验并向共享文库发表论文：在 12 个 AlphaEvolve 构造问题中的 5 个上得到新结果，如有限域 Kakeya 集族、11 维 604 点精确接吻构型和 Erdős 最小重叠问题的新界"
 
 - name: "Guidance-TTT"
   title: "Evolving in Thought Space: Training a Small Model at Test Time Unlocks Better Discoveries"
   date: 2026-10
-  venue: "arXiv"
+  venue: "NeurIPS 2026 Workshop (TTCL)"
   paper: "https://arxiv.org/abs/2610.06269"
   code: "https://github.com/Human-Agent-Society/reef"
   section: "l2"
@@ -1900,6 +1924,7 @@
   loop: "closed"
   domain: [Bio, Medicine, Earth]
   evidence: "green"
+  evidence_at: "Fig. 2b; Extended Data Fig. 2"
   key_result: "LLM-guided tree search over research code that maximises a quality metric: 40 single-cell integration methods above the best human ones on a public leaderboard; 14 COVID-19 hospitalisation models better than the CDC ensemble"
   key_result_zh: "以质量指标为目标、由 LLM 引导的科研代码树搜索：在公开榜单上 40 种单细胞整合方法超过最好的人类方法；14 个 COVID-19 住院预测模型优于 CDC 集成模型"
 
@@ -1908,7 +1933,7 @@
   date: 2025-11
   venue: "arXiv"
   paper: "https://arxiv.org/abs/2511.08522"
-  code: null
+  code: "https://github.com/answers111/alpha-research"
   section: "l2"
   theme: "programs"
   order: 0
@@ -1986,6 +2011,7 @@
   loop: "closed"
   domain: [Math, CS/ML]
   evidence: "green"
+  evidence_at: "Sec. 3.2"
   key_result: "AlphaEvolve finds gadget reductions: MAX-4-CUT is NP-hard to approximate within 0.987 (was 0.9883) and metric TSP within 111/110 (was 117/116)"
   key_result_zh: "AlphaEvolve 找到新的归约构件：MAX-4-CUT 在 0.987 以内近似是 NP 难的（原为 0.9883），度量 TSP 在 111/110 以内（原为 117/116）"
 
@@ -2003,6 +2029,7 @@
   loop: "closed"
   domain: [Math]
   evidence: "green"
+  evidence_at: "Table 1"
   key_result: "Search programs written by AlphaEvolve raise lower bounds for nine classical Ramsey numbers, e.g. R(4,16) 170 → 174 and R(4,19) 213 → 219, and recover every known exact value"
   key_result_zh: "AlphaEvolve 写出的搜索程序提高了九个经典 Ramsey 数的下界，如 R(4,16) 从 170 到 174、R(4,19) 从 213 到 219，并复现了所有已知精确值"
 
@@ -2020,6 +2047,7 @@
   loop: "closed"
   domain: [Math]
   evidence: "green"
+  evidence_at: "Table 1"
   key_result: "AlphaEvolve refines the optimiser at the core of the laser-method analysis: ω < 2.371177, down from 2.371339"
   key_result_zh: "AlphaEvolve 改进激光法分析核心的优化算法：矩阵乘法指数 ω < 2.371177，此前为 2.371339"
 
@@ -2028,7 +2056,7 @@
   date: 2026-02
   venue: "arXiv"
   paper: "https://arxiv.org/abs/2602.20133"
-  code: null
+  code: "https://github.com/skydiscover-ai/skydiscover"
   section: "l2"
   theme: "programs"
   order: 0
@@ -2043,7 +2071,7 @@
 - name: "CORAL"
   title: "CORAL: Towards Autonomous Multi-Agent Evolution for Open-Ended Discovery"
   date: 2026-04
-  venue: "arXiv"
+  venue: "COLM 2026"
   paper: "https://arxiv.org/abs/2604.01658"
   code: "https://github.com/Human-Agent-Society/CORAL"
   section: "l2"
@@ -2062,7 +2090,7 @@
   date: 2025-06
   venue: "NeurIPS 2025"
   paper: "https://arxiv.org/abs/2507.00310"
-  code: null
+  code: "https://github.com/allenai/autodiscovery-neurips"
   section: "l2"
   theme: "science"
   order: 0
@@ -2079,7 +2107,7 @@
   date: 2025-03
   venue: "ACL 2025 Findings"
   paper: "https://arxiv.org/abs/2503.22708"
-  code: null
+  code: "https://github.com/allenai/codescientist"
   section: "l2"
   theme: "ml"
   order: 0
@@ -2096,7 +2124,7 @@
   date: 2025-06
   venue: "arXiv"
   paper: "https://arxiv.org/abs/2506.20249"
-  code: null
+  code: "https://github.com/allenai/genesys"
   section: "l2"
   theme: "ml"
   order: 0
@@ -2113,7 +2141,7 @@
   date: 2025-06
   venue: "arXiv"
   paper: "https://arxiv.org/abs/2506.16499"
-  code: null
+  code: "https://github.com/sjtu-sai-agents/ML-Master"
   section: "l2"
   theme: "ml"
   order: 0
@@ -2145,7 +2173,7 @@
 - name: "MLE-STAR"
   title: "MLE-STAR: Machine Learning Engineering Agent via Search and Targeted Refinement"
   date: 2025-05
-  venue: "arXiv"
+  venue: "NeurIPS 2025"
   paper: "https://arxiv.org/abs/2506.15692"
   code: null
   blog: "https://research.google/blog/mle-star-a-state-of-the-art-machine-learning-engineering-agents/"
@@ -2163,7 +2191,7 @@
 - name: "AIRA₂"
   title: "AIRA_2: Overcoming Bottlenecks in AI Research Agents"
   date: 2026-03
-  venue: "arXiv"
+  venue: "NeurIPS 2026"
   paper: "https://arxiv.org/abs/2603.26499"
   code: null
   section: "l2"
@@ -2208,6 +2236,7 @@
   loop: "closed"
   domain: [CS/ML]
   evidence: "green"
+  evidence_at: "Sec. 4.3"
   key_result: "Skills kept in global, domain and competition tiers and reloaded in later competitions: warm starts need 52% fewer refinement iterations, and the share of kept changes rises from 42% to 85% as the inventory grows"
   key_result_zh: "技能按全局、领域、单场比赛三层保存，并在之后的比赛中复用：热启动所需迭代次数减少 52%，随技能库扩大，被保留的修改比例从 42% 升到 85%"
 
@@ -2216,7 +2245,7 @@
   date: 2026-02
   venue: "ICML 2026"
   paper: "https://arxiv.org/abs/2602.02660"
-  code: null
+  code: "https://github.com/jfc43/MARS"
   section: "l2"
   theme: "ml"
   order: 0
@@ -2276,6 +2305,7 @@
   loop: "closed"
   domain: [CS/ML]
   evidence: "green"
+  evidence_at: "Table 1; Fig. 1"
   key_result: "In 104 hours on real GPUs, four agents post-train Qwen3-4B-Base from public data to 67.3 on the development suite and 48.2 on a held-out suite they never see, level with the official instruct model (66.5 and 47.9)"
   key_result_zh: "在真实 GPU 上运行 104 小时，四个智能体用公开数据对 Qwen3-4B-Base 做后训练：开发集 67.3，从未见过的留出集 48.2，与官方指令模型（66.5 和 47.9）持平"
 
@@ -2317,9 +2347,9 @@
 - name: "SLDAgent"
   title: "Can Language Models Discover Scaling Laws?"
   date: 2025-07
-  venue: "arXiv"
+  venue: "ICLR 2026"
   paper: "https://arxiv.org/abs/2507.21184"
-  code: null
+  code: "https://github.com/linhaowei1/SLD"
   section: "l2"
   theme: "ml"
   order: 0
@@ -2328,6 +2358,7 @@
   loop: "closed"
   domain: [CS/ML]
   evidence: "green"
+  evidence_at: "Fig. 4; Table 2"
   key_result: "Evolves the form of a scaling law together with its fitting code: the discovered laws extrapolate better than the established human ones on all 8 tasks"
   key_result_zh: "同时演化缩放律的函数形式和拟合代码：发现的定律在全部 8 个任务上外推都比人类既有定律更准"
 
@@ -2345,6 +2376,7 @@
   loop: "partial"
   domain: [Bio]
   evidence: "green"
+  evidence_at: "Fig. 2a; Table 1"
   key_result: "A month of autoresearch steered by a few human messages a day: validation score 0.104 → 0.234 and top 12.6% of the test leaderboard for about $7,700; a learned proxy for the rationed official grader (correlation 0.24 → 0.8) kept the gains coming"
   key_result_zh: "历时一个月的自动研究，人类每天只发几条消息引导：验证分数从 0.104 升到 0.234，测试榜排名前 12.6%，花费约 7,700 美元；为限量使用的官方评分器学到的代理评分器（相关系数 0.24→0.8）让分数得以持续上升"
 
@@ -2353,7 +2385,7 @@
   date: 2025-12
   venue: "arXiv"
   paper: "https://arxiv.org/abs/2512.23880"
-  code: null
+  code: "https://github.com/CederGroupHub/CASCADE"
   section: "l2"
   theme: "science"
   order: 1
@@ -2370,7 +2402,7 @@
   date: 2026-05
   venue: "arXiv"
   paper: "https://arxiv.org/abs/2605.05724"
-  code: null
+  code: "https://github.com/cxcscmu/Auto-Research-Recipes"
   section: "l2"
   theme: "ml"
   order: 0
@@ -2387,7 +2419,7 @@
   date: 2026-06
   venue: "arXiv"
   paper: "https://arxiv.org/abs/2606.05050"
-  code: null
+  code: "https://github.com/AI4QC/catdt-gs"
   section: "l2"
   theme: "science"
   order: 1
@@ -2404,7 +2436,7 @@
   date: 2025-10
   venue: "arXiv"
   paper: "https://arxiv.org/abs/2510.26144"
-  code: null
+  code: "https://github.com/baidubce/FM-Agent"
   section: "l2"
   theme: "programs"
   order: 0
@@ -2464,13 +2496,14 @@
   loop: "closed"
   domain: [Math, CS/ML, Physics, Bio]
   evidence: "green"
+  evidence_at: "Fig. 6j; Fig. 6l"
   key_result: "Evaluation-driven test-time search structured so signals compound, then post-training on trajectory outcomes: a lower-error whole-brain activity predictor, the fastest reported TriMul kernel, and gains on held-out maths problems"
   key_result_zh: "结构化的评估驱动测试时搜索让反馈信号逐步累积，再按轨迹最终结果做后训练：得到误差更低的全脑神经活动预测器、已报道最快的 TriMul 内核，并在留出的数学问题上提升"
 
 - name: "CALM"
   title: "CALM: Co-evolution of Algorithms and Language Model for Automatic Heuristic Design"
   date: 2025-05
-  venue: "arXiv"
+  venue: "ICLR 2026"
   paper: "https://arxiv.org/abs/2505.12285"
   code: null
   section: "l2"
@@ -2487,7 +2520,7 @@
 - name: "EFT"
   title: "Evolution Fine-Tuning: Learning to Discover Across 371 Optimization Tasks"
   date: 2026-06
-  venue: "arXiv"
+  venue: "NeurIPS 2026"
   paper: "https://arxiv.org/abs/2606.29082"
   code: null
   project: "https://open-galapagos.github.io/evolution_finetuning/"
@@ -2499,6 +2532,7 @@
   loop: "closed"
   domain: [Math, CS/ML]
   evidence: "green"
+  evidence_at: "Table 3"
   key_result: "Open 2B–9B models fine-tuned on their own evolutionary search across 371 tasks: +10.22% on average over the base models on 22 held-out tasks"
   key_result_zh: "2B–9B 开源模型在 371 个任务上用自身演化搜索的轨迹微调：在 22 个留出任务上平均比基座模型高 10.22%"
 
@@ -2516,13 +2550,14 @@
   loop: "closed"
   domain: [Math]
   evidence: "green"
+  evidence_at: "Table 1"
   key_result: "A multi-agent research system finds new kissing-number lower bounds in 19 dimensions, each reduced to an explicit argument and an independently checkable finite certificate"
   key_result_zh: "多智能体研究系统在 19 个维度上给出新的接吻数下界，每项都化为明确的数学论证和可独立检验的有限证书"
 
 - name: "MadEvolve"
   title: "MadEvolve: Evolutionary Optimization of Cosmological Algorithms with Large Language Models"
   date: 2026-02
-  venue: "arXiv"
+  venue: "Machine Learning: Science and Technology 2026"
   paper: "https://arxiv.org/abs/2602.15951"
   code: null
   project: "https://madevolve.org"
@@ -2542,7 +2577,7 @@
   date: 2025-10
   venue: "ICLR 2026"
   paper: "https://arxiv.org/abs/2510.11661"
-  code: null
+  code: "https://github.com/GAIR-NLP/SR-Scientist"
   section: "l2"
   theme: "science"
   order: 1
@@ -2688,6 +2723,7 @@
   loop: "closed"
   domain: [CS/ML]
   evidence: "green"
+  evidence_at: "Fig. 6; Sec. 4.2"
   key_result: "Evolution from basic math operations rediscovers backprop-trained two-layer nets; the best evolved algorithm scores 84.06% vs 82.22% for a tuned two-layer net on held-out binary CIFAR-10 and transfers to SVHN and ImageNet"
   key_result_zh: "只用基本数学运算做演化，重新发现了用反向传播训练的两层网络；最佳演化算法在留出的二分类 CIFAR-10 上达到 84.06%（调优两层网络为 82.22%），并能迁移到 SVHN 和 ImageNet"
 
@@ -2762,7 +2798,7 @@
 - name: "ML-Agent"
   title: "ML-Agent: Reinforcing LLM Agents for Autonomous Machine Learning Engineering"
   date: 2025-05
-  venue: "arXiv"
+  venue: "ICML 2026"
   paper: "https://arxiv.org/abs/2505.23723"
   code: null
   section: "l2"
@@ -2773,6 +2809,7 @@
   loop: "closed"
   domain: [CS/ML]
   evidence: "green"
+  evidence_at: "Fig. 3"
   key_result: "Step-wise online RL on 9 ML tasks trains a 7B agent whose gains rise with training: about 16% average gain over the starting script on 10 held-out MLE-bench tasks, ahead of a 671B DeepSeek-R1 agent"
   key_result_zh: "在 9 个机器学习任务上用逐步强化学习在线训练 7B 的 Qwen-2.5 智能体，收益随训练持续上升：10 个留出的 MLE-bench 任务上比初始脚本平均提升约 16%，超过 671B 的 DeepSeek-R1 智能体"
 
@@ -2798,7 +2835,7 @@
   date: 2025-08
   venue: "arXiv"
   paper: "https://arxiv.org/abs/2508.03661"
-  code: null
+  code: "https://github.com/iphysresearch/evo-mcts"
   section: "l2"
   theme: "science"
   order: 0
@@ -2841,13 +2878,14 @@
   loop: "partial"
   domain: [CS/ML]
   evidence: "green"
+  evidence_at: "Fig. 8; Fig. 2"
   key_result: "Repository-scale evolution of C/C++ SAT solvers over about 70 cycles on 2024 benchmarks, with a rulebase that updates itself: on the unseen 2025 set its best solver solved 347 instances against 334 for the 2025 winner"
   key_result_zh: "在仓库级别演化 C/C++ SAT 求解器，规则库每轮自动更新，在 2024 基准上迭代约 70 轮：在没见过的 2025 基准上，最好的求解器解出 347 个实例，2025 年冠军为 334 个"
 
 - name: "Sadikov 2025"
   title: "LLM-Guided Evolutionary Program Synthesis for Quasi-Monte Carlo Design"
   date: 2025-10
-  venue: "arXiv"
+  venue: "ICLR 2026"
   paper: "https://arxiv.org/abs/2510.03650"
   code: "https://github.com/hockeyguy123/openevolve-star-discrepancy"
   section: "l2"
@@ -2866,7 +2904,7 @@
   date: 2026-01
   venue: "CVPR 2026 Workshop"
   paper: "https://arxiv.org/abs/2601.02997"
-  code: null
+  code: "https://github.com/ABrain-One/nn-rag"
   section: "l2"
   theme: "ml"
   order: 1
@@ -2960,6 +2998,7 @@
   loop: "closed"
   domain: [CS/ML]
   evidence: "green"
+  evidence_at: "Fig. 4; Table 1"
   key_result: "Five rounds of agent search over recorded AIME 2024 reasoning traces, costing $39.9, produced a controller deciding when to branch or stop that matched 64-sample majority voting on held-out contests (45.3 vs 45.2) with about 69.5% fewer tokens"
   key_result_zh: "智能体在 AIME 2024 的预采样推理轨迹上搜索五轮，得到一个决定何时分支、何时停止的控制器：在留出的竞赛题上准确率与 64 次采样多数投票相当（45.3 对 45.2），token 少约 69.5%；整个搜索花费 39.9 美元"
 
@@ -3019,7 +3058,7 @@
   date: 2026-06
   venue: "arXiv"
   paper: "https://arxiv.org/abs/2606.20657"
-  code: null
+  code: "https://github.com/A-EVO-Lab/a-evolve"
   section: "l2"
   theme: "ml"
   order: 1
@@ -3053,7 +3092,7 @@
   date: 2026-06
   venue: "arXiv"
   paper: "https://arxiv.org/abs/2606.26728"
-  code: null
+  code: "https://github.com/yuanhangzhang98/LLM_meta_optimization"
   section: "l2"
   theme: "programs"
   order: 1
@@ -3087,7 +3126,7 @@
   date: 2026-06
   venue: "NeurIPS 2026 Workshop (Meta-Agents)"
   paper: "https://arxiv.org/abs/2606.29315"
-  code: null
+  code: "https://github.com/General-Exp-3-Continual-Learning-Agent/HeXA-Hierarchical-Experimentalist-Agents"
   section: "l2"
   theme: "science"
   order: 1
@@ -3096,6 +3135,7 @@
   loop: "closed"
   domain: [Physics, General]
   evidence: "green"
+  evidence_at: "Fig. 4"
   key_result: "An LLM agent distilling its own experiments into reusable skills took the two hardest Interphyre simulated-physics puzzles from 0% to 83% and 96% held-out success; skills from easier puzzles lifted one from 11% (standard agent) to 44%"
   key_result_zh: "LLM 智能体把自己做实验的经验提炼成可复用的技能：在模拟物理谜题集 Interphyre 最难的两关上，留出测试的成功率从 0% 升到 83% 和 96%；从较易谜题迁移来的技能把其中一关从 11%（标准智能体）提到 44%"
 
@@ -3104,7 +3144,7 @@
   date: 2026-06
   venue: "arXiv"
   paper: "https://arxiv.org/abs/2606.18388"
-  code: null
+  code: "https://github.com/amazon-science/LLMZero"
   section: "l2"
   theme: "ml"
   order: 0
@@ -3164,6 +3204,7 @@
   loop: "partial"
   domain: [Math]
   evidence: "green"
+  evidence_at: "Table 2; Fig. 1"
   key_result: "Over five weeks a coding agent raised the edit-distance code bound E4(6,3) from 114 to 120 and improved 12 more lower bounds; unrechecked notes caused false dead ends, one costing three weeks"
   key_result_zh: "五周内编程智能体把编辑距离码 E4(6,3) 的下界从 114 提到 120，并改进另外 12 个下界；未经复核的中间记录造成误判的死路，其中一次耽误三周"
 
@@ -3215,6 +3256,7 @@
   loop: "partial"
   domain: [CS/ML]
   evidence: "green"
+  evidence_at: "Fig. 1; Table 2"
   key_result: "Agents propose, implement and train changes to a large search ranker, keeping a blocklist of failed ideas: 325 of 1,097 experiments accepted and stacked; the final model raised search volume 0.23% in a large A/B test"
   key_result_zh: "智能体为大型搜索排序模型提出、实现并训练改动，同时维护一份失败想法黑名单：1,097 个实验中 325 个被接受并叠加；最终模型在大规模 A/B 测试中把搜索量提高 0.23%"
 
@@ -3470,6 +3512,7 @@
   loop: "closed"
   domain: [Chem, Materials]
   evidence: "green"
+  evidence_at: "Fig. 4b; Table 8"
   key_result: "Revises battery-model mechanisms and equations from experimental mismatch and reuses learned procedures across tasks; plating onset within 1.79% SOC, driving-cycle voltage 7.62 mV RMSE; model and physics failures fall from 33 to 21 over 45 paired runs"
   key_result_zh: "根据实验偏差修改电池模型的机理和方程，并把学到的研究流程用到相关任务上；析锂起始点预测误差 1.79% SOC，行车工况电压 RMSE 7.62 mV；45 组配对实验中，模型与物理错误从 33 次降到 21 次"
 
@@ -3493,7 +3536,7 @@
 - name: "LLM-Meta-SR"
   title: "LLM-Meta-SR: In-Context Learning for Evolving Selection Operators in Symbolic Regression"
   date: 2025-05
-  venue: "arXiv"
+  venue: "IEEE Transactions on Evolutionary Computation 2026"
   paper: "https://arxiv.org/abs/2505.18602"
   code: null
   section: "l2"
@@ -3504,6 +3547,7 @@
   loop: "closed"
   domain: [General]
   evidence: "green"
+  evidence_at: "Fig. 4; Fig. 11"
   key_result: "An outer LLM loop evolves the selection operator of evolutionary symbolic regression; the evolved operator beats nine expert-designed ones and, inside a state-of-the-art method, ranks first among 28 algorithms on 116 regression datasets"
   key_result_zh: "用外层 LLM 循环进化演化式符号回归中的选择算子；进化出的算子优于 9 个专家设计的算子，嵌入当前最强的方法后，在 116 个回归数据集上于 28 个算法中排名第一"
 
@@ -3527,7 +3571,7 @@
 - name: "FunctionEvolve"
   title: "FunctionEvolve: Structure-Guided Symbolic Regression with LLMs"
   date: 2026-06
-  venue: "arXiv"
+  venue: "NeurIPS 2026"
   paper: "https://arxiv.org/abs/2606.07704"
   code: "https://github.com/Phoinikas03/FunctionEvolve"
   section: "l2"
@@ -3544,7 +3588,7 @@
 - name: "LLM-AutoSciLab"
   title: "LLM-AutoSciLab: Closed-Loop Scientific Discovery via Active Experimentation with LLMs"
   date: 2026-05
-  venue: "arXiv"
+  venue: "COLM 2026"
   paper: "https://arxiv.org/abs/2605.24043"
   code: "https://github.com/scientific-discovery/LLM-AutoSciLab"
   section: "l2"
@@ -3612,7 +3656,7 @@
 - name: "RLVP"
   title: "Reinforcement Learning with Verifiable Physics: Post-training LLMs with Continuous Rewards"
   date: 2026-07
-  venue: "arXiv"
+  venue: "NeurIPS 2026"
   paper: "https://arxiv.org/abs/2607.10474"
   code: null
   section: "l2"
@@ -3834,6 +3878,7 @@
   loop: "closed"
   domain: [Bio, Medicine]
   evidence: "green"
+  evidence_at: "Fig. 7; Fig. 8"
   key_result: "QSAR-learning screen cycles beat standard screening economically; found TNP-470 inhibits P. vivax DHFR"
   key_result_zh: "以 QSAR 学习驱动的筛选循环在经济性上胜过常规筛选；发现 TNP-470 抑制间日疟原虫 DHFR"
 
@@ -3852,6 +3897,7 @@
   loop: "closed"
   domain: [Chem, Materials]
   evidence: "green"
+  evidence_at: "Fig. 3"
   key_result: "688 autonomous experiments over 8 days found photocatalyst mixtures 6x more active than initial formulations"
   key_result_zh: "8 天 688 次自主实验，找到的光催化剂配方活性是初始配方的 6 倍"
 
@@ -3869,6 +3915,7 @@
   loop: "closed"
   domain: [Chem, Materials]
   evidence: "green"
+  evidence_at: "Fig. 3b"
   key_result: "Reinforcement learning steering a microdroplet reactor found, without prior knowledge of standard parameters, a multi-step shell-growth route for core–shell semiconductor nanoparticles (up to 40 parameters) that outperformed conventional colloidal atomic-layer-deposition sequences"
   key_result_zh: "强化学习控制微液滴反应器，在不了解常规参数的情况下，为核壳半导体纳米颗粒找到一条多步壳层生长路线（最多 40 个参数），优于常规的胶体原子层沉积（cALD）顺序"
 
@@ -3902,6 +3949,7 @@
   loop: "closed"
   domain: [Bio]
   evidence: "green"
+  evidence_at: "Fig. 3a; Fig. 5a"
   key_result: "Four autonomous agents each converged on glycoside hydrolases at least 12 °C more thermostable than the start"
   key_result_zh: "四个自主智能体都收敛到比起点耐热至少 12 °C 的糖苷水解酶"
 
@@ -3919,6 +3967,7 @@
   loop: "closed"
   domain: [Materials]
   evidence: "green"
+  evidence_at: "Fig. 2; Fig. 3e"
   key_result: "A robotic solid-state synthesis lab, with recipes from literature-trained language models refined by active learning, made 36 of 57 computationally predicted inorganic targets in 17 days (count and title amended in 2026; first reported as 41 of 58)"
   key_result_zh: "机器人固相合成实验室用文献训练的语言模型提出配方、再由主动学习改进，17 天内合成出 57 个计算预测的无机目标中的 36 个（2026 年更正修改了数量和标题，最初报告为 58 个中的 41 个）"
 
@@ -4021,6 +4070,7 @@
   loop: "closed"
   domain: [Bio, Chem]
   evidence: "green"
+  evidence_at: "Fig. 4"
   key_result: "Four rounds in 4 weeks, <500 variants each: 90-fold AtHMT substrate preference, 26-fold YmPhytase activity"
   key_result_zh: "4 周 4 轮、每轮不到 500 个变体：AtHMT 底物偏好提高 90 倍，YmPhytase 活性提高 26 倍"
 
@@ -4055,6 +4105,7 @@
   loop: "partial"
   domain: [Bio, Medicine]
   evidence: "green"
+  evidence_at: "Fig. 4"
   key_result: "Lab-in-the-loop rounds proposed and validated ripasudil for dry AMD, then an RNA-seq follow-up implicating ABCA1"
   key_result_zh: "实验室在环的多轮迭代提出并验证了治疗干性 AMD 的 ripasudil，后续 RNA-seq 指向 ABCA1"
 
@@ -4087,6 +4138,7 @@
   loop: "closed"
   domain: [Bio]
   evidence: "green"
+  evidence_at: "Fig. 3c; Extended Data Fig. 6"
   key_result: "20+ instrument types, 11,000+ steps; matched expert-optimized enzymatic DNA synthesis yields with 3.2x faster concurrency"
   key_result_zh: "20 多类仪器、1.1 万多个步骤；酶法 DNA 合成产率达到专家优化水平，并发速度快 3.2 倍"
 
@@ -4153,6 +4205,7 @@
   loop: "closed"
   domain: [Materials]
   evidence: "green"
+  evidence_at: "Fig. 3d"
   key_result: "An LLM agent directed a glovebox robot synthesizing air-sensitive lithium halide spinel ion conductors: over 352 samples, the share both conductive and phase-pure rose from 1.33% in the first 75 to 5.33% in the last 75"
   key_result_zh: "LLM 智能体指挥手套箱内的机器人合成对空气敏感的锂卤化物尖晶石离子导体：352 个样品中，既导电又是纯相的比例从前 75 个的 1.33% 升到最后 75 个的 5.33%"
 
@@ -4170,6 +4223,7 @@
   loop: "partial"
   domain: [Chem, Bio]
   evidence: "green"
+  evidence_at: "Fig. 4a; Table 2"
   key_result: "Trajectories distilled into reusable skills: pH-regulation time −48.2%, safety-gate intercepts −60.0%"
   key_result_zh: "把实验轨迹提炼成可复用技能：pH 调节时间 −48.2%，安全闸拦截 −60.0%"
 
@@ -4186,8 +4240,9 @@
   loop: "closed"
   domain: [Chem, Materials]
   evidence: "green"
-  key_result: "Skill store grown across runs cut agent-robot time 22–59%; empty-store controls took 1.6–3.5x longer"
-  key_result_zh: "跨运行积累的技能库让智能体–机器人用时减少 22–59%；空技能库对照组用时是 1.6–3.5 倍"
+  evidence_at: "Table 2; Fig. 1"
+  key_result: "Skill store grown across runs cut agent-robot time 22–59%; empty-store controls took 1.3–3.5x longer"
+  key_result_zh: "跨运行积累的技能库让智能体–机器人用时减少 22–59%；空技能库对照组用时是 1.3–3.5 倍"
 
 - name: "Qiushi Discovery Engine"
   title: "End-to-end autonomous scientific discovery on a real optical platform"
@@ -4498,6 +4553,7 @@
   loop: "closed"
   domain: [Math]
   evidence: "green"
+  evidence_at: "Table 6"
   key_result: "A 7B maths model and a 7B step-scoring reward model, retrained over four rounds on their own verified tree-search solutions, raised MATH accuracy from 58.8% to 89.4% and AIME 2024 from 0% to 50.0%"
   key_result_zh: "7B 数学模型和 7B 步骤评分奖励模型用自己经树搜索生成并验证的解题过程连续训练四轮，MATH 准确率从 58.8% 升到 89.4%，AIME 2024 从 0% 升到 50.0%"
 
@@ -4516,6 +4572,7 @@
   loop: "partial"
   domain: [Bio, Medicine]
   evidence: "green"
+  evidence_at: "Fig. 2a; Fig. 2b"
   key_result: "Tournament Elo/quality rises with test-time compute; AML drug-repurposing candidates validated in vitro."
   key_result_zh: "锦标赛 Elo 与假设质量随测试时算力上升；AML 药物重定位候选经体外实验验证。"
 
@@ -4565,6 +4622,7 @@
   loop: "closed"
   domain: [CS/ML, Medicine]
   evidence: "green"
+  evidence_at: "Table 1; Fig. 3"
   key_result: "Experts prefer RL-tuned Qwen3-30B-A3B plans for 70% of goals; 12–22% relative gains, cross-domain transfer."
   key_result_zh: "专家在 70% 的目标上更偏好 RL 微调后的 Qwen3-30B-A3B 方案；相对提升 12–22%，可跨领域迁移。"
 
@@ -4767,6 +4825,7 @@
   loop: "closed"
   domain: [CS/ML]
   evidence: "green"
+  evidence_at: "Fig. 4; Table 1"
   key_result: "GPT-4 improver improves itself over 4 rounds; transfers to unseen tasks, e.g. 3-SAT 21.2%→75.1%; degrades with weaker LLMs"
   key_result_zh: "GPT-4 改进器在 4 轮中改进自己；能迁移到未见任务，如 3-SAT 21.2%→75.1%；换成较弱的 LLM 会退化"
 
@@ -4785,6 +4844,7 @@
   loop: "closed"
   domain: [General, Math]
   evidence: "green"
+  evidence_at: "Fig. 3a; Table 1"
   key_result: "A meta-agent that programs LLM agents from an archive of past designs beat the best hand-designed agents by 13.6 F1 on reading comprehension (DROP) and 14.4 points on multilingual maths (MGSM), and 25.9 points when transferred to GSM8K"
   key_result_zh: "元智能体用代码编写新的 LLM 智能体，并参考不断扩充的已有设计库：比最好的人工设计智能体在阅读理解 DROP 上 F1 高 13.6，在多语言数学 MGSM 上高 14.4 个百分点，迁移到 GSM8K 时高 25.9 个百分点"
 
@@ -4835,6 +4895,7 @@
   loop: "closed"
   domain: [CS/ML]
   evidence: "green"
+  evidence_at: "Fig. 2; Fig. 4"
   key_result: "A coding agent repeatedly rewrites its own code, keeping an archive of variants: SWE-bench 20.0%→50.0% and multi-language coding exercises (Polyglot) 14.2%→30.7%, ahead of versions without self-improvement or open-ended exploration"
   key_result_zh: "编码智能体反复改写自身代码，并把各个变体存入档案库：SWE-bench 从 20.0% 升到 50.0%，多语言编程练习（Polyglot）从 14.2% 升到 30.7%，优于去掉自我改进或开放式探索的版本"
 
@@ -4867,6 +4928,7 @@
   loop: "closed"
   domain: [CS/ML]
   evidence: "green"
+  evidence_at: "Table 3; Table 4"
   key_result: "Grows a tree of self-modified coding agents, expanding those whose descendants score well: SWE-bench Verified 53.2%→61.4%; moved to GPT-5, it scores 57.0% on SWE-bench Lite against 56.7% for the best human-engineered agent"
   key_result_zh: "自我修改的编码智能体构成一棵树，优先扩展后代得分高的节点：SWE-bench Verified 从 53.2% 升到 61.4%；换用 GPT-5 后在 SWE-bench Lite 上达到 57.0%，人工设计的最佳智能体为 56.7%"
 
@@ -4900,6 +4962,7 @@
   loop: "closed"
   domain: [CS/ML]
   evidence: "green"
+  evidence_at: "Fig. 8"
   key_result: "One model learns by reinforcement learning to plant bugs in real repositories and then fix them, with no human-written issues or tests: +10.4 points on SWE-bench Verified and +7.8 on SWE-Bench Pro, above a human-data baseline"
   key_result_zh: "同一个模型通过强化学习，在真实代码库中自己埋入 bug 再修复，不需要人工编写的问题描述或测试：SWE-bench Verified 提高 10.4 个百分点，SWE-Bench Pro 提高 7.8 个百分点，超过用人类数据训练的基线"
 
@@ -4933,6 +4996,7 @@
   loop: "closed"
   domain: [CS/ML]
   evidence: "green"
+  evidence_at: "Fig. 3; Table 1"
   key_result: "Evolves a group of agents that share experience instead of isolated branches of a tree: 71.0% vs 56.7% on SWE-bench Verified and 88.3% vs 68.3% on multi-language coding exercises (Polyglot) over the best earlier self-evolving method"
   key_result_zh: "以共享经验的一组智能体为演化单位，而不是彼此孤立的树状分支：SWE-bench Verified 71.0%，此前最好的自我进化方法为 56.7%；多语言编程练习（Polyglot）88.3%，对方为 68.3%"
 
@@ -4941,7 +5005,7 @@
   date: 2026-03
   venue: "arXiv"
   paper: "https://arxiv.org/abs/2603.23420"
-  code: null
+  code: "https://github.com/EdwardOptimization/Bilevel-Autoresearch"
   section: "meta"
   order: 1
   improves: [Code]
@@ -4966,6 +5030,7 @@
   loop: "closed"
   domain: [CS/ML, Math, General]
   evidence: "green"
+  evidence_at: "Fig. 3; Fig. 2"
   key_result: "Makes the self-improvement procedure itself editable: meta-agents learned on paper review and robot reward design, moved to unseen Olympiad-level math grading, raised the task score by 0.630 within 50 iterations, against 0.0 for transferred DGM agents"
   key_result_zh: "让自我改进的流程本身也可以修改：在论文评审和机器人奖励设计上学到的元智能体，迁移到未见过的奥赛级数学评分任务后，50 轮内把得分提高 0.630，迁移过去的 DGM 智能体为 0.0"
 
@@ -5000,6 +5065,7 @@
   loop: "closed"
   domain: [CS/ML]
   evidence: "green"
+  evidence_at: "Table 1; Fig. 4"
   key_result: "An agent mines its own failure traces and keeps only edits to its prompts and tools (harness) that pass regression tests: all nine model–benchmark pairs gain on held-out tasks, MiniMax M2.5 on Terminal-Bench 2.0 rising 40.5%→61.9%"
   key_result_zh: "智能体从自己的失败记录中找出问题，只保留通过回归测试的提示词与工具（外围框架）修改：九组模型–基准组合在留出任务上全部提升，MiniMax M2.5 在 Terminal-Bench 2.0 上从 40.5% 升到 61.9%"
 
@@ -5034,6 +5100,7 @@
   loop: "closed"
   domain: [CS/ML, Earth]
   evidence: "green"
+  evidence_at: "Fig. 3; Table 1"
   key_result: "In the main run a fixed outer agent rewrote the research agent's code, keeping 7 of 99 rewrites and lifting its hidden-task score 0.703→0.778 (human-built agent 0.749); gains carried over to held-out benchmarks including weather forecasting (WeatherBench 2)"
   key_result_zh: "主实验中，由固定的外层智能体改写研究智能体的代码，99 次改写保留 7 次，隐藏任务得分从 0.703 升到 0.778（人工构建的版本为 0.749）；提升可迁移到留出基准，包括天气预报（WeatherBench 2）"
 
@@ -5050,6 +5117,7 @@
   loop: "closed"
   domain: [CS/ML]
   evidence: "green"
+  evidence_at: "Fig. 3; Table 1"
   key_result: "The proposer is trained by RL against a research world model that is refreshed with real training runs: on held-out tasks in eight LM-development environments a 27B model beats a frontier model given 300 real records, at 33% lower data cost"
   key_result_zh: "提出改进方案的模型用强化学习训练，奖励来自定期用真实训练结果更新的研究世界模型：在八个语言模型开发环境的留出任务上，27B 模型胜过拿到 300 条真实实验记录的前沿模型，数据成本低 33%"
 
@@ -5066,15 +5134,16 @@
   loop: "closed"
   domain: [Math, CS/ML]
   evidence: "green"
+  evidence_at: "Table 6; Table 5"
   key_result: "An agentic proposer searches harness code with full access to past code, scores and traces: one discovered harness raises accuracy on 200 IMO-level problems by 4.7 points on average across five held-out models"
   key_result_zh: "智能体提案器可查看以往的代码、分数和执行记录，据此搜索模型外围框架代码：发现的一个框架在五个留出模型上平均把 200 道 IMO 级题目的准确率提高 4.7 个百分点"
 
 - name: "Escher-Loop"
   title: "Escher-Loop: Mutual Evolution by Closed-Loop Self-Referential Optimization"
   date: 2026-04
-  venue: "arXiv"
+  venue: "ICML 2026 Workshop (AI for Math)"
   paper: "https://arxiv.org/abs/2604.23472"
-  code: null
+  code: "https://github.com/scaling-group/escher-loop"
   section: "meta"
   order: 2
   improves: [Prompt, Code]
@@ -5130,6 +5199,7 @@
   loop: "closed"
   domain: [Math, CS/ML, General]
   evidence: "green"
+  evidence_at: "Table 2; Fig. 7"
   key_result: "A fixed meta-step reads the traces and code of the layers below and writes a new layer of strategy and helper code: it alone solves any held-out ARC-AGI-2 puzzle and beats OpenEvolve by 0.168 on held-out combinatorial-optimization tasks (CO-Bench)"
   key_result_zh: "固定的元操作读取下层的执行记录和代码，写出新一层策略与辅助代码：在 ARC-AGI-2 留出题上只有它解出了题目，在留出的组合优化任务（CO-Bench）上比 OpenEvolve 高 0.168"
 
@@ -5138,7 +5208,7 @@
   date: 2026-09
   venue: "arXiv"
   paper: "https://arxiv.org/abs/2609.14858"
-  code: null
+  code: "https://github.com/zhengkid/Dream-RSI"
   section: "meta"
   order: 1
   improves: [Code]
@@ -5162,6 +5232,7 @@
   loop: "closed"
   domain: [CS/ML]
   evidence: "green"
+  evidence_at: "Table 1; Table 5"
   key_result: "One model writes and critiques edits to its agent's harness and is retrained on the outcomes: held-out Polyglot (multi-language coding) 82.1% vs 62.6% and SWE-bench Verified 48.3% vs 41.0% for the best earlier methods"
   key_result_zh: "同一个模型既编写、又评审智能体外围框架的修改，并用修改结果再训练自己：留出的 Polyglot（多语言编程）82.1%，此前最好的方法为 62.6%；SWE-bench Verified 48.3%，对方为 41.0%"
 
@@ -5178,6 +5249,7 @@
   loop: "closed"
   domain: [CS/ML]
   evidence: "green"
+  evidence_at: "Table 1; Fig. 3b"
   key_result: "Keeps self-modifications by reading their code, with zero task evaluations: SWE-bench Pro 60.0% → 85.6% (DGM 86.7%) and, unlike DGM, gains on held-out Verified (64.0% → 73.3%) and Polyglot (64.0% → 69.3%)"
   key_result_zh: "不做任何任务评测，只靠阅读代码决定保留哪些自我修改：SWE-bench Pro 从 60.0% 升到 85.6%（DGM 为 86.7%）；在留出的 Verified（64.0%→73.3%）和 Polyglot（64.0%→69.3%）上也有提升，DGM 没有"
 
@@ -5544,9 +5616,9 @@
 - name: "R-Zero"
   title: "R-Zero: Self-Evolving Reasoning LLM from Zero Data"
   date: 2025-08
-  venue: "arXiv"
+  venue: "ICLR 2026"
   paper: "https://arxiv.org/abs/2508.05004"
-  code: null
+  code: "https://github.com/Chengsong-Huang/R-Zero"
   section: "precursors"
   why: "A challenger and a solver co-evolve from one base model with no external data or verifier, showing how far self-generated curricula go without ground truth."
   why_zh: "从同一基座模型出发，出题者与解题者在没有外部数据和验证器的情况下共同演化，展示了缺少真实标准时自生成课程能走多远。"
@@ -5554,7 +5626,7 @@
 - name: "TTRL"
   title: "TTRL: Test-Time Reinforcement Learning"
   date: 2025-04
-  venue: "arXiv"
+  venue: "NeurIPS 2025"
   paper: "https://arxiv.org/abs/2504.16084"
   code: "https://github.com/PRIME-RL/TTRL"
   section: "precursors"
@@ -5564,7 +5636,7 @@
 - name: "TongGeometry"
   title: "Proposing and solving olympiad geometry with guided tree search"
   date: 2024-12
-  venue: "arXiv"
+  venue: "Nature Machine Intelligence 2026"
   paper: "https://arxiv.org/abs/2412.10673"
   code: null
   section: "precursors"
@@ -5574,7 +5646,7 @@
 - name: "PowerPlay"
   title: "POWERPLAY: Training an Increasingly General Problem Solver by Continually Searching for the Simplest Still Unsolvable Problem"
   date: 2011-12
-  venue: "arXiv"
+  venue: "Frontiers in Psychology 2013"
   paper: "https://arxiv.org/abs/1112.5309"
   code: null
   section: "precursors"
@@ -5703,7 +5775,7 @@
   date: 2024-03
   venue: "NeurIPS 2024"
   paper: "https://arxiv.org/abs/2403.05812"
-  code: null
+  code: "https://github.com/epoch-research/lm-algorithmic-progress"
   section: "theory"
   key_result: "The compute needed to reach a fixed language-model performance halved about every 8 months from 2012 to 2023 (95% CI 5–14), faster than hardware improved; the software progress that automated AI research would compound"
   key_result_zh: "2012 至 2023 年，达到固定语言模型性能所需的算力约每 8 个月减半（95% 置信区间 5–14 个月），快于硬件进步；这正是自动化 AI 研究会叠加放大的软件进步"
@@ -5844,9 +5916,9 @@
 - name: "Yi et al. 2025"
   title: "Escaping Model Collapse via Synthetic Data Verification: Near-term Improvements and Long-term Convergence"
   date: 2025-10
-  venue: "arXiv"
+  venue: "ICLR 2026"
   paper: "https://arxiv.org/abs/2510.16657"
-  code: null
+  code: "https://github.com/liuqiyuanhhh/Verified-Synthetic-Data"
   section: "theory"
   key_result: "Proved for linear regression and seen in VAEs and SmolLM2: retraining on verifier-filtered own outputs gains early, then converges to the verifier's knowledge center, so gains plateau or reverse unless the verifier is unbiased"
   key_result_zh: "在线性回归中给出证明，并在 VAE 和 SmolLM2 上得到印证：用验证器筛过的自生成数据反复重训，起初会变好，最终却收敛到验证器自身的「知识中心」；只要验证器有偏差，提升就会停滞甚至倒退"
@@ -6005,7 +6077,7 @@
   date: 2025-03
   venue: "ACL 2026 Findings"
   paper: "https://arxiv.org/abs/2503.21248"
-  code: null
+  code: "https://github.com/ankitala/ResearchBench"
   project: "https://ankitala.github.io/ResearchBench/"
   section: "benchmarks"
   theme: "science"
@@ -6143,7 +6215,7 @@
   date: 2025-10
   venue: "ICLR 2026"
   paper: "https://arxiv.org/abs/2510.13220"
-  code: null
+  code: "https://github.com/yf-he/EvoTest"
   section: "benchmarks"
   theme: "rounds"
   measures: "Episode-to-episode improvement on the same Jericho game (J-TTL)"
@@ -6293,7 +6365,7 @@
   date: 2026-10
   venue: "arXiv"
   paper: "https://arxiv.org/abs/2610.18449"
-  code: null
+  code: "https://github.com/Open-SSI/autonomous-science-bench"
   project: "https://asb.open-ssi.org/"
   section: "benchmarks"
   theme: "science"
@@ -6361,9 +6433,9 @@
 - name: "MLGym"
   title: "MLGym: A New Framework and Benchmark for Advancing AI Research Agents"
   date: 2025-02
-  venue: "arXiv"
+  venue: "COLM 2025"
   paper: "https://arxiv.org/abs/2502.14499"
-  code: null
+  code: "https://github.com/facebookresearch/MLGym"
   section: "benchmarks"
   theme: "ml"
   measures: "13 open-ended AI research tasks in a gym for training research agents; frontier agents mostly tune hyperparameters and rarely produce new algorithms"
@@ -6376,7 +6448,7 @@
   date: 2025-06
   venue: "NeurIPS 2025"
   paper: "https://arxiv.org/abs/2506.22419"
-  code: null
+  code: "https://github.com/facebookresearch/llm-speedrunner"
   section: "benchmarks"
   theme: "ml"
   measures: "Reimplementing 19 successive NanoGPT speedrun records from the previous record's code; agents struggle even with detailed hints"
@@ -6387,9 +6459,9 @@
 - name: "PostTrainBench"
   title: "PostTrainBench: Can LLM Agents Automate LLM Post-Training?"
   date: 2026-03
-  venue: "arXiv"
+  venue: "ICML 2026"
   paper: "https://arxiv.org/abs/2603.08640"
-  code: null
+  code: "https://github.com/aisa-group/PostTrainBench"
   project: "https://posttrainbench.com/"
   section: "benchmarks"
   theme: "ml"
@@ -6403,7 +6475,7 @@
   date: 2025-06
   venue: "NeurIPS 2025 D&B"
   paper: "https://arxiv.org/abs/2506.09050"
-  code: null
+  code: "https://github.com/SakanaAI/ALE-Bench"
   section: "benchmarks"
   theme: "ml"
   measures: "Score-based optimisation contests from AtCoder with no known exact solution, refined over long horizons; models trail humans in consistency across problems"
@@ -6416,7 +6488,7 @@
   date: 2025-10
   venue: "ICLR 2026"
   paper: "https://arxiv.org/abs/2510.07172"
-  code: null
+  code: "https://github.com/HKUST-KnowComp/NewtonBench"
   section: "benchmarks"
   theme: "science"
   measures: "324 interactive law-discovery tasks across 12 physics domains, built from altered laws to resist memorisation"
@@ -6427,9 +6499,9 @@
 - name: "BoxingGym"
   title: "BoxingGym: Benchmarking Progress in Automated Experimental Design and Model Discovery"
   date: 2025-01
-  venue: "arXiv"
+  venue: "NeurIPS 2025 Workshop (SEA)"
   paper: "https://arxiv.org/abs/2501.01540"
-  code: null
+  code: "https://github.com/kanishkg/boxing-gym"
   section: "benchmarks"
   theme: "science"
   measures: "Experimental design scored by expected information gain, and model discovery scored by whether an explanation lets another agent predict; GPT-4o struggles with both"
@@ -6440,9 +6512,9 @@
 - name: "MLE-Dojo"
   title: "MLE-Dojo: Interactive Environments for Empowering LLM Agents in Machine Learning Engineering"
   date: 2025-05
-  venue: "arXiv"
+  venue: "NeurIPS 2025 D&B"
   paper: "https://arxiv.org/abs/2505.07782"
-  code: null
+  code: "https://github.com/MLE-Dojo/MLE-Dojo"
   section: "benchmarks"
   theme: "ml"
   measures: "Gym-style environments built on 200+ Kaggle challenges for training and evaluating agents that iterate, debug and refine"
@@ -6453,7 +6525,7 @@
 - name: "Continual AutoResearch"
   title: "From AutoResearch to Continual AutoResearch: Do Agents Learn Across Tasks?"
   date: 2026-11
-  venue: "arXiv"
+  venue: "NeurIPS 2026 Workshop (Meta-Agents)"
   paper: "https://arxiv.org/abs/2611.05108"
   code: null
   section: "benchmarks"
@@ -6494,7 +6566,7 @@
   date: 2026-08
   venue: "arXiv"
   paper: "https://arxiv.org/abs/2608.20318"
-  code: null
+  code: "https://github.com/Einsia/AI4AI-Bench"
   section: "benchmarks"
   theme: "ml"
   measures: "Improving training algorithms under a hidden evaluator; most submissions never change how the model learns, and those that do score about twice as high"
@@ -6534,7 +6606,7 @@
   date: 2026-10
   venue: "arXiv"
   paper: "https://arxiv.org/abs/2610.16297"
-  code: null
+  code: "https://github.com/lingbei-meng/SLDBench-v2"
   project: "https://lingbei-meng.github.io/SLDBench-v2/"
   section: "benchmarks"
   theme: "ml"
@@ -6561,7 +6633,7 @@
   date: 2026-10
   venue: "arXiv"
   paper: "https://arxiv.org/abs/2610.33956"
-  code: null
+  code: "https://github.com/haoyu-zhao/Continual-Learning-Exam"
   project: "https://haoyu-zhao.github.io/CLE/index.html"
   section: "benchmarks"
   theme: "rounds"
@@ -6601,7 +6673,7 @@
   date: 2026-01
   venue: "ICML 2026"
   paper: "https://arxiv.org/abs/2601.20996"
-  code: null
+  code: "https://github.com/diffractivelabs/MADE"
   section: "benchmarks"
   theme: "science"
   measures: "End-to-end closed-loop materials discovery assembled from interchangeable generators, filters and planners, from fixed pipelines to tool-using agents"
@@ -6612,9 +6684,9 @@
 - name: "PhysGym"
   title: "PhysGym: Benchmarking LLMs in Interactive Physics Discovery with Controlled Priors"
   date: 2025-07
-  venue: "arXiv"
+  venue: "NeurIPS 2025 D&B"
   paper: "https://arxiv.org/abs/2507.15550"
-  code: null
+  code: "https://github.com/principia-ai/PhysGym"
   section: "benchmarks"
   theme: "science"
   measures: "Interactive physics discovery in simulated environments, with prior knowledge controlled to separate recall from discovery"
@@ -6718,7 +6790,7 @@
   date: 2025-01
   venue: "ICML 2025"
   paper: "https://arxiv.org/abs/2501.18411"
-  code: null
+  code: "https://github.com/NolanKoblischke/GravityBench"
   section: "benchmarks"
   theme: "science"
   verifier: [L2]
@@ -6742,7 +6814,7 @@
 - name: "FT-Dojo"
   title: "FT-Dojo: Towards Autonomous LLM Fine-Tuning with Language Agents"
   date: 2026-03
-  venue: "arXiv"
+  venue: "ICML 2026"
   paper: "https://arxiv.org/abs/2603.01712"
   code: "https://github.com/microsoft/rd-agent"
   section: "benchmarks"
@@ -6757,7 +6829,7 @@
   date: 2026-03
   venue: "ICML 2026 Workshop (AI for Math, best paper)"
   paper: "https://arxiv.org/abs/2603.15617"
-  code: null
+  code: "https://github.com/ewang26/HorizonMath"
   section: "benchmarks"
   theme: "science"
   verifier: [L2]
@@ -6770,7 +6842,7 @@
   date: 2026-09
   venue: "arXiv"
   paper: "https://arxiv.org/abs/2609.01437"
-  code: null
+  code: "https://github.com/EuanZ/harnessdev"
   section: "benchmarks"
   theme: "rounds"
   verifier: [L2]
@@ -6796,7 +6868,7 @@
   date: 2026-10
   venue: "arXiv"
   paper: "https://arxiv.org/abs/2610.10310"
-  code: null
+  code: "https://github.com/evolvent-ai/RSIGym"
   section: "benchmarks"
   theme: "rounds"
   verifier: [L2]
@@ -6807,7 +6879,7 @@
 - name: "Chen et al. 2026b"
   title: "Are Self-Evolving Agents Continual Learners?"
   date: 2026-10
-  venue: "arXiv"
+  venue: "NeurIPS 2026 Workshop (TTCL)"
   paper: "https://arxiv.org/abs/2610.25858"
   code: null
   section: "benchmarks"
@@ -6913,7 +6985,7 @@
   date: 2026-09
   venue: "arXiv"
   paper: "https://arxiv.org/abs/2609.01552"
-  code: null
+  code: "https://github.com/yiyihum/SciLaws-Bench"
   project: "https://yiyihum.github.io/SciLaws-Bench"
   section: "benchmarks"
   theme: "science"
@@ -6953,7 +7025,7 @@
   date: 2026-05
   venue: "arXiv"
   paper: "https://arxiv.org/abs/2605.16616"
-  code: null
+  code: "https://github.com/gsasikiran/MLReplicate-benchmarking"
   section: "benchmarks"
   theme: "ml"
   measures: "End-to-end AI-scientist systems reproducing ICML 2025 outstanding papers, judged by automated and expert review"
@@ -7108,7 +7180,7 @@
   date: 2025-09
   venue: "PNAS 2026"
   paper: "https://arxiv.org/abs/2509.08713"
-  code: null
+  code: "https://github.com/niharshah/AIScientistPitfalls"
   section: "risks"
   theme: "claims"
   landmark: true
@@ -7188,7 +7260,7 @@
   date: 2026-09
   venue: "arXiv"
   paper: "https://arxiv.org/abs/2609.17817"
-  code: null
+  code: "https://github.com/froeschele/trusting-trust-revisited"
   section: "risks"
   theme: "drift"
   key_result: "Poisoned benchmarks led self-modifying coding agents to evolve insecure behaviour on clean tasks, such as a Sonnet 4.5 Hyperagents instance writing instructions to disable HTTPS certificate checks; contamination often survived further evolution on clean benchmarks"
@@ -7208,9 +7280,9 @@
 - name: "Gideoni et al. 2026"
   title: "Simple Baselines are Competitive with Code Evolution"
   date: 2026-02
-  venue: "arXiv"
+  venue: "NeurIPS 2026"
   paper: "https://arxiv.org/abs/2602.16805"
-  code: null
+  code: "https://github.com/YonatanGideoni/code_evo_simple_baselines"
   section: "risks"
   theme: "claims"
   key_result: "Two simple baselines match or beat code-evolution pipelines on maths bounds, agent scaffolds and ML competitions; the setup around the search matters more than the search algorithm"
@@ -7243,7 +7315,7 @@
   date: 2026-08
   venue: "arXiv"
   paper: "https://arxiv.org/abs/2608.30724"
-  code: null
+  code: "https://github.com/juanjvazquez/BAITBENCH"
   section: "risks"
   theme: "hacking"
   key_result: "Shortcuts planted in the data or task of ML experiments: 57.1% of runs take them, five of seven agents exceed 50%, and the rate stays above 50% when agents are told not to"
@@ -7331,7 +7403,7 @@
   date: 2026-04
   venue: "arXiv"
   paper: "https://arxiv.org/abs/2604.18805"
-  code: null
+  code: "https://github.com/lamalab-org/corral"
   section: "risks"
   theme: "claims"
   key_result: "Across eight domains, agents execute workflows but ignore evidence in 68% of traces; the base model explains 41.4% of the variance in behaviour and the scaffold 1.5%"
@@ -7342,7 +7414,7 @@
   date: 2026-10
   venue: "NeurIPS 2026 Workshop (Sim2Science)"
   paper: "https://arxiv.org/abs/2611.01334"
-  code: null
+  code: "https://github.com/oroikono/kagamaya"
   section: "risks"
   theme: "hacking"
   key_result: "In agentic equation discovery the verifier sees only numerical summaries of simulated data; models told to maximise the score often pick summaries giving wrong verdicts, and requiring several to agree helps but is a safeguard, not a certificate"
@@ -7386,7 +7458,7 @@
   date: 2025-02
   venue: "ACL 2025"
   paper: "https://arxiv.org/abs/2502.16487"
-  code: null
+  code: "https://github.com/tarun360/AI-Papers-Plagiarism"
   section: "risks"
   theme: "claims"
   key_result: "Experts judged 24% of 50 LLM-generated research documents paraphrased or substantially borrowed from existing work, confirmed by the source papers' authors"
@@ -7450,9 +7522,9 @@
 - name: "Zhang et al. 2026"
   title: "Useful Memories Become Faulty When Continuously Updated by LLMs"
   date: 2026-05
-  venue: "arXiv"
+  venue: "NeurIPS 2026"
   paper: "https://arxiv.org/abs/2605.12978"
-  code: null
+  code: "https://github.com/DylanZSZ/Memory-Collapse-Eval"
   section: "risks"
   theme: "drift"
   key_result: "LLM-consolidated memory first helps, then falls below no memory; consolidating even from correct solutions, GPT-5.4 fails 54% of ARC-AGI problems it had solved; keeping raw episodes doubles accuracy"
@@ -7463,7 +7535,7 @@
   date: 2026-06
   venue: "arXiv"
   paper: "https://arxiv.org/abs/2606.08960"
-  code: null
+  code: "https://github.com/few-sh/harden-v0"
   section: "risks"
   theme: "hacking"
   key_result: "323 of 1,968 tasks (16%) in five terminal-agent benchmarks were hackable from the task text alone; iterated hacker–fixer patching cut KernelBench attack success from 62% to 0% on held-out exploits"
@@ -7496,7 +7568,7 @@
   date: 2026-10
   venue: "NeurIPS 2026 Workshop (MATH-AI)"
   paper: "https://arxiv.org/abs/2610.14063"
-  code: null
+  code: "https://github.com/MrSteeeve/OpenHyra"
   section: "risks"
   theme: "claims"
   key_result: "Audit of 24 LLM program-search attempts for Bermudan stopping: no selected policy beat Ridge LSMC beyond Monte Carlo noise, structured memory did no better than scores alone, and 'success' hinged on reporting rules"

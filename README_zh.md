@@ -20,7 +20,7 @@
 ## 目录
 
 - **概览**：[动态](#动态) · [观点](#观点) · [全景](#全景) · [推荐阅读](#推荐阅读) · [收录范围与标注](#收录范围与标注)
-- **导读**：[路线图](roadmap/zh/README.md)，分十站的阅读路线 · [按会议与期刊浏览论文](papers/README.md)，按会议、期刊或年份归档的全部论文 · [按领域浏览](topics/zh/README.md)，按领域重新归类的列表，金融和经济学各自单独成页
+- **导读**：[路线图](roadmap/zh/README.md)，分十站的阅读路线 · [按会议与期刊浏览论文](papers/README.md)，按会议、期刊或年份归档的全部论文，另有 [BibTeX](papers/papers.bib) 和 [JSON](papers/papers.json) 格式 · [按领域浏览](topics/zh/README.md)，按领域重新归类的列表，金融和经济学各自单独成页
 - **论文列表**
   - [L1：形式化验证循环](#l1形式化验证循环)
   - [L2：可执行与仿真循环](#l2可执行与仿真循环)
@@ -192,14 +192,14 @@
 - **改进对象**：产物、权重、记忆、技能/工具、代码/框架、提示/策略、验证器或世界模型。
 - **验证器**：L1 证明，L2 执行或仿真，L3 物理实验，L4 人类或模型的判断。每个系统归入其主要验证器所在的类别。
 - **闭环程度**：闭环表示各轮无需人工干预；半闭环表示每轮的关键步骤由人完成；开环表示每一轮都需要人参与。
-- **证据**：● 报告了至少两轮的提升，且在未见问题或真实结果上成立；○ 只有一步、仅在分布内或只是个例；? 尚未评估。
+- **证据**：● 报告了至少两轮的提升，且在未见问题或真实结果上成立；○ 只有一步、仅在分布内或只是个例；? 尚未评估。● 后面注明证据所在的表或图，如 ●（表 2），便于核对。
 
 合起来看，一个条目是这样的：
 
 <!-- BEGIN:example -->
 - ★ **AlphaProof**: [Olympiad-level formal mathematical reasoning with reinforcement learning](https://www.nature.com/articles/s41586-025-09833-y) · [博客](https://deepmind.google/blog/ai-solves-imo-problems-at-silver-medal-level/)<br>
   在数百万道自动形式化题上 RL，加测试时 RL：IMO 2024 五道非几何题解出三道（与 AlphaGeometry 2 合计银牌）。<br>
-  <sub>2025-11 · Nature 2025 · 1 阶（智能体） · 改进：权重 · 闭环 · 数学 · 证据 ●</sub>
+  <sub>2025-11 · Nature 2025 · 1 阶（智能体） · 改进：权重 · 闭环 · 数学 · 证据 ●（图 3；表 1）</sub>
 <!-- END:example -->
 
 AlphaProof 用自己找到的证明重新训练自身权重（1 阶），各轮无需人工干预（闭环），报告的提升在未见过的问题上成立（●）。★ 表示里程碑，即开创或改变了一条研究路线的论文，在各节中排在最前。条目最多的三节，即 L2、基准和失效模式，按主题分为小节。
@@ -216,28 +216,28 @@ AlphaProof 用自己找到的证明重新训练自身权重（1 阶），各轮�
 <!-- BEGIN:l1 -->
 - ★ **AlphaProof**: [Olympiad-level formal mathematical reasoning with reinforcement learning](https://www.nature.com/articles/s41586-025-09833-y) · [博客](https://deepmind.google/blog/ai-solves-imo-problems-at-silver-medal-level/)<br>
   在数百万道自动形式化题上 RL，加测试时 RL：IMO 2024 五道非几何题解出三道（与 AlphaGeometry 2 合计银牌）。<br>
-  <sub>2025-11 · Nature 2025 · 1 阶（智能体） · 改进：权重 · 闭环 · 数学 · 证据 ●</sub>
+  <sub>2025-11 · Nature 2025 · 1 阶（智能体） · 改进：权重 · 闭环 · 数学 · 证据 ●（图 3；表 1）</sub>
 - ★ **Minimo**: [Learning Formal Mathematics From Intrinsic Motivation](https://arxiv.org/abs/2407.00695) · [代码](https://github.com/gpoesia/minimo)<br>
   只从公理出发，猜想逐轮变难；留出的教材定理被证明的越来越多。<br>
-  <sub>2024-06 · NeurIPS 2024 · 1 阶（智能体） · 改进：权重 · 闭环 · 数学 · 证据 ●</sub>
+  <sub>2024-06 · NeurIPS 2024 · 1 阶（智能体） · 改进：权重 · 闭环 · 数学 · 证据 ●（图 4；图 2）</sub>
 - ★ **DeepSeek-Prover**: [Advancing Theorem Proving in LLMs through Large-Scale Synthetic Data](https://arxiv.org/abs/2405.14333)<br>
   4 轮「自动形式化–证明–重训」：miniF2F-test pass@128 34.0%→46.3%；约 800 万条合成并证明的语句。<br>
-  <sub>2024-05 · arXiv · 1 阶（智能体） · 改进：权重 · 闭环 · 数学 · 证据 ●</sub>
-- ★ **Polu et al. 2022**: [Formal Mathematics Statement Curriculum Learning](https://arxiv.org/abs/2202.01344) · [博客](https://openai.com/index/formal-math/)<br>
+  <sub>2024-05 · arXiv · 1 阶（智能体） · 改进：权重 · 闭环 · 数学 · 证据 ●（表 4）</sub>
+- ★ **Polu et al. 2022**: [Formal Mathematics Statement Curriculum Learning](https://arxiv.org/abs/2202.01344) · [代码](https://github.com/openai/lean-gym) · [博客](https://openai.com/index/formal-math/)<br>
   8 轮专家迭代：miniF2F-test pass@64 33.6%→36.6%，valid 41.2%→47.3%。<br>
-  <sub>2022-02 · ICLR 2023 · 1 阶（智能体） · 改进：权重 · 闭环 · 数学 · 证据 ●</sub>
+  <sub>2022-02 · ICLR 2023 · 1 阶（智能体） · 改进：权重 · 闭环 · 数学 · 证据 ●（表 2；图 4）</sub>
 - **SO-RSI**: [Second-Order Problem Solving for Recursive Self-Improvement in Formal Verification](https://arxiv.org/abs/2610.05701)<br>
   先追问工作流为何失败再动手修改，并在各轮之间保留调查记忆：同样 24 小时预算下，留出集通过率比朴素 RSI 在 Lean 4 上高 21.8 个百分点，在 Verus 上高 25.8 个百分点。<br>
-  <sub>2026-10 · arXiv · 1 阶（智能体） · 改进：代码/框架、记忆 · 闭环 · 数学、CS/ML · 证据 ●</sub>
-- **SemiBase**: [Proving at Scale for Universal Algebra](https://arxiv.org/abs/2610.02500)<br>
+  <sub>2026-10 · arXiv · 1 阶（智能体） · 改进：代码/框架、记忆 · 闭环 · 数学、CS/ML · 证据 ●（表 3；图 3）</sub>
+- **SemiBase**: [Proving at Scale for Universal Algebra](https://arxiv.org/abs/2610.02500) · [代码](https://github.com/nasqret/semibase-order6)<br>
   为所有阶不超过 6 的半群给出并认证有限恒等式基（阶 ≤5 的 1,309 个，阶 6 的 15,973 个），包括 4 个已知无有限基半群的证明；人只挑选目标，没有写任何证明。<br>
   <sub>2026-10 · NeurIPS 2026 Workshop (MATH-AI) · 0 阶（产物） · 改进：产物 · 半闭环 · 数学 · 证据 ○</sub>
 - **Lehre 2026**: [Agentic Algorithm Design: LLMs that Propose, Formalise, and Prove Runtime Bounds for Evolutionary Algorithms in Lean](https://arxiv.org/abs/2610.35595)<br>
   由 Lean 把关的分阶段流程在 15 次运行中有 12 次得到经机器检查的运行时间上界：为 CycleUncover 设计出 O(n²) 算法，而 (1+1) EA 需要指数时间；连续五代把子模最小化的上界从 O(n³⁺²ᶜ) 降到 O(n²⁺²ᶜ)。<br>
   <sub>2026-10 · NeurIPS 2026 Workshop (MATH-AI) · 0 阶（产物） · 改进：产物 · 闭环 · 数学、CS/ML · 证据 ○</sub>
-- **Rocq-MCP-Evolve**: [Growing an Agent/Prover Interface: Evolutionary Tool Design for Cost-Efficient Theorem Proving in Rocq and Lean](https://arxiv.org/abs/2609.39544)<br>
+- **Rocq-MCP-Evolve**: [Growing an Agent/Prover Interface: Evolutionary Tool Design for Cost-Efficient Theorem Proving in Rocq and Lean](https://arxiv.org/abs/2609.39544) · [代码](https://github.com/LLM4Rocq/rocq-mcp-evolve-experiment)<br>
   由前沿模型为证明器接口提出新功能，只保留能帮助小模型的那些：在留出的 miniF2F-Rocq 上，四个模型都优于只用编译器和现有 MCP 服务器的做法，并可迁移到 Lean。<br>
-  <sub>2026-09 · arXiv · 1 阶（智能体） · 改进：技能/工具 · 闭环 · 数学 · 证据 ●</sub>
+  <sub>2026-09 · arXiv · 1 阶（智能体） · 改进：技能/工具 · 闭环 · 数学 · 证据 ●（图 3；表 2）</sub>
 - **Patel et al. 2026**: [Learning to Discover Interesting Mathematics](https://arxiv.org/abs/2609.28603)<br>
   每轮把 10 条最「有趣」且经 Lean 验证的定理加入下一轮的前提，共 6 轮；用学到的有趣度奖励做强化学习后，猜想与 Mathlib 实质或完全重合的比例从 91.9% 降到 30.6%。<br>
   <sub>2026-09 · NeurIPS 2026 Workshop (MATH-AI) · 0 阶（产物） · 改进：产物 · 闭环 · 数学 · 证据 ○</sub>
@@ -246,7 +246,7 @@ AlphaProof 用自己找到的证明重新训练自身权重（1 阶），各轮�
   <sub>2026-08 · arXiv · 1 阶（智能体） · 改进：技能/工具、产物 · 闭环 · 数学 · 证据 ○</sub>
 - **Li et al. 2026**: [Self-Modifying Lean Proof Agents with Verifier-Grounded Benchmark Coevolution](https://arxiv.org/abs/2607.17352)<br>
   15 代自我修改：留出的 miniF2F-test 12.7%→45.1%（固定基准的变体只到 32.0%）。<br>
-  <sub>2026-07 · arXiv · 2 阶（改进者） · 改进：代码/框架、提示/策略 · 闭环 · 数学 · 证据 ●</sub>
+  <sub>2026-07 · arXiv · 2 阶（改进者） · 改进：代码/框架、提示/策略 · 闭环 · 数学 · 证据 ●（表 1）</sub>
 - **Ota et al. 2026**: [Self-Supervised Theorem Discovery in a Formal Axiomatic System](https://arxiv.org/abs/2606.28747)<br>
   只从公理和推理规则出发，交替进行证明搜索与有用定理提取：发现数万条定理，作为引理提供给 LLM 证明器时能提升其表现。<br>
   <sub>2026-06 · ICML 2026 Workshop (AI for Math) · 1 阶（智能体） · 改进：记忆、产物 · 闭环 · 数学 · 证据 ○</sub>
@@ -259,10 +259,10 @@ AlphaProof 用自己找到的证明重新训练自身权重（1 阶），各轮�
 - **Rethlas + Archon**: [Automated Conjecture Resolution with Formal Verification](https://arxiv.org/abs/2604.03789) · [代码](https://github.com/frenzymath/Rethlas)<br>
   解决了 D. D. Anderson 2014 年提出的拟完备环开放问题；Archon 用一周把非形式证明写成 19,448 行的 Lean 4 项目，人没有提供任何数学上的帮助。<br>
   <sub>2026-04 · NeurIPS 2026 Workshop (MATH-AI) · 0 阶（产物） · 改进：产物 · 闭环 · 数学 · 证据 ○</sub>
-- **DreamProver**: [Evolving Transferable Lemma Libraries via a Wake-Sleep Theorem-Proving Agent](https://arxiv.org/abs/2604.26311)<br>
+- **DreamProver**: [Evolving Transferable Lemma Libraries via a Wake-Sleep Theorem-Proving Agent](https://arxiv.org/abs/2604.26311) · [代码](https://github.com/sunjia72/DreamProver)<br>
   「醒」阶段证明定理并提出引理，「睡」阶段把引理提炼成精简的库：5 个周期后，留出的 154 道不等式题证出 104 道，不用库只有 55 道。<br>
   <sub>2026-04 · COLM 2026 · 1 阶（智能体） · 改进：技能/工具 · 闭环 · 数学 · 证据 ○</sub>
-- **LongCat-Flash-Prover**: [Advancing Native Formal Reasoning via Agentic Tool-Integrated Reinforcement Learning](https://arxiv.org/abs/2603.21065)<br>
+- **LongCat-Flash-Prover**: [Advancing Native Formal Reasoning via Agentic Tool-Integrated Reinforcement Learning](https://arxiv.org/abs/2603.21065) · [代码](https://github.com/meituan-longcat/LongCat-Flash-Prover)<br>
   560B MoE 模型经混合专家迭代与智能体强化学习训练，并用合法性检查防止奖励投机：miniF2F-test 72 次尝试内 97.1%，PutnamBench 41.5%。<br>
   <sub>2026-03 · arXiv · 1 阶（智能体） · 改进：权重 · 闭环 · 数学 · 证据 ○</sub>
 - **Seed-Prover 1.5**: [Mastering Undergraduate-Level Theorem Proving via Learning from Experience](https://arxiv.org/abs/2512.17260) · [代码](https://github.com/ByteDance-Seed/Seed-Prover) · [博客](https://seed.bytedance.com/en/blog/seed-prover-1-5-advanced-mathematical-reasoning-through-a-novel-agentic-architecture)<br>
@@ -270,10 +270,10 @@ AlphaProof 用自己找到的证明重新训练自身权重（1 阶），各轮�
   <sub>2025-12 · arXiv · 1 阶（智能体） · 改进：权重 · 闭环 · 数学 · 证据 ○</sub>
 - **ProofOptimizer**: [Training Language Models to Simplify Proofs without Human Demonstrations](https://arxiv.org/abs/2510.15700) · [主页](http://proof-optimizer.github.io/)<br>
   以专家迭代和强化学习训练，每次化简都由 Lean 检验：miniF2F 证明缩短 87%，PutnamBench 57%，Seed-Prover 的 IMO 2025 证明 49%；化简后的证明作训练数据效果也更好。<br>
-  <sub>2025-10 · arXiv · 1 阶（智能体） · 改进：权重 · 闭环 · 数学 · 证据 ○</sub>
+  <sub>2025-10 · ICLR 2026 · 1 阶（智能体） · 改进：权重 · 闭环 · 数学 · 证据 ○</sub>
 - **GAR**: [Generative Adversarial Reinforcement Learning for Formal Theorem Proving](https://arxiv.org/abs/2510.11769) · [代码](https://github.com/RickySkywalker/GAR-Official)<br>
   出题器与证明器对抗训练，题目难度随证明器能力调整：DeepSeek-Prover-V2 在 ProofNet-test 上 pass@32 从 22.58% 升到 25.81%。<br>
-  <sub>2025-10 · arXiv · 1 阶（智能体） · 改进：权重 · 闭环 · 数学 · 证据 ○</sub>
+  <sub>2025-10 · ICLR 2026 · 1 阶（智能体） · 改进：权重 · 闭环 · 数学 · 证据 ○</sub>
 - **Aristotle**: [IMO-level Automated Theorem Proving](https://arxiv.org/abs/2510.01346) · [博客](https://www.harmonic.fun/news/imo-gold/)<br>
   专家迭代 RL 加上在自身搜索轨迹上的测试时训练：IMO 2025 六题中五题给出形式证明。<br>
   <sub>2025-10 · arXiv · 1 阶（智能体） · 改进：权重 · 闭环 · 数学 · 证据 ○</sub>
@@ -286,7 +286,7 @@ AlphaProof 用自己找到的证明重新训练自身权重（1 阶），各轮�
 - **Goedel-Prover-V2**: [Scaling Formal Theorem Proving with Scaffolded Data Synthesis and Self-Correction](https://arxiv.org/abs/2508.03613) · [代码](https://github.com/Goedel-LM/Goedel-Prover-V2)<br>
   在难度递增的合成题上训练，并依据 Lean 反馈修改证明：8B 模型 miniF2F pass@32 达 84.6%，32B 模型加自我修正达 90.4%，并解出 86 道 PutnamBench 题。<br>
   <sub>2025-08 · ICLR 2026 · 1 阶（智能体） · 改进：权重 · 闭环 · 数学 · 证据 ○</sub>
-- **StepFun-Prover**: [StepFun-Prover Preview: Let's Think and Verify Step by Step](https://arxiv.org/abs/2507.20199) · [博客](https://stepfun.ai/research/en/stepfun-prover-preview)<br>
+- **StepFun-Prover**: [StepFun-Prover Preview: Let's Think and Verify Step by Step](https://arxiv.org/abs/2507.20199) · [代码](https://github.com/stepfun-ai/StepFun-Prover-Preview) · [博客](https://stepfun.ai/research/en/stepfun-prover-preview)<br>
   强化学习中模型在推理过程里调用 Lean 4 并据反馈修改：miniF2F-test pass@1 70.0%。<br>
   <sub>2025-07 · arXiv · 1 阶（智能体） · 改进：权重 · 闭环 · 数学 · 证据 ○</sub>
 - **Seed-Prover**: [Deep and Broad Reasoning for Automated Theorem Proving](https://arxiv.org/abs/2507.23726) · [代码](https://github.com/ByteDance-Seed/Seed-Prover) · [博客](https://seed.bytedance.com/en/blog/bytedance-seed-prover-achieves-silver-medal-score-in-imo-2025)<br>
@@ -306,19 +306,19 @@ AlphaProof 用自己找到的证明重新训练自身权重（1 阶），各轮�
   <sub>2025-03 · CADE 2025 · 1 阶（智能体） · 改进：权重 · 闭环 · 数学 · 证据 ○</sub>
 - **Goedel-Prover**: [A Frontier Model for Open-Source Automated Theorem Proving](https://arxiv.org/abs/2502.07640) · [代码](https://github.com/Goedel-LM/Goedel-Prover) · [主页](https://goedel-lm.github.io/)<br>
   在 164 万条自动形式化语句上做 8 轮专家迭代：miniF2F pass@32 57.6%。<br>
-  <sub>2025-02 · COLM 2025 · 1 阶（智能体） · 改进：权重 · 闭环 · 数学 · 证据 ●</sub>
+  <sub>2025-02 · COLM 2025 · 1 阶（智能体） · 改进：权重 · 闭环 · 数学 · 证据 ●（图 4；表 8）</sub>
 - **BFS-Prover**: [Scalable Best-First Tree Search for LLM-based Automatic Theorem Proving](https://arxiv.org/abs/2502.03438) · [代码](https://huggingface.co/ByteDance-Seed/BFS-Prover-V1-7B)<br>
   专家迭代每轮剔除束搜索已能解决的题目，并用 Lean 编译器拒绝的策略做 DPO：仅用朴素最佳优先搜索即在 miniF2F-test 上达到 72.95%。<br>
   <sub>2025-02 · arXiv · 1 阶（智能体） · 改进：权重 · 闭环 · 数学 · 证据 ○</sub>
 - **STP**: [Self-play LLM Theorem Provers with Iterative Conjecturing and Proving](https://arxiv.org/abs/2502.00212) · [代码](https://github.com/kfdong/STP)<br>
   猜想器提出证明器勉强能证的命题，二者互为训练信号：LeanWorkbook 竞赛题证出 28.5%（单用专家迭代为 13.2%），miniF2F-test 65.0%（pass@3200）。<br>
-  <sub>2025-01 · ICML 2025 · 1 阶（智能体） · 改进：权重 · 闭环 · 数学 · 证据 ●</sub>
+  <sub>2025-01 · ICML 2025 · 1 阶（智能体） · 改进：权重 · 闭环 · 数学 · 证据 ●（图 4；表 1）</sub>
 - **HunyuanProver**: [A Scalable Data Synthesis Framework and Guided Tree Search for Automated Theorem Proving](https://arxiv.org/abs/2412.20735)<br>
   低成本迭代合成 Lean 训练数据，加上引导式树搜索：miniF2F-test 68.4%，其中包括四道 IMO 题。<br>
   <sub>2024-12 · arXiv · 1 阶（智能体） · 改进：权重 · 闭环 · 数学 · 证据 ○</sub>
 - **LeanAgent**: [Lifelong Learning for Formal Theorem Proving](https://arxiv.org/abs/2410.06209) · [代码](https://github.com/lean-dojo/LeanAgent)<br>
   按难度顺序在 23 个 Lean 仓库上持续学习：证明了 155 个原本缺少证明（标为 sorry）的定理，学习后面的仓库还提升了它在前面仓库上的表现。<br>
-  <sub>2024-10 · ICLR 2025 · 1 阶（智能体） · 改进：权重、记忆 · 闭环 · 数学 · 证据 ●</sub>
+  <sub>2024-10 · ICLR 2025 · 1 阶（智能体） · 改进：权重、记忆 · 闭环 · 数学 · 证据 ●（表 2；表 4）</sub>
 - **InternLM2.5-StepProver**: [Advancing Automated Theorem Proving via Critic-Guided Search](https://arxiv.org/abs/2410.15700) · [代码](https://github.com/InternLM/InternLM-Math)<br>
   证明器与评价器通过专家迭代协同训练（约 2.1 万 CPU 天）：miniF2F-test 65.9%，ProofNet 27.0%。<br>
   <sub>2024-10 · ICML 2025 Workshop (AI4Math) · 1 阶（智能体） · 改进：权重、验证器 · 闭环 · 数学 · 证据 ○</sub>
@@ -327,7 +327,7 @@ AlphaProof 用自己找到的证明重新训练自身权重（1 阶），各轮�
   <sub>2024-08 · ICLR 2025 · 1 阶（智能体） · 改进：权重 · 闭环 · 数学 · 证据 ○</sub>
 - **Lean-STaR**: [Learning to Interleave Thinking and Proving](https://arxiv.org/abs/2407.10040) · [代码](https://github.com/Lagooon/LeanSTaR) · [主页](https://leanstar.github.io/)<br>
   训练 Lean 证明器在每一步之前先写一段非形式化的思考，再在自己验证通过的证明上做两轮专家迭代：miniF2F-test pass@32 从 29.5%（无思考）依次升到 32.8%、34.0%、34.8%。<br>
-  <sub>2024-07 · ICLR 2025 · 1 阶（智能体） · 改进：权重 · 闭环 · 数学 · 证据 ●</sub>
+  <sub>2024-07 · ICLR 2025 · 1 阶（智能体） · 改进：权重 · 闭环 · 数学 · 证据 ●（表 1）</sub>
 - **LEGO-Prover**: [Neural Theorem Proving with Growing Libraries](https://arxiv.org/abs/2310.00656) · [代码](https://github.com/wiio12/LEGO-Prover)<br>
   在证明过程中不断扩充经过验证的引理库：miniF2F-valid 上有库 50.4%、无库 47.1%（单次运行，库在测试题上长出）；独立复现发现引理几乎从未被复用，算力对齐后没有优势。<br>
   <sub>2023-10 · ICLR 2024 · 1 阶（智能体） · 改进：技能/工具 · 闭环 · 数学 · 证据 ○</sub>
@@ -354,28 +354,28 @@ AlphaProof 用自己找到的证明重新训练自身权重（1 阶），各轮�
 
 - ★ **PatternBoost**: [Constructions in Mathematics with a Little Help from AI](https://arxiv.org/abs/2411.00566) · [代码](https://github.com/zawagner22/transformers_math_experiments) · [博客](https://quomodocumque.wordpress.com/2024/12/15/patternboost-yet-another-paper-about-math-and-ai/)<br>
   局部搜索与用最优构造重训 Transformer 交替进行，推翻了一个 30 年的猜想。<br>
-  <sub>2024-11 · arXiv · 1 阶（智能体） · 改进：权重、产物 · 闭环 · 数学 · 证据 ●</sub>
+  <sub>2024-11 · arXiv · 1 阶（智能体） · 改进：权重、产物 · 闭环 · 数学 · 证据 ●（图 7；表 2）</sub>
 - ★ **FunSearch**: [Mathematical discoveries from program search with large language models](https://doi.org/10.1038/s41586-023-06924-6) · [代码](https://github.com/google-deepmind/funsearch) · [博客](https://deepmind.google/blog/funsearch-making-new-discoveries-in-mathematical-sciences-using-large-language-models/)<br>
   演化由 LLM 编写、经自动评估器打分的程序：在 8 维找到已知最大的帽集（512 个点，任意三点不共线），并得到在未见实例上优于 best fit 的在线装箱启发式。<br>
-  <sub>2023-12 · Nature 2023 · 0 阶（产物） · 改进：产物、代码/框架 · 闭环 · 数学、CS/ML · 证据 ●</sub>
+  <sub>2023-12 · Nature 2023 · 0 阶（产物） · 改进：产物、代码/框架 · 闭环 · 数学、CS/ML · 证据 ●（表 1）</sub>
 - **ESLS**: [LLM-Guided Graph Construction with Elite-Seeded Local Search: Improved Lower Bounds for the Degree-Diameter Problem](https://openreview.net/forum?id=N08HGlJZh5)<br>
   在 21 个度-直径格点上超过公开下界，每个图都重建并核验阶数、最大度和直径；图的阶数从 188 到超过 166 亿，提升 1 到 20,623,105 个顶点。<br>
   <sub>2026-10 · NeurIPS 2026 Workshop (MATH-AI) · 0 阶（产物） · 改进：产物 · 闭环 · 数学 · 证据 ○</sub>
 - **Yeung 2026**: [Coding Agents for Coding Theory](https://arxiv.org/abs/2609.39081) · [代码](https://github.com/Abraham-y/coding-agents-coding-theory)<br>
   五周内编程智能体把编辑距离码 E4(6,3) 的下界从 114 提到 120，并改进另外 12 个下界；未经复核的中间记录造成误判的死路，其中一次耽误三周。<br>
-  <sub>2026-09 · NeurIPS 2026 Workshop (MATH-AI) · 0 阶（产物） · 改进：产物、代码/框架 · 半闭环 · 数学 · 证据 ●</sub>
+  <sub>2026-09 · NeurIPS 2026 Workshop (MATH-AI) · 0 阶（产物） · 改进：产物、代码/框架 · 半闭环 · 数学 · 证据 ●（表 2；图 1）</sub>
 - **Qiushi Kissing Numbers**: [Large-Scale Autonomous Discovery of Kissing Number Constructions](https://arxiv.org/abs/2609.35051) · [代码](https://github.com/Oxelra-AI/Qiushi-Engine-Kissing-Number-Research)<br>
   多智能体研究系统在 19 个维度上给出新的接吻数下界，每项都化为明确的数学论证和可独立检验的有限证书。<br>
-  <sub>2026-09 · arXiv · 0 阶（产物） · 改进：产物 · 闭环 · 数学 · 证据 ●</sub>
+  <sub>2026-09 · arXiv · 0 阶（产物） · 改进：产物 · 闭环 · 数学 · 证据 ●（表 1）</sub>
 - **Station**: [Autonomous Mathematical Discovery in an Open-World Multi-Agent Environment](https://arxiv.org/abs/2608.23691) · [代码](https://github.com/dualverse-ai/station) · [主页](https://dualverse.ai/station/)<br>
   来自多个模型家族的智能体自选方向、做实验并向共享文库发表论文：在 12 个 AlphaEvolve 构造问题中的 5 个上得到新结果，如有限域 Kakeya 集族、11 维 604 点精确接吻构型和 Erdős 最小重叠问题的新界。<br>
-  <sub>2026-08 · arXiv · 1 阶（智能体） · 改进：记忆、产物 · 闭环 · 数学 · 证据 ●</sub>
+  <sub>2026-08 · arXiv · 1 阶（智能体） · 改进：记忆、产物 · 闭环 · 数学 · 证据 ●（图 7；图 6a）</sub>
 - **EULER**: [Exploring Underused Links with Evidence-Checked Return for Multi-Agent Mathematical Discovery](https://arxiv.org/abs/2609.00032)<br>
   在搜索前冻结的 120 个近期猜想上证明 10 个、推翻 3 个（五个种子平均 12.8 个）；其中 3 个由 Lean 检查，3 个由程序复核，7 个由两位数学家认可。<br>
   <sub>2026-08 · NeurIPS 2026 Workshop (MATH-AI) · 0 阶（产物） · 改进：产物 · 半闭环 · 数学 · 证据 ○</sub>
 - **Dupont et al. 2026**: [Improving the matrix multiplication exponent with modern optimization and AlphaEvolve](https://arxiv.org/abs/2608.16884)<br>
   AlphaEvolve 改进激光法分析核心的优化算法：矩阵乘法指数 ω < 2.371177，此前为 2.371339。<br>
-  <sub>2026-08 · arXiv · 0 阶（产物） · 改进：代码/框架 · 闭环 · 数学 · 证据 ●</sub>
+  <sub>2026-08 · arXiv · 0 阶（产物） · 改进：代码/框架 · 闭环 · 数学 · 证据 ●（表 1）</sub>
 - **Slyvka et al. 2026**: [Learning Minimally Rigid Graphs with High Realization Counts](https://arxiv.org/abs/2605.12427) · [代码](https://github.com/Esestree/RL-min-rigid-graphs)<br>
   策略网络每轮用自己找到的最好图重新训练，逐步构造极小刚性图，寻找同一组边长下可实现形状最多的图：平面情形达到已知最优，球面情形刷新纪录。<br>
   <sub>2026-05 · IJCAI 2026 · 1 阶（智能体） · 改进：权重、产物 · 闭环 · 数学 · 证据 ○</sub>
@@ -387,22 +387,22 @@ AlphaProof 用自己找到的证明重新训练自身权重（1 阶），各轮�
   <sub>2026-05 · arXiv · 0 阶（产物） · 改进：产物、代码/框架 · 闭环 · 数学 · 证据 ○</sub>
 - **Nagda et al. 2026**: [Reinforced Generation of Combinatorial Structures: Ramsey Numbers](https://arxiv.org/abs/2603.09172)<br>
   AlphaEvolve 写出的搜索程序提高了九个经典 Ramsey 数的下界，如 R(4,16) 从 170 到 174、R(4,19) 从 213 到 219，并复现了所有已知精确值。<br>
-  <sub>2026-03 · arXiv · 0 阶（产物） · 改进：产物、代码/框架 · 闭环 · 数学 · 证据 ●</sub>
+  <sub>2026-03 · arXiv · 0 阶（产物） · 改进：产物、代码/框架 · 闭环 · 数学 · 证据 ●（表 1）</sub>
 - **ImprovEvolve**: [Basin-Hopping Meets LLM-Guided Evolutionary Search](https://arxiv.org/abs/2602.10233)<br>
   演化盆地跳跃搜索的初始化、局部改进和扰动三个算子：11、12、15、16 个六边形的装填刷新最好结果，第二自相关不等式下界从 0.96102 提到 0.96258，球面码最多改进 2.4%。<br>
   <sub>2026-02 · ICML 2026 Workshop (AI for Math) · 0 阶（产物） · 改进：产物、代码/框架 · 闭环 · 数学 · 证据 ○</sub>
 - **ThetaEvolve**: [Test-time Learning on Open Problems](https://arxiv.org/abs/2511.23473) · [代码](https://github.com/ypwang61/ThetaEvolve)<br>
   测试时 RL 让 8B 开源模型刷新圆填充、自相关等最优界；检查点可迁移到未见任务。<br>
-  <sub>2025-11 · ICML 2026 · 1 阶（智能体） · 改进：权重 · 闭环 · 数学 · 证据 ●</sub>
+  <sub>2025-11 · ICML 2026 · 1 阶（智能体） · 改进：权重 · 闭环 · 数学 · 证据 ●（图 3）</sub>
 - **AlphaEvolve-Math**: [Mathematical exploration and discovery at scale](https://arxiv.org/abs/2511.02864) · [代码](https://github.com/google-deepmind/alphaevolve_repository_of_problems) · [主页](https://google-deepmind.github.io/alphaevolve_repository_of_problems/) · [博客](https://terrytao.wordpress.com/2025/11/05/mathematical-exploration-and-discovery-at-scale/)<br>
   67 个问题：多数已知最优构造被重新发现，若干被改进；部分推广为对所有 n 成立的公式，并配 AlphaProof 证明。<br>
-  <sub>2025-11 · PNAS 2026 · 0 阶（产物） · 改进：产物、代码/框架 · 闭环 · 数学 · 证据 ●</sub>
+  <sub>2025-11 · PNAS 2026 · 0 阶（产物） · 改进：产物、代码/框架 · 闭环 · 数学 · 证据 ●（图 1；表 2）</sub>
 - **Sadikov 2025**: [LLM-Guided Evolutionary Program Synthesis for Quasi-Monte Carlo Design](https://arxiv.org/abs/2510.03650) · [代码](https://github.com/hockeyguy123/openevolve-star-discrepancy)<br>
   用 LLM 引导的程序演化设计准蒙特卡洛积分所用的低差异点集：N ≥ 40 的二维点集刷新已知最好结果，三维点集在已证明最优的范围（N ≤ 8）之外也有改进，演化出的 Sobol' 参数积分误差低于常用的 Joe–Kuo 参数。<br>
-  <sub>2025-10 · arXiv · 0 阶（产物） · 改进：产物、代码/框架 · 闭环 · 数学 · 证据 ○</sub>
+  <sub>2025-10 · ICLR 2026 · 0 阶（产物） · 改进：产物、代码/框架 · 闭环 · 数学 · 证据 ○</sub>
 - **Nagda et al. 2025**: [Reinforced Generation of Combinatorial Structures: Hardness of Approximation](https://arxiv.org/abs/2509.18057)<br>
   AlphaEvolve 找到新的归约构件：MAX-4-CUT 在 0.987 以内近似是 NP 难的（原为 0.9883），度量 TSP 在 111/110 以内（原为 117/116）。<br>
-  <sub>2025-09 · arXiv · 0 阶（产物） · 改进：产物 · 闭环 · 数学、CS/ML · 证据 ●</sub>
+  <sub>2025-09 · arXiv · 0 阶（产物） · 改进：产物 · 闭环 · 数学、CS/ML · 证据 ●（第 3.2 节）</sub>
 - **PSL**: [Progressive Self-Learning for Domain Adaptation on Symbolic Regression of Integer Sequences](https://doi.org/10.1609/aaai.v39i2.32162)<br>
   每轮把在 OEIS 目标序列上验证正确的公式加回训练数据；优于此前的整数序列符号回归方法。<br>
   <sub>2025-04 · AAAI 2025 · 1 阶（智能体） · 改进：权重 · 闭环 · 数学 · 证据 ○</sub>
@@ -420,10 +420,10 @@ AlphaProof 用自己找到的证明重新训练自身权重（1 阶），各轮�
 
 - ★ **TTT-Discover**: [Learning to Discover at Test Time](https://arxiv.org/abs/2601.16175) · [代码](https://github.com/test-time-training/discover) · [主页](https://test-time-training.github.io/discover/)<br>
   gpt-oss-120b 对每个问题做 RL：在 Erdős 重叠问题、GPUMode 内核（最高 2 倍）、AtCoder、单细胞去噪上刷新 SOTA。<br>
-  <sub>2026-01 · ICML 2026 · 1 阶（智能体） · 改进：权重 · 闭环 · 数学、CS/ML、生物 · 证据 ●</sub>
-- ★ **AlphaEvolve**: [A coding agent for scientific and algorithmic discovery](https://arxiv.org/abs/2506.13131) · [博客](https://deepmind.google/blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms/)<br>
+  <sub>2026-01 · ICML 2026 · 1 阶（智能体） · 改进：权重 · 闭环 · 数学、CS/ML、生物 · 证据 ●（图 1；表 4）</sub>
+- ★ **AlphaEvolve**: [A coding agent for scientific and algorithmic discovery](https://arxiv.org/abs/2506.13131) · [代码](https://github.com/google-deepmind/alphaevolve_results) · [博客](https://deepmind.google/blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms/)<br>
   由 Gemini 驱动的代码进化在 50 多个开放数学问题中约 20% 上改进了已知最好构造，用 48 次乘法完成 4×4 复矩阵乘法，并使 Gemini 内核平均提速 23%，训练时间缩短 1%。<br>
-  <sub>2025-06 · arXiv · 0 阶（产物） · 改进：产物、代码/框架、提示/策略 · 闭环 · 数学、CS/ML · 证据 ●</sub>
+  <sub>2025-06 · arXiv · 0 阶（产物） · 改进：产物、代码/框架、提示/策略 · 闭环 · 数学、CS/ML · 证据 ●（第 3.3.2 节；图 8）</sub>
 - **Épi**: [Epi: Towards a Persistent, Self-Improving Agent for Autonomous Research](https://arxiv.org/abs/2610.24944)<br>
   跨会话保留研究历史与分层记忆，输出由固定验证器评分：120 项刷新纪录的结果，其中 20 项为数值界纪录；在 30 个 FrontierOR 任务上用同一模型比 Codex 高 5.4%。<br>
   <sub>2026-10 · arXiv · 1 阶（智能体） · 改进：记忆、技能/工具 · 闭环 · 数学、CS/ML · 证据 ○</sub>
@@ -432,19 +432,19 @@ AlphaProof 用自己找到的证明重新训练自身权重（1 阶），各轮�
   <sub>2026-10 · arXiv · 2 阶（改进者） · 改进：代码/框架、记忆、技能/工具 · 闭环 · CS/ML、数学 · 证据 ○</sub>
 - **Guidance-TTT**: [Evolving in Thought Space: Training a Small Model at Test Time Unlocks Better Discoveries](https://arxiv.org/abs/2610.06269) · [代码](https://github.com/Human-Agent-Society/reef)<br>
   测试时用强化学习训练一个小引导模型提出策略改动，由冻结的大模型实现：在多联骨牌填充、AtCoder 启发式竞赛 AHC058、Lasso 任务和 GPU 内核 TriMul 上超过此前最好的解。<br>
-  <sub>2026-10 · arXiv · 1 阶（智能体） · 改进：权重 · 闭环 · CS/ML、数学 · 证据 ○</sub>
+  <sub>2026-10 · NeurIPS 2026 Workshop (TTCL) · 1 阶（智能体） · 改进：权重 · 闭环 · CS/ML、数学 · 证据 ○</sub>
 - **AlgoEvo**: [Self-Evolving Agentic Search for Automated Algorithm Discovery](https://arxiv.org/abs/2609.15820)<br>
   经验库逐轮累积：四轮后 Bi-FJSP 的超体积提高 20.2%；把 CVRP 上积累的经验用于 CVRP-DR，成本比冷启动低 4.8%；在 TSP 上约 35 次评估（上限 500 次）就达到最佳。<br>
   <sub>2026-09 · arXiv · 1 阶（智能体） · 改进：记忆、技能/工具、产物 · 闭环 · CS/ML · 证据 ○</sub>
 - **Janus**: [An Algorithm-Evaluator Co-Evolution Framework for LLM-Driven Discovery under Expensive Evaluation Budgets](https://arxiv.org/abs/2608.08189)<br>
   共同进化的代理评估器以少 59.1% 的真实仿真调用达到基线 99% 的提升（5 个任务）。<br>
   <sub>2026-08 · arXiv · 1 阶（智能体） · 改进：验证器、产物 · 闭环 · 物理、化学、CS/ML · 证据 ○</sub>
-- **Zhang et al. 2026b**: [Scientific discovery as meta-optimization: a combinatorial optimization case study](https://arxiv.org/abs/2606.26728)<br>
+- **Zhang et al. 2026b**: [Scientific discovery as meta-optimization: a combinatorial optimization case study](https://arxiv.org/abs/2606.26728) · [代码](https://github.com/yuanhangzhang98/LLM_meta_optimization)<br>
   LLM 智能体同时演化 3-SAT 求解器代码和一组由 LLM 编写、按共识加权的目标函数；最佳忆计算求解器在 2560 个变量时，中位积分步数比调优基线少 38 倍以上。<br>
   <sub>2026-06 · arXiv · 1 阶（智能体） · 改进：验证器、产物 · 闭环 · CS/ML · 证据 ○</sub>
 - **EFT**: [Evolution Fine-Tuning: Learning to Discover Across 371 Optimization Tasks](https://arxiv.org/abs/2606.29082) · [主页](https://open-galapagos.github.io/evolution_finetuning/)<br>
   2B–9B 开源模型在 371 个任务上用自身演化搜索的轨迹微调：在 22 个留出任务上平均比基座模型高 10.22%。<br>
-  <sub>2026-06 · arXiv · 1 阶（智能体） · 改进：权重 · 闭环 · 数学、CS/ML · 证据 ●</sub>
+  <sub>2026-06 · NeurIPS 2026 · 1 阶（智能体） · 改进：权重 · 闭环 · 数学、CS/ML · 证据 ●（表 3）</sub>
 - **SMCEvolve**: [Principled Scientific Discovery via Sequential Monte Carlo Evolution](https://arxiv.org/abs/2605.15308) · [代码](https://github.com/kongwanbianjinyu/SMCEvolve)<br>
   把 LLM 驱动的程序演化改写为序贯蒙特卡洛采样，并给出所需 LLM 调用次数的上界：在数学、代码加速（AlgoTune）、符号回归和 GPT 预训练任务中，多数任务得分高于另外三个演化框架，调用次数还更少。<br>
   <sub>2026-05 · arXiv · 0 阶（产物） · 改进：产物、代码/框架 · 闭环 · 数学、CS/ML · 证据 ○</sub>
@@ -453,10 +453,10 @@ AlphaProof 用自己找到的证明重新训练自身权重（1 阶），各轮�
   <sub>2026-05 · arXiv · 0 阶（产物） · 改进：产物、代码/框架 · 闭环 · CS/ML · 证据 ○</sub>
 - **SimpleTES**: [Structured Scaling of AI Discovery Across Diverse Scientific Domains](https://arxiv.org/abs/2604.19341) · [代码](https://github.com/wq-will/SimpleTES)<br>
   结构化的评估驱动测试时搜索让反馈信号逐步累积，再按轨迹最终结果做后训练：得到误差更低的全脑神经活动预测器、已报道最快的 TriMul 内核，并在留出的数学问题上提升。<br>
-  <sub>2026-04 · arXiv · 1 阶（智能体） · 改进：权重 · 闭环 · 数学、CS/ML、物理、生物 · 证据 ●</sub>
+  <sub>2026-04 · arXiv · 1 阶（智能体） · 改进：权重 · 闭环 · 数学、CS/ML、物理、生物 · 证据 ●（图 6j；图 6l）</sub>
 - **CORAL**: [Towards Autonomous Multi-Agent Evolution for Open-Ended Discovery](https://arxiv.org/abs/2604.01658) · [代码](https://github.com/Human-Agent-Society/CORAL)<br>
   长时间运行的智能体共享持久记忆，评估器与之隔离：在 10 个任务上取得最好结果，改进速度高 3–10 倍；Anthropic 内核任务从 1,363 降到 1,103 个周期。<br>
-  <sub>2026-04 · arXiv · 1 阶（智能体） · 改进：记忆 · 闭环 · 数学、CS/ML · 证据 ○</sub>
+  <sub>2026-04 · COLM 2026 · 1 阶（智能体） · 改进：记忆 · 闭环 · 数学、CS/ML · 证据 ○</sub>
 - **VAD-CFR**: [Discovering Multiagent Learning Algorithms with Large Language Models](https://arxiv.org/abs/2602.16928)<br>
   用 AlphaEvolve 搜索 CFR 与 PSRO 的设计空间：得到两种新算法，在 18 个博弈上与最好的人工设计算法相当；提炼出核心机制后泛化更好。<br>
   <sub>2026-02 · arXiv · 0 阶（产物） · 改进：产物、代码/框架 · 闭环 · CS/ML · 证据 ○</sub>
@@ -466,16 +466,16 @@ AlphaProof 用自己找到的证明重新训练自身权重（1 阶），各轮�
 - **EvoX**: [Meta-Evolution for Automated Discovery](https://arxiv.org/abs/2602.23413) · [代码](https://github.com/skydiscover-ai/skydiscover) · [主页](https://skydiscover-ai.github.io/)<br>
   在进化解的同时进化自己的搜索策略（如何挑选和改动已有解）：在近 200 个任务的多数上超过 AlphaEvolve、OpenEvolve 和 ShinkaEvolve；在十场 AtCoder 启发式竞赛上平均得分 1958，ShinkaEvolve 为 1915。<br>
   <sub>2026-02 · COLM 2026 · 2 阶（改进者） · 改进：产物、代码/框架 · 闭环 · 数学、CS/ML · 证据 ○</sub>
-- **AdaEvolve**: [Adaptive LLM Driven Zeroth-Order Optimization](https://arxiv.org/abs/2602.20133)<br>
+- **AdaEvolve**: [Adaptive LLM Driven Zeroth-Order Optimization](https://arxiv.org/abs/2602.20133) · [代码](https://github.com/skydiscover-ai/skydiscover)<br>
   探索强度和计算预算随累计改进信号调整：在 185 个优化问题上优于开源演化框架。<br>
   <sub>2026-02 · arXiv · 0 阶（产物） · 改进：产物 · 闭环 · CS/ML、数学 · 证据 ○</sub>
 - **LoongFlow**: [Directed Evolutionary Search via a Cognitive Plan-Execute-Summarize Paradigm](https://arxiv.org/abs/2512.24077) · [代码](https://github.com/baidu-baige/LoongFlow)<br>
   LLM 对每次代码修改先规划、再执行、后总结，并借助保留多样解的演化记忆：在 AlphaEvolve 的数学问题和 Kaggle 任务上，搜索效率比代码演化工具 OpenEvolve 和 ShinkaEvolve 最多高 60%。<br>
   <sub>2025-12 · arXiv · 1 阶（智能体） · 改进：记忆 · 闭环 · 数学、CS/ML · 证据 ○</sub>
-- **AlphaResearch**: [Accelerating New Algorithm Discovery with Language Models](https://arxiv.org/abs/2511.08522)<br>
+- **AlphaResearch**: [Accelerating New Algorithm Discovery with Language Models](https://arxiv.org/abs/2511.08522) · [代码](https://github.com/answers111/alpha-research)<br>
   想法先经模拟同行评审奖励筛选，再由程序执行检验：在 8 个开放问题中的 6 个上优于其他发现智能体，并找到已知最好的圆填充。<br>
   <sub>2025-11 · arXiv · 0 阶（产物） · 改进：产物 · 闭环 · 数学、CS/ML · 证据 ○</sub>
-- **FM Agent**: [The FM Agent](https://arxiv.org/abs/2510.26144)<br>
+- **FM Agent**: [The FM Agent](https://arxiv.org/abs/2510.26144) · [代码](https://github.com/baidubce/FM-Agent)<br>
   以专家引导的初始解为起点做演化搜索：在 AtCoder 启发式优化竞赛基准 ALE-Bench 上得 1976.3 分（提高 5.2%），在 MLE-bench 上达到 43.56%，GPU 内核最高提速 20 倍（KernelBench），并在若干经典数学问题上刷新最好结果。<br>
   <sub>2025-10 · arXiv · 0 阶（产物） · 改进：产物 · 闭环 · CS/ML、数学 · 证据 ○</sub>
 - **DeepEvolve**: [Scientific Algorithm Discovery by Augmenting AlphaEvolve with Deep Research](https://arxiv.org/abs/2510.06056) · [代码](https://github.com/liugangcode/deepevolve)<br>
@@ -492,22 +492,22 @@ AlphaProof 用自己找到的证明重新训练自身权重（1 阶），各轮�
   <sub>2025-09 · ICLR 2026 · 0 阶（产物） · 改进：产物、代码/框架 · 闭环 · 数学、CS/ML · 证据 ○</sub>
 - **SATLUTION**: [Autonomous Code Evolution Meets NP-Completeness](https://arxiv.org/abs/2509.07367)<br>
   在仓库级别演化 C/C++ SAT 求解器，规则库每轮自动更新，在 2024 基准上迭代约 70 轮：在没见过的 2025 基准上，最好的求解器解出 347 个实例，2025 年冠军为 334 个。<br>
-  <sub>2025-09 · arXiv · 0 阶（产物） · 改进：产物、代码/框架、提示/策略 · 半闭环 · CS/ML · 证据 ●</sub>
+  <sub>2025-09 · arXiv · 0 阶（产物） · 改进：产物、代码/框架、提示/策略 · 半闭环 · CS/ML · 证据 ●（图 8；图 2）</sub>
 - **SOAR**: [Self-Improving Language Models for Evolutionary Program Synthesis: A Case Study on ARC-AGI](https://arxiv.org/abs/2507.14172) · [代码](https://github.com/flowersteam/SOAR) · [博客](https://julienp.netlify.app/posts/soar/)<br>
   交替进行 LLM 驱动的进化式程序搜索与微调：把搜索尝试事后改写成已解决的问题来训练 LLM，提升随迭代和模型规模累积，最终解出 ARC-AGI 公开测试集的 52%。<br>
-  <sub>2025-07 · ICML 2025 · 1 阶（智能体） · 改进：权重 · 闭环 · CS/ML · 证据 ●</sub>
+  <sub>2025-07 · ICML 2025 · 1 阶（智能体） · 改进：权重 · 闭环 · CS/ML · 证据 ●（图 3；表 1）</sub>
 - **OpenEvolve**: [Open-source implementation of AlphaEvolve](https://github.com/algorithmicsuperintelligence/openevolve) · [博客](https://huggingface.co/blog/codelion/openevolve)<br>
   AlphaEvolve 的开源复现，重现了其 26 圆填充结果（半径和 2.634 对 2.635），并支撑了后续工作，如 ADRS 的系统算法和首次确定的三个 Zarankiewicz 数精确值。<br>
   <sub>2025-05 · GitHub (software) · 0 阶（产物） · 改进：产物、代码/框架 · 闭环 · 数学、CS/ML · 证据 ○</sub>
 - **LLM-Meta-SR**: [In-Context Learning for Evolving Selection Operators in Symbolic Regression](https://arxiv.org/abs/2505.18602)<br>
   用外层 LLM 循环进化演化式符号回归中的选择算子；进化出的算子优于 9 个专家设计的算子，嵌入当前最强的方法后，在 116 个回归数据集上于 28 个算法中排名第一。<br>
-  <sub>2025-05 · arXiv · 0 阶（产物） · 改进：产物 · 闭环 · 通用 · 证据 ●</sub>
+  <sub>2025-05 · IEEE Transactions on Evolutionary Computation 2026 · 0 阶（产物） · 改进：产物 · 闭环 · 通用 · 证据 ●（图 4；图 11）</sub>
 - **CALM**: [Co-evolution of Algorithms and Language Model for Automatic Heuristic Design](https://arxiv.org/abs/2505.12285)<br>
   演化过程中用启发式的质量对生成器 LLM 做强化学习微调：单张 24 GB GPU 上的 4 位量化 7B 模型，胜过只调整提示词、使用大得多的 API 模型的方法。<br>
-  <sub>2025-05 · arXiv · 1 阶（智能体） · 改进：权重 · 闭环 · CS/ML · 证据 ○</sub>
+  <sub>2025-05 · ICLR 2026 · 1 阶（智能体） · 改进：权重 · 闭环 · CS/ML · 证据 ○</sub>
 - **EvoTune**: [Algorithm Discovery With LLMs: Evolutionary Search Meets Reinforcement Learning](https://arxiv.org/abs/2504.05108) · [代码](https://github.com/CLAIRE-Labo/EvoTune) · [主页](https://claire-labo.github.io/EvoTune/)<br>
   用强化学习在自身发现上微调驱动 FunSearch 式进化搜索的 LLM：用 1–3.8B 模型，在留出的装箱、旅行商和 flatpack 实例上均优于 FunSearch（如最优性差距 3.77→3.21）。<br>
-  <sub>2025-04 · COLM 2025 · 1 阶（智能体） · 改进：权重 · 闭环 · CS/ML、数学 · 证据 ●</sub>
+  <sub>2025-04 · COLM 2025 · 1 阶（智能体） · 改进：权重 · 闭环 · CS/ML、数学 · 证据 ●（表 1；图 2）</sub>
 - **EoH**: [Evolution of Heuristics: Towards Efficient Automatic Algorithm Design Using Large Language Model](https://arxiv.org/abs/2401.02051) · [代码](https://github.com/FeiLiu36/EoH)<br>
   「思路」与代码共同进化，在在线装箱上以少得多的 LLM 调用超过 FunSearch。<br>
   <sub>2024-01 · ICML 2024 · 0 阶（产物） · 改进：产物、代码/框架 · 闭环 · CS/ML · 证据 ○</sub>
@@ -522,13 +522,13 @@ AlphaProof 用自己找到的证明重新训练自身权重（1 阶），各轮�
   <sub>2025-02 · arXiv · 0 阶（产物） · 改进：产物、代码/框架 · 闭环 · CS/ML · 证据 ○</sub>
 - ★ **AutoML-Zero**: [Evolving Machine Learning Algorithms From Scratch](https://arxiv.org/abs/2003.03384)<br>
   只用基本数学运算做演化，重新发现了用反向传播训练的两层网络；最佳演化算法在留出的二分类 CIFAR-10 上达到 84.06%（调优两层网络为 82.22%），并能迁移到 SVHN 和 ImageNet。<br>
-  <sub>2020-03 · ICML 2020 · 0 阶（产物） · 改进：产物、代码/框架 · 闭环 · CS/ML · 证据 ●</sub>
+  <sub>2020-03 · ICML 2020 · 0 阶（产物） · 改进：产物、代码/框架 · 闭环 · CS/ML · 证据 ●（图 6；第 4.2 节）</sub>
 - **MLEvolver**: [Demystifying the Autoresearch Harness: How Context and Skills Shape Self-Evolving Agents](https://arxiv.org/abs/2611.28244)<br>
   把过往尝试保存为可单独检索的记录（比按时间截断最多高 19.2%），并删掉长期不用的经验，使机器学习科研智能体在 MLE-bench Lite 上 72.7% 的任务拿到奖牌，在 KernelBench Level 3 上 94% 的问题写出比 PyTorch 更快的正确内核。<br>
   <sub>2026-11 · arXiv · 0 阶（产物） · 改进：产物 · 闭环 · CS/ML · 证据 ○</sub>
 - **MLE Agents**: [Autonomous ML Engineering in Large-scale Recommendation Systems](https://arxiv.org/abs/2611.23910)<br>
   智能体为大型搜索排序模型提出、实现并训练改动，同时维护一份失败想法黑名单：1,097 个实验中 325 个被接受并叠加；最终模型在大规模 A/B 测试中把搜索量提高 0.23%。<br>
-  <sub>2026-11 · NeurIPS 2026 Workshop (Autonomous ML Research, oral) · 0 阶（产物） · 改进：产物 · 半闭环 · CS/ML · 证据 ●</sub>
+  <sub>2026-11 · NeurIPS 2026 Workshop (Autonomous ML Research, oral) · 0 阶（产物） · 改进：产物 · 半闭环 · CS/ML · 证据 ●（图 1；表 2）</sub>
 - **Moodi et al. 2026**: [Coding Agents as Autonomous World-Model Researchers](https://openreview.net/forum?id=FVBbSry3gO)<br>
   Codex 和 Claude Code 各有六小时、一个基础世界模型和只读评估器：64 次会话中有 63 次提高了留出测试集上的成绩（平均 +0.196），多数靠改模型架构或训练目标。<br>
   <sub>2026-10 · NeurIPS 2026 Workshop (Autonomous ML Research, spotlight) · 0 阶（产物） · 改进：产物 · 闭环 · CS/ML · 证据 ○</sub>
@@ -537,7 +537,7 @@ AlphaProof 用自己找到的证明重新训练自身权重（1 阶），各轮�
   <sub>2026-10 · NeurIPS 2026 Workshop (Autonomous ML Research) · 0 阶（产物） · 改进：产物 · 闭环 · CS/ML · 证据 ○</sub>
 - **Athanor**: [An Agent-Native System for Autonomous Post-Training Research](https://arxiv.org/abs/2610.21055)<br>
   在真实 GPU 上运行 104 小时，四个智能体用公开数据对 Qwen3-4B-Base 做后训练：开发集 67.3，从未见过的留出集 48.2，与官方指令模型（66.5 和 47.9）持平。<br>
-  <sub>2026-10 · arXiv · 0 阶（产物） · 改进：产物 · 闭环 · CS/ML · 证据 ●</sub>
+  <sub>2026-10 · arXiv · 0 阶（产物） · 改进：产物 · 闭环 · CS/ML · 证据 ●（表 1；图 1）</sub>
 - **Agora**: [Git as Shared Memory for Collective AutoResearch](https://arxiv.org/abs/2609.18094)<br>
   13 个智能体共用一张只追加的 Git 图，约 12 天发布 1703 条贡献，在不用梯度的权重迁移任务上把 bits/byte 从 3.39 降到 1.899，补上与 GPT-2 124M 差距的 62%。<br>
   <sub>2026-09 · NeurIPS 2026 Workshop (Autonomous ML Research, oral) · 1 阶（智能体） · 改进：记忆 · 闭环 · CS/ML · 证据 ○</sub>
@@ -553,7 +553,7 @@ AlphaProof 用自己找到的证明重新训练自身权重（1 阶），各轮�
 - **MLEvolve**: [A Self-Evolving Framework for Automated Machine Learning Algorithm Discovery](https://arxiv.org/abs/2606.06473) · [代码](https://github.com/InternScience/MLEvolve) · [主页](https://internscience.github.io/MLEvolve/)<br>
   回顾式记忆在搜索分支和任务之间复用：12 小时预算下 MLE-bench 奖牌率最高，并在数学优化任务上超过 AlphaEvolve。<br>
   <sub>2026-06 · arXiv · 1 阶（智能体） · 改进：记忆 · 闭环 · CS/ML、数学 · 证据 ○</sub>
-- **LLMZero**: [Discovering Adaptive Training Strategies for RL Post-Training via LLM Agents](https://arxiv.org/abs/2606.18388)<br>
+- **LLMZero**: [Discovering Adaptive Training Strategies for RL Post-Training via LLM Agents](https://arxiv.org/abs/2606.18388) · [代码](https://github.com/amazon-science/LLMZero)<br>
   LLM 智能体在强化学习微调的训练过程上做树搜索，逐个诊断检查点并同时调整多个超参数：在四个用 GRPO 训练的任务上，相对基座模型提升 9–140%，相对网格搜索提升 6–15%。<br>
   <sub>2026-06 · arXiv · 0 阶（产物） · 改进：产物 · 闭环 · CS/ML · 证据 ○</sub>
 - **Heuresis**: [Search Strategies for Autonomous AI Research Agents Across Quality, Diversity and Novelty](https://arxiv.org/abs/2606.25198) · [代码](https://github.com/a-antoniades/Heuresis)<br>
@@ -561,19 +561,19 @@ AlphaProof 用自己找到的证明重新训练自身权重（1 阶），各轮�
   <sub>2026-06 · arXiv · 0 阶（产物） · 改进：产物 · 闭环 · CS/ML · 证据 ○</sub>
 - **HASTE**: [Why Solve It Twice? Hierarchical Accumulation of Skills for Transfer-Efficient ML Engineering](https://arxiv.org/abs/2606.30911)<br>
   技能按全局、领域、单场比赛三层保存，并在之后的比赛中复用：热启动所需迭代次数减少 52%，随技能库扩大，被保留的修改比例从 42% 升到 85%。<br>
-  <sub>2026-06 · ICML 2026 Workshop (DL4C) · 1 阶（智能体） · 改进：技能/工具 · 闭环 · CS/ML · 证据 ●</sub>
+  <sub>2026-06 · ICML 2026 Workshop (DL4C) · 1 阶（智能体） · 改进：技能/工具 · 闭环 · CS/ML · 证据 ●（第 4.3 节）</sub>
 - **AutoTrainess**: [Teaching Language Models to Improve Language Models Autonomously](https://arxiv.org/abs/2606.31551)<br>
   为规划、数据、训练和评测定制的工具，加上持久的实验日志，使编程智能体在自主后训练基准 PostTrainBench 上的得分高于只用命令行：GPT-5.4 从 23.21 升到 26.94，DeepSeek-V4-Flash 从 12.13 升到 19.58。<br>
   <sub>2026-06 · arXiv · 0 阶（产物） · 改进：产物 · 闭环 · CS/ML · 证据 ○</sub>
-- **A-Evolve-Training**: [Autonomous Post-Training of a 30B Model](https://arxiv.org/abs/2606.20657)<br>
+- **A-Evolve-Training**: [Autonomous Post-Training of a 30B Model](https://arxiv.org/abs/2606.20657) · [代码](https://github.com/A-EVO-Lab/a-evolve)<br>
   无人参与的自动循环经四轮后训练，把 30B Nemotron 模型在 NVIDIA 推理挑战赛榜单上的成绩从 0.80 提到 0.86（人类第一名 0.87，约 4000 队中排第 8）；验证集分数不再反映榜单成绩后，它自行改写了搜索策略。<br>
   <sub>2026-06 · arXiv · 1 阶（智能体） · 改进：提示/策略、记忆 · 闭环 · CS/ML · 证据 ○</sub>
-- **Ning et al. 2026**: [Auto Research with Specialist Agents Develops Effective and Non-Trivial Training Recipes](https://arxiv.org/abs/2605.05724)<br>
+- **Ning et al. 2026**: [Auto Research with Specialist Agents Develops Effective and Non-Trivial Training Recipes](https://arxiv.org/abs/2605.05724) · [代码](https://github.com/cxcscmu/Auto-Research-Recipes)<br>
   专职智能体改写训练配方，并从每次由外部评估器打分、经过合规检查的试验中学习：小型 NanoChat 语言模型的 CORE 分数提高 38.7%，把 CIFAR-10 训练到 96% 准确率的用时缩短 4.59%，157 次关键提交全部经过审计。<br>
   <sub>2026-05 · arXiv · 0 阶（产物） · 改进：产物、代码/框架 · 闭环 · CS/ML · 证据 ○</sub>
 - **AutoTTS**: [LLMs Improving LLMs: Agentic Discovery for Test-Time Scaling](https://arxiv.org/abs/2605.08083) · [代码](https://github.com/zhengkid/AutoTTS)<br>
   智能体在 AIME 2024 的预采样推理轨迹上搜索五轮，得到一个决定何时分支、何时停止的控制器：在留出的竞赛题上准确率与 64 次采样多数投票相当（45.3 对 45.2），token 少约 69.5%；整个搜索花费 39.9 美元。<br>
-  <sub>2026-05 · NeurIPS 2026 Workshop (Meta-Agents) · 0 阶（产物） · 改进：产物、代码/框架 · 闭环 · CS/ML · 证据 ●</sub>
+  <sub>2026-05 · NeurIPS 2026 Workshop (Meta-Agents) · 0 阶（产物） · 改进：产物、代码/框架 · 闭环 · CS/ML · 证据 ●（图 4；表 1）</sub>
 - **AutoResearchClaw**: [Self-Reinforcing Autonomous Research with Human-AI Collaboration](https://arxiv.org/abs/2605.20025) · [代码](https://github.com/aiming-lab/AutoResearchClaw)<br>
   多智能体自主科研流水线在 25 个课题的 ARC-Bench 上全自动得 0.596，在关键节点加入人工指导得 0.648，AI Scientist v2 为 0.419；去掉跨轮次经验库后，论文质量从 5.62 降到 5.14。<br>
   <sub>2026-05 · arXiv · 1 阶（智能体） · 改进：记忆 · 闭环 · CS/ML · 证据 ○</sub>
@@ -600,29 +600,29 @@ AlphaProof 用自己找到的证明重新训练自身权重（1 阶），各轮�
   <sub>2026-03 · arXiv · 0 阶（产物） · 改进：产物 · 闭环 · CS/ML、通用 · 证据 ○</sub>
 - **AIRA₂**: [AIRA_2: Overcoming Bottlenecks in AI Research Agents](https://arxiv.org/abs/2603.26499)<br>
   异步多 GPU 搜索：MLE-bench 百分位排名 24 小时 81.5%、72 小时 83.1%（最强基线 72.7%），在 20 个 AIRS-Bench 任务中的 6 个上超过人类最好水平；此前报告的过拟合其实来自评估噪声。<br>
-  <sub>2026-03 · arXiv · 0 阶（产物） · 改进：产物 · 闭环 · CS/ML · 证据 ○</sub>
-- **MARS**: [Modular Agent with Reflective Search for Automated AI Research](https://arxiv.org/abs/2602.02660)<br>
+  <sub>2026-03 · NeurIPS 2026 · 0 阶（产物） · 改进：产物 · 闭环 · CS/ML · 证据 ○</sub>
+- **MARS**: [Modular Agent with Reflective Search for Automated AI Research](https://arxiv.org/abs/2602.02660) · [代码](https://github.com/jfc43/MARS)<br>
   考虑计算预算的规划，加上比较不同解的反思记忆：MLE-bench 上开源方法最好，所用经验中 63% 来自其他搜索分支。<br>
   <sub>2026-02 · ICML 2026 · 0 阶（产物） · 改进：产物 · 闭环 · CS/ML · 证据 ○</sub>
 - **ML-Master 2.0**: [Toward Ultra-Long-Horizon Agentic Science: Cognitive Accumulation for Machine Learning Engineering](https://arxiv.org/abs/2601.10402) · [代码](https://github.com/sjtu-sai-agents/ML-Master) · [主页](https://sjtu-sai-agents.github.io/ML-Master/)<br>
   用分层缓存把原始执行轨迹提炼为长期知识和跨任务经验，每次运行 24 小时：MLE-bench 奖牌率 56.44%，比 ML-Master 相对提高 92.7%。<br>
   <sub>2026-01 · ICML 2026 · 1 阶（智能体） · 改进：记忆 · 闭环 · CS/ML · 证据 ○</sub>
-- **Khalid et al. 2026**: [From Memorization to Creativity: LLM as a Designer of Novel Neural Architectures](https://arxiv.org/abs/2601.02997)<br>
+- **Khalid et al. 2026**: [From Memorization to Creativity: LLM as a Designer of Novel Neural Architectures](https://arxiv.org/abs/2601.02997) · [代码](https://github.com/ABrain-One/nn-rag)<br>
   代码大模型用自己生成、通过验证且足够新颖的 CNN 连续微调 22 轮：CIFAR-10 上训练一个 epoch 后的平均准确率从 28.1% 升到 51.0%，超过 40% 的比例从 2.0% 升到 96.8%；在 CIFAR-100 和 SVHN 上重跑，趋势相同。<br>
   <sub>2026-01 · CVPR 2026 Workshop · 1 阶（智能体） · 改进：权重 · 闭环 · CS/ML · 证据 ○</sub>
 - **DeepScientist**: [Advancing Frontier-Pushing Scientific Findings Progressively](https://arxiv.org/abs/2509.26603) · [代码](https://github.com/ResearAI/DeepScientist)<br>
   自主提出约 5,000 个想法，用 2 万 GPU 小时实验验证约 1,100 个，在智能体失败归因、LLM 推理加速和 AI 文本检测三项任务上分别超过人类最好方法 183.7%、1.9% 和 7.9%。<br>
-  <sub>2025-09 · ICLR 2026 · 0 阶（产物） · 改进：产物 · 闭环 · CS/ML · 证据 ●</sub>
-- **SLDAgent**: [Can Language Models Discover Scaling Laws?](https://arxiv.org/abs/2507.21184)<br>
+  <sub>2025-09 · ICLR 2026 · 0 阶（产物） · 改进：产物 · 闭环 · CS/ML · 证据 ●（图 1；图 3）</sub>
+- **SLDAgent**: [Can Language Models Discover Scaling Laws?](https://arxiv.org/abs/2507.21184) · [代码](https://github.com/linhaowei1/SLD)<br>
   同时演化缩放律的函数形式和拟合代码：发现的定律在全部 8 个任务上外推都比人类既有定律更准。<br>
-  <sub>2025-07 · arXiv · 0 阶（产物） · 改进：产物 · 闭环 · CS/ML · 证据 ●</sub>
+  <sub>2025-07 · ICLR 2026 · 0 阶（产物） · 改进：产物 · 闭环 · CS/ML · 证据 ●（图 4；表 2）</sub>
 - **ASI-Arch**: [Neural Architecture Discovery via Autonomous Evolution](https://arxiv.org/abs/2507.18074) · [代码](https://github.com/GAIR-NLP/ASI-Arch) · [主页](https://gair-nlp.github.io/ASI-Arch/)<br>
   自主开展 1,773 次线性注意力架构实验；105 个设计在 340M 参数规模上超过 DeltaNet 基线，但在 1.3B 规模、6 个留出基准上，5 个入围架构平均只高 0.29 分（1 个低于基线），每个只训一次。<br>
   <sub>2025-07 · COLM 2026 · 0 阶（产物） · 改进：产物、记忆 · 闭环 · CS/ML · 证据 ○</sub>
-- **ML-Master**: [Towards AI-for-AI via Integration of Exploration and Reasoning](https://arxiv.org/abs/2506.16499)<br>
+- **ML-Master**: [Towards AI-for-AI via Integration of Exploration and Reasoning](https://arxiv.org/abs/2506.16499) · [代码](https://github.com/sjtu-sai-agents/ML-Master)<br>
   按范围选择的记忆在并行解题轨迹之间共享经验：12 小时内 MLE-bench 平均奖牌率 29.3%。<br>
   <sub>2025-06 · arXiv · 0 阶（产物） · 改进：产物 · 闭环 · CS/ML · 证据 ○</sub>
-- **Genesys**: [Language Modeling by Language Models](https://arxiv.org/abs/2506.20249)<br>
+- **Genesys**: [Language Modeling by Language Models](https://arxiv.org/abs/2506.20249) · [代码](https://github.com/allenai/genesys)<br>
   架构在 14M 到 350M 的规模阶梯上逐级提出、评审并预训练：1,162 个设计中 1,062 个经预训练验证；最好的设计在 9 个基准中的 6 个上超过 GPT-2 和 Mamba2。<br>
   <sub>2025-06 · arXiv · 0 阶（产物） · 改进：产物 · 闭环 · CS/ML · 证据 ○</sub>
 - **R&D-Agent**: [An LLM-Agent Framework Towards Autonomous Data Science](https://arxiv.org/abs/2505.14738) · [代码](https://github.com/microsoft/RD-Agent)<br>
@@ -630,16 +630,16 @@ AlphaProof 用自己找到的证明重新训练自身权重（1 阶），各轮�
   <sub>2025-05 · arXiv · 0 阶（产物） · 改进：产物 · 闭环 · CS/ML · 证据 ○</sub>
 - **MLE-STAR**: [Machine Learning Engineering Agent via Search and Targeted Refinement](https://arxiv.org/abs/2506.15692) · [博客](https://research.google/blog/mle-star-a-state-of-the-art-machine-learning-engineering-agents/)<br>
   先用网络搜索找到合适模型，再按消融结果逐块改进代码：在 64% 的 MLE-bench Lite 比赛中获得奖牌。<br>
-  <sub>2025-05 · arXiv · 0 阶（产物） · 改进：产物 · 闭环 · CS/ML · 证据 ○</sub>
+  <sub>2025-05 · NeurIPS 2025 · 0 阶（产物） · 改进：产物 · 闭环 · CS/ML · 证据 ○</sub>
 - **ML-Agent**: [Reinforcing LLM Agents for Autonomous Machine Learning Engineering](https://arxiv.org/abs/2505.23723)<br>
   在 9 个机器学习任务上用逐步强化学习在线训练 7B 的 Qwen-2.5 智能体，收益随训练持续上升：10 个留出的 MLE-bench 任务上比初始脚本平均提升约 16%，超过 671B 的 DeepSeek-R1 智能体。<br>
-  <sub>2025-05 · arXiv · 1 阶（智能体） · 改进：权重 · 闭环 · CS/ML · 证据 ●</sub>
-- **CodeScientist**: [End-to-End Semi-Automated Scientific Discovery with Code-based Experimentation](https://arxiv.org/abs/2503.22708)<br>
+  <sub>2025-05 · ICML 2026 · 1 阶（智能体） · 改进：权重 · 闭环 · CS/ML · 证据 ●（图 3）</sub>
+- **CodeScientist**: [End-to-End Semi-Automated Scientific Discovery with Code-based Experimentation](https://arxiv.org/abs/2503.22708) · [代码](https://github.com/allenai/codescientist)<br>
   在论文与代码块的组合上做遗传搜索，运行数百个实验：报告 19 项发现，经评审、代码审查和复现后 6 项被认为可靠且有增量新意。<br>
   <sub>2025-03 · ACL 2025 Findings · 0 阶（产物） · 改进：产物 · 闭环 · CS/ML · 证据 ○</sub>
 - **AgentRxiv**: [Towards Collaborative Autonomous Research](https://arxiv.org/abs/2503.18102) · [代码](https://github.com/SamuelSchmidgall/AgentLaboratory) · [主页](https://agentrxiv.github.io/)<br>
   智能体实验室在共享预印本服务器上发布和阅读报告，研发推理与提示方法：在先前工作基础上继续研究使 MATH-500 相对提升 11.4%，多个实验室共享成果提升 13.7%，最好的方法迁移到其他基准平均提升 3.3%。<br>
-  <sub>2025-03 · arXiv · 1 阶（智能体） · 改进：记忆 · 闭环 · CS/ML · 证据 ●</sub>
+  <sub>2025-03 · arXiv · 1 阶（智能体） · 改进：记忆 · 闭环 · CS/ML · 证据 ●（图 4；图 5A）</sub>
 - **Dolphin**: [Moving Towards Closed-loop Auto-research through Thinking, Practice, and Feedback](https://arxiv.org/abs/2501.03916) · [代码](https://github.com/InternScience/Dolphin) · [主页](https://alpha-innovator.github.io/Dolphin-project-page/)<br>
   依据以往实验结果和检索到的论文生成想法，实现并调试后把结果反馈给下一轮：任务表现持续提升，在 3D 点云分类上提出的方法与已发表的最好方法相当。<br>
   <sub>2025-01 · ACL 2025 · 0 阶（产物） · 改进：产物、代码/框架 · 闭环 · CS/ML · 证据 ○</sub>
@@ -663,7 +663,7 @@ AlphaProof 用自己找到的证明重新训练自身权重（1 阶），各轮�
   <sub>2024-04 · ICLR 2025 · 0 阶（产物） · 改进：产物 · 闭环 · 物理、生物、材料 · 证据 ○</sub>
 - **Virtual Cell Campaign**: [Human-Steered Recursive Improvement in a Month-Long Virtual Cell Research Campaign](https://arxiv.org/abs/2611.37759)<br>
   历时一个月的自动研究，人类每天只发几条消息引导：验证分数从 0.104 升到 0.234，测试榜排名前 12.6%，花费约 7,700 美元；为限量使用的官方评分器学到的代理评分器（相关系数 0.24→0.8）让分数得以持续上升。<br>
-  <sub>2026-11 · arXiv · 1 阶（智能体） · 改进：代码/框架、验证器 · 半闭环 · 生物 · 证据 ●</sub>
+  <sub>2026-11 · arXiv · 1 阶（智能体） · 改进：代码/框架、验证器 · 半闭环 · 生物 · 证据 ●（图 2a；表 1）</sub>
 - **Simjecture**: [Counterexample-driven autonomous research with application to excess radiated energy in a Z-pinch](https://arxiv.org/abs/2611.03721) · [代码](https://github.com/tomzhu0225/simjecture)<br>
   反例驱动的研究 agent 用 136 小时在仿真中研究 Z 箍缩的辐射能量过剩；展宽尾随等离子体分布后，153 J 的辐射计能量缺口被解释到 0.08% 以内。<br>
   <sub>2026-11 · arXiv · 0 阶（产物） · 改进：产物 · 半闭环 · 物理 · 证据 ○</sub>
@@ -678,7 +678,7 @@ AlphaProof 用自己找到的证明重新训练自身权重（1 阶），各轮�
   <sub>2026-10 · arXiv · 0 阶（产物） · 改进：产物 · 闭环 · 物理、CS/ML · 证据 ○</sub>
 - **EvoSim**: [Learning to Model, Modeling to Learn](https://arxiv.org/abs/2610.11344)<br>
   根据实验偏差修改电池模型的机理和方程，并把学到的研究流程用到相关任务上；析锂起始点预测误差 1.79% SOC，行车工况电压 RMSE 7.62 mV；45 组配对实验中，模型与物理错误从 33 次降到 21 次。<br>
-  <sub>2026-10 · arXiv · 1 阶（智能体） · 改进：产物、记忆、技能/工具 · 闭环 · 化学、材料 · 证据 ●</sub>
+  <sub>2026-10 · arXiv · 1 阶（智能体） · 改进：产物、记忆、技能/工具 · 闭环 · 化学、材料 · 证据 ●（图 4b；表 8）</sub>
 - **EasyFoam**: [Skill-Oriented OpenFOAM Agents with Evidence-Driven Evolution](https://arxiv.org/abs/2611.14525)<br>
   根据任务轨迹改写可复用的 OpenFOAM 技能文件，只有在验证集上胜出才保留；模型参数不变，57 个留出 CFD 任务的通过率从 31.6% 升到 47.4%。<br>
   <sub>2026-09 · arXiv · 1 阶（智能体） · 改进：技能/工具 · 闭环 · 物理 · 证据 ○</sub>
@@ -690,7 +690,7 @@ AlphaProof 用自己找到的证明重新训练自身权重（1 阶），各轮�
   <sub>2026-08 · arXiv · 1 阶（智能体） · 改进：记忆、权重 · 闭环 · 物理、化学、生物、材料 · 证据 ○</sub>
 - **RLVP**: [Reinforcement Learning with Verifiable Physics: Post-training LLMs with Continuous Rewards](https://arxiv.org/abs/2607.10474)<br>
   以 PDE 残差和相对参考解的误差为奖励做 GRPO 后训练，14B 模型在训练过的 PDE 类型上 pass@1 从 0.06 升到 0.89；在 10 个未见过的 PDE 上，7B 模型的 pass@8 从 0.28 升到 0.57。<br>
-  <sub>2026-07 · arXiv · 1 阶（智能体） · 改进：权重 · 闭环 · 数学、物理 · 证据 ○</sub>
+  <sub>2026-07 · NeurIPS 2026 · 1 阶（智能体） · 改进：权重 · 闭环 · 数学、物理 · 证据 ○</sub>
 - **Liu et al. 2026**: [Harnessing agent memory to build lifelong AI partners for materials scientists](https://arxiv.org/abs/2608.11224)<br>
   持久记忆使 GPT-5.2 在 49 个材料计算工具调用问题上的成功率接近翻倍，避免 92% 的重复错误；在 13 个模拟工作流上，到第三轮 token 用量减半。<br>
   <sub>2026-07 · arXiv · 1 阶（智能体） · 改进：记忆、技能/工具 · 闭环 · 材料 · 证据 ○</sub>
@@ -700,24 +700,24 @@ AlphaProof 用自己找到的证明重新训练自身权重（1 阶），各轮�
 - **Sun et al. 2026**: [Self-Evolving Scientific Agent Designs Physically Reasoned White-Box Fluid Control](https://arxiv.org/abs/2606.08405) · [代码](https://github.com/scaling-group/agent-fluid)<br>
   一组 agent 继承按 Elo 评分筛选的设计知识，经 20 轮、81 次 CFD 仿真进化出显式的游动控制器；达到控制目标并通过全部 12 项泛化测试，行为克隆加 PPO 的基线大多失败。<br>
   <sub>2026-06 · arXiv · 1 阶（智能体） · 改进：记忆、代码/框架 · 闭环 · 物理 · 证据 ○</sub>
-- **HExA**: [Hierarchical Experimentalist Agents](https://arxiv.org/abs/2606.29315)<br>
+- **HExA**: [Hierarchical Experimentalist Agents](https://arxiv.org/abs/2606.29315) · [代码](https://github.com/General-Exp-3-Continual-Learning-Agent/HeXA-Hierarchical-Experimentalist-Agents)<br>
   LLM 智能体把自己做实验的经验提炼成可复用的技能：在模拟物理谜题集 Interphyre 最难的两关上，留出测试的成功率从 0% 升到 83% 和 96%；从较易谜题迁移来的技能把其中一关从 11%（标准智能体）提到 44%。<br>
-  <sub>2026-06 · NeurIPS 2026 Workshop (Meta-Agents) · 1 阶（智能体） · 改进：技能/工具 · 闭环 · 物理、通用 · 证据 ●</sub>
+  <sub>2026-06 · NeurIPS 2026 Workshop (Meta-Agents) · 1 阶（智能体） · 改进：技能/工具 · 闭环 · 物理、通用 · 证据 ●（图 4）</sub>
 - **Heitritter et al. 2026**: [Evolving Quantum Error-Correcting Encodings for Molecular Simulation](https://arxiv.org/abs/2606.25870) · [博客](https://qbraid.com/press/qbraid-uses-alphaevolve-for-quantum-error-correction)<br>
   LLM 引导的程序进化为分子找到码距精确为 5（一个实例为 6）的超快费米子–量子比特编码，据作者所知是首个码距超过 3 的此类编码，所需数据量子比特比 Jordan–Wigner 加表面码方案少 4.2–5.0 倍。<br>
-  <sub>2026-06 · arXiv · 0 阶（产物） · 改进：产物、代码/框架 · 半闭环 · 物理、化学 · 证据 ●</sub>
+  <sub>2026-06 · arXiv · 0 阶（产物） · 改进：产物、代码/框架 · 半闭环 · 物理、化学 · 证据 ●（表 2；表 3）</sub>
 - **FunctionEvolve**: [Structure-Guided Symbolic Regression with LLMs](https://arxiv.org/abs/2606.07704) · [代码](https://github.com/Phoinikas03/FunctionEvolve)<br>
   在 LLM 引导下进化表达式树，并按结构拟合系数；在 LLM-SRBench 合成题中精确还原 129 个方程里的 107 个，首选答案的还原率是此前最好结果的 3.6 倍。<br>
-  <sub>2026-06 · arXiv · 0 阶（产物） · 改进：产物 · 闭环 · 物理、化学、生物、材料 · 证据 ○</sub>
+  <sub>2026-06 · NeurIPS 2026 · 0 阶（产物） · 改进：产物 · 闭环 · 物理、化学、生物、材料 · 证据 ○</sub>
 - **Deliberate Evolution**: [Agentic Reasoning for Sample-Efficient Symbolic Regression with LLMs](https://arxiv.org/abs/2606.04360) · [代码](https://github.com/Xinyu-Pang/Deliberate-Evolution)<br>
   把提出方程与调控搜索分开，配以自适应算子、诊断工具和反思记忆；在 LLM-SRBench 各领域超过基于 LLM 的符号回归基线，只用常规采样预算的 40%。<br>
   <sub>2026-06 · ICML 2026 · 0 阶（产物） · 改进：产物 · 闭环 · 物理、化学、生物、材料 · 证据 ○</sub>
-- **CatDT**: [Autonomous heterogeneous catalyst discovery with a self-evolving multi-agent digital twin](https://arxiv.org/abs/2606.05050)<br>
+- **CatDT**: [Autonomous heterogeneous catalyst discovery with a self-evolving multi-agent digital twin](https://arxiv.org/abs/2606.05050) · [代码](https://github.com/AI4QC/catdt-gs)<br>
   自演化的工作态催化剂数字孪生：在 600 个表面上能垒计算成功率从 41% 升到 84%，预测与实验相差 0.5–2 倍以内；提出非贵金属 Ni@ZrO2 催化剂，模拟性能可比 Pt。<br>
   <sub>2026-06 · arXiv · 1 阶（智能体） · 改进：记忆、技能/工具 · 闭环 · 化学、材料 · 证据 ○</sub>
 - **LLM-AutoSciLab**: [Closed-Loop Scientific Discovery via Active Experimentation with LLMs](https://arxiv.org/abs/2605.24043) · [代码](https://github.com/scientific-discovery/LLM-AutoSciLab)<br>
   LLM 提出候选机制，挑选最能区分它们的模拟实验，再据结果修正；NewtonBench 符号准确率 67.6%，样本效率是最强基线的 2–5 倍。<br>
-  <sub>2026-05 · arXiv · 0 阶（产物） · 改进：产物 · 闭环 · 物理、化学、生物 · 证据 ○</sub>
+  <sub>2026-05 · COLM 2026 · 0 阶（产物） · 改进：产物 · 闭环 · 物理、化学、生物 · 证据 ○</sub>
 - **IGSR**: [Influence-Guided Symbolic Regression: Scientific Discovery via LLM-Driven Equation Search with Granular Feedback](https://arxiv.org/abs/2605.29184) · [代码](https://github.com/DrShushen/IGSR)<br>
   LLM 提出基函数项，按每一项对留出集精度的边际贡献打分，并在树搜索中剪枝；发现 DNA 甲基化与 RNA 聚合酶 II 暂停之间的联系，随后的湿实验支持了这一结果。<br>
   <sub>2026-05 · ICML 2026 · 0 阶（产物） · 改进：产物 · 闭环 · 生物、医学 · 证据 ○</sub>
@@ -735,8 +735,8 @@ AlphaProof 用自己找到的证明重新训练自身权重（1 阶），各轮�
   <sub>2026-02 · KDD 2026 · 1 阶（智能体） · 改进：权重 · 闭环 · 物理 · 证据 ○</sub>
 - **MadEvolve**: [Evolutionary Optimization of Cosmological Algorithms with Large Language Models](https://arxiv.org/abs/2602.15951) · [主页](https://madevolve.org)<br>
   AlphaEvolve 式代码演化，并显式优化自由参数：在宇宙学初始条件重建、21 厘米前景去除和 N 体模拟重子效应三项任务上都明显优于人类算法。<br>
-  <sub>2026-02 · arXiv · 0 阶（产物） · 改进：代码/框架 · 闭环 · 物理 · 证据 ○</sub>
-- **JSI**: [Sample Efficient Generative Molecular Optimization with Joint Self-Improvement](https://arxiv.org/abs/2602.10984)<br>
+  <sub>2026-02 · Machine Learning: Science and Technology 2026 · 0 阶（产物） · 改进：代码/框架 · 闭环 · 物理 · 证据 ○</sub>
+- **JSI**: [Sample Efficient Generative Molecular Optimization with Joint Self-Improvement](https://arxiv.org/abs/2602.10984) · [代码](https://github.com/szczurek-lab/jsi)<br>
   生成器与代理评估器联合模型在高分样本上迭代自我微调；在小预算下的对接和抗菌肽任务上超过 SOTA。<br>
   <sub>2026-02 · NeurIPS 2026 · 1 阶（智能体） · 改进：权重、验证器 · 闭环 · 化学、生物 · 证据 ○</sub>
 - **InternAgent-1.5**: [A Unified Agentic Framework for Long-Horizon Autonomous Scientific Discovery](https://arxiv.org/abs/2602.08990) · [代码](https://github.com/InternScience/InternAgent)<br>
@@ -751,13 +751,13 @@ AlphaProof 用自己找到的证明重新训练自身权重（1 阶），各轮�
 - **SR-LLM**: [An incremental symbolic regression framework driven by LLM-based retrieval-augmented generation](https://doi.org/10.1073/pnas.2516995122) · [代码](https://github.com/ThuOneLab/SR-LLM)<br>
   LLM 从不断积累的知识库中检索、组合符号单元，再由深度强化学习拼成方程；精确还原 100 个 Feynman 方程中的 76.1%，并从真实驾驶数据中推出新的跟车模型。<br>
   <sub>2025-12 · PNAS 2025 · 0 阶（产物） · 改进：产物、记忆 · 闭环 · 物理、通用 · 证据 ○</sub>
-- **CASCADE**: [Cumulative Agentic Skill Creation through Autonomous Development and Evolution](https://arxiv.org/abs/2512.23880)<br>
+- **CASCADE**: [Cumulative Agentic Skill Creation through Autonomous Development and Evolution](https://arxiv.org/abs/2512.23880) · [代码](https://github.com/CederGroupHub/CASCADE)<br>
   智能体把工具使用沉淀为可共享的技能：在 116 个材料与化学研究任务上用 GPT-5 达到 93.3%，去掉演化机制只有 35.4%。<br>
   <sub>2025-12 · arXiv · 1 阶（智能体） · 改进：技能/工具 · 闭环 · 材料、化学 · 证据 ○</sub>
 - **Kosmos**: [An AI Scientist for Autonomous Discovery](https://arxiv.org/abs/2511.02824) · [博客](https://edisonscientific.com/news/announcing-kosmos)<br>
   79.4% 的陈述被判为准确；有价值发现数随循环次数线性增长（至 20 轮）；7 项重点发现。<br>
-  <sub>2025-11 · arXiv · 0 阶（产物） · 改进：世界模型、产物 · 闭环 · 生物、材料、通用 · 证据 ●</sub>
-- **SR-Scientist**: [Scientific Equation Discovery With Agentic AI](https://arxiv.org/abs/2510.11661)<br>
+  <sub>2025-11 · arXiv · 0 阶（产物） · 改进：世界模型、产物 · 闭环 · 生物、材料、通用 · 证据 ●（图 1e；图 1f）</sub>
+- **SR-Scientist**: [Scientific Equation Discovery With Agentic AI](https://arxiv.org/abs/2510.11661) · [代码](https://github.com/GAIR-NLP/SR-Scientist)<br>
   LLM 自行分析数据、把方程写成代码提交评估并长程修改，再用强化学习进一步训练：在四个学科上比基线高 6–35 个百分点，并能泛化到域外数据。<br>
   <sub>2025-10 · ICLR 2026 · 1 阶（智能体） · 改进：权重 · 闭环 · 物理、化学、材料 · 证据 ○</sub>
 - **GeoEvolve**: [Automating Geospatial Model Discovery via Multi-Agent Large Language Models](https://arxiv.org/abs/2509.21593)<br>
@@ -765,8 +765,8 @@ AlphaProof 用自己找到的证明重新训练自身权重（1 阶），各轮�
   <sub>2025-09 · arXiv · 0 阶（产物） · 改进：产物、代码/框架 · 闭环 · 地球 · 证据 ○</sub>
 - **ERA**: [An AI system to help scientists write expert-level empirical software](https://doi.org/10.1038/s41586-026-10658-6) · [主页](https://google-research.github.io/era/) · [博客](https://research.google/blog/accelerating-scientific-discovery-with-ai-powered-empirical-software/)<br>
   以质量指标为目标、由 LLM 引导的科研代码树搜索：在公开榜单上 40 种单细胞整合方法超过最好的人类方法；14 个 COVID-19 住院预测模型优于 CDC 集成模型。<br>
-  <sub>2025-09 · Nature 2026 · 0 阶（产物） · 改进：产物、代码/框架 · 闭环 · 生物、医学、地球 · 证据 ●</sub>
-- **Evo-MCTS**: [Automated Algorithmic Discovery for Scientific Computing through LLM-Guided Evolutionary Search: A Case Study in Gravitational-Wave Detection](https://arxiv.org/abs/2508.03661)<br>
+  <sub>2025-09 · Nature 2026 · 0 阶（产物） · 改进：产物、代码/框架 · 闭环 · 生物、医学、地球 · 证据 ●（图 2b；扩展数据图 2）</sub>
+- **Evo-MCTS**: [Automated Algorithmic Discovery for Scientific Computing through LLM-Guided Evolutionary Search: A Case Study in Gravitational-Wave Detection](https://arxiv.org/abs/2508.03661) · [代码](https://github.com/iphysresearch/evo-mcts)<br>
   对 LLM 编写的引力波探测流程做演化树搜索：在 MLGWSC-1 上比领域专用方法高 20.2%，比 LLM 优化框架高 59.1%，适应度在独立测试集上依然成立。<br>
   <sub>2025-08 · arXiv · 0 阶（产物） · 改进：产物、代码/框架 · 闭环 · 物理 · 证据 ○</sub>
 - **STELLA**: [Self-Evolving LLM Agent for Biomedical Research](https://arxiv.org/abs/2507.02004) · [代码](https://github.com/zaixizhang/STELLA) · [主页](https://stella-agent.app/)<br>
@@ -775,7 +775,7 @@ AlphaProof 用自己找到的证明重新训练自身权重（1 阶），各轮�
 - **EarthLink**: [A Self-Evolving AI Agent System for Climate Science](https://arxiv.org/abs/2507.17311) · [代码](https://github.com/OpenEarthLab/EarthLink)<br>
   36 项气候任务上接近初级研究员水平；第二轮用更新后的库，调试轮数和耗时都下降；在提前 8 个月预测大西洋尼诺的问题上找到前兆组合，预报技巧 0.46，此前最好模型为 0.39。<br>
   <sub>2025-07 · arXiv · 1 阶（智能体） · 改进：记忆、技能/工具 · 半闭环 · 地球 · 证据 ○</sub>
-- **AutoDiscovery**: [Open-ended Scientific Discovery via Bayesian Surprise](https://arxiv.org/abs/2507.00310)<br>
+- **AutoDiscovery**: [Open-ended Scientific Discovery via Bayesian Surprise](https://arxiv.org/abs/2507.00310) · [代码](https://github.com/allenai/autodiscovery-neurips)<br>
   在嵌套假设上做树搜索，以执行分析后的贝叶斯惊奇度为奖励：固定预算下，在 21 个真实数据集上比对照方法多 5–29% 的发现。<br>
   <sub>2025-06 · NeurIPS 2025 · 0 阶（产物） · 改进：产物 · 闭环 · 通用 · 证据 ○</sub>
 - **PiFlow**: [Principle-Aware Scientific Discovery with Multi-Agent Collaboration](https://arxiv.org/abs/2505.15047) · [代码](https://github.com/amair-lab/PiFlow)<br>
@@ -837,16 +837,16 @@ AlphaProof 用自己找到的证明重新训练自身权重（1 阶），各轮�
   <sub>2023-12 · Nature 2023 · 0 阶（产物） · 改进：产物、代码/框架 · 半闭环 · 化学 · 证据 ○</sub>
 - ★ **A-Lab**: [An autonomous laboratory for the accelerated synthesis of inorganic materials](https://doi.org/10.1038/s41586-023-06734-w) · [代码](https://github.com/CederGroupHub/alabos)<br>
   机器人固相合成实验室用文献训练的语言模型提出配方、再由主动学习改进，17 天内合成出 57 个计算预测的无机目标中的 36 个（2026 年更正修改了数量和标题，最初报告为 58 个中的 41 个）。<br>
-  <sub>2023-11 · Nature 2023 · 0 阶（产物） · 改进：产物、世界模型 · 闭环 · 材料 · 证据 ●</sub>
+  <sub>2023-11 · Nature 2023 · 0 阶（产物） · 改进：产物、世界模型 · 闭环 · 材料 · 证据 ●（图 2；图 3e）</sub>
 - ★ **Mobile robotic chemist**: [A mobile robotic chemist](https://doi.org/10.1038/s41586-020-2442-2) · [博客](https://news.liverpool.ac.uk/2020/07/08/experiment-too-big-hire-a-mobile-robot-scientist/)<br>
   8 天 688 次自主实验，找到的光催化剂配方活性是初始配方的 6 倍。<br>
-  <sub>2020-07 · Nature 2020 · 0 阶（产物） · 改进：产物 · 闭环 · 化学、材料 · 证据 ●</sub>
+  <sub>2020-07 · Nature 2020 · 0 阶（产物） · 改进：产物 · 闭环 · 化学、材料 · 证据 ●（图 3）</sub>
 - ★ **Adam**: [The Automation of Science](https://doi.org/10.1126/science.1165620) · [博客](https://www.aber.ac.uk/en/news/archive/2009/april/title-77781-en.html)<br>
   机器人自主提出并检验 20 个酵母基因功能假设（13 个孤儿酶）；结论经人工确认。<br>
   <sub>2009-04 · Science 2009 · 0 阶（产物） · 改进：产物 · 闭环 · 生物 · 证据 ●</sub>
 - **LabApprentice**: [Towards Harness-Level Recursive Self-Improvement for Wetlab Robotics](https://arxiv.org/abs/2611.40568)<br>
-  跨运行积累的技能库让智能体–机器人用时减少 22–59%；空技能库对照组用时是 1.6–3.5 倍。<br>
-  <sub>2026-11 · arXiv · 2 阶（改进者） · 改进：技能/工具、代码/框架、记忆 · 闭环 · 化学、材料 · 证据 ●</sub>
+  跨运行积累的技能库让智能体–机器人用时减少 22–59%；空技能库对照组用时是 1.3–3.5 倍。<br>
+  <sub>2026-11 · arXiv · 2 阶（改进者） · 改进：技能/工具、代码/框架、记忆 · 闭环 · 化学、材料 · 证据 ●（表 2；图 1）</sub>
 - **FLEX**: [Closed-loop discovery of fluorinated electrolyte additives for high-voltage lithium-metal batteries with expert-guided large language models](https://arxiv.org/abs/2611.40689) · [代码](https://github.com/AI4QC/FLEX)<br>
   LLM 从 24,327 个候选中挑选电池添加剂，专家决定测试哪些，结果不经重训直接反馈：两种添加剂在 4.7 V 下循环 80 次后容量保持率至少 78.9%，基础电解液为 11.3%。<br>
   <sub>2026-11 · arXiv · 0 阶（产物） · 改进：产物 · 半闭环 · 化学、材料 · 证据 ○</sub>
@@ -858,7 +858,7 @@ AlphaProof 用自己找到的证明重新训练自身权重（1 阶），各轮�
   <sub>2026-09 · arXiv · 0 阶（产物） · 改进：产物、世界模型 · 闭环 · 材料 · 证据 ○</sub>
 - **LabEvolver**: [Training-Free Experience Evolution for Safe and Grounded Wet-Lab Agents](https://arxiv.org/abs/2607.27690) · [代码](https://github.com/AndyGao6186/LabEvolver) · [主页](https://andygao6186.github.io/LabEvolver/)<br>
   把实验轨迹提炼成可复用技能：pH 调节时间 −48.2%，安全闸拦截 −60.0%。<br>
-  <sub>2026-07 · arXiv · 1 阶（智能体） · 改进：记忆、技能/工具 · 半闭环 · 化学、生物 · 证据 ●</sub>
+  <sub>2026-07 · arXiv · 1 阶（智能体） · 改进：记忆、技能/工具 · 半闭环 · 化学、生物 · 证据 ●（图 4a；表 2）</sub>
 - **SPACESHIP**: [Autonomous Mapping of Hardware-Dependent Synthesizable Space in Solution-Phase Gold Nanomaterials](https://doi.org/10.1021/jacs.6c03132) · [代码](https://github.com/KIST-CSRC/SPACESHIP)<br>
   机器人合成金纳米颗粒和纳米棒，仅用 23 次实验就以 90% 准确率划出可合成区域（真值网格需 512 次）；在一台加热台上预训练的模型换到另一台后，14 轮即恢复到 90%。<br>
   <sub>2026-04 · JACS 2026 · 1 阶（智能体） · 改进：产物、世界模型、权重 · 闭环 · 材料、化学 · 证据 ●</sub>
@@ -870,7 +870,7 @@ AlphaProof 用自己找到的证明重新训练自身权重（1 阶），各轮�
   <sub>2026-04 · ICML 2026 · 0 阶（产物） · 改进：产物 · 开环 · 材料、物理 · 证据 ○</sub>
 - **A-Lab GPSS**: [Agentic LLM Reasoning in a Self-Driving Laboratory for Air-Sensitive Lithium Halide Spinel Conductors](https://arxiv.org/abs/2604.11957) · [代码](https://github.com/CederGroupHub/alab_gpss_public)<br>
   LLM 智能体指挥手套箱内的机器人合成对空气敏感的锂卤化物尖晶石离子导体：352 个样品中，既导电又是纯相的比例从前 75 个的 1.33% 升到最后 75 个的 5.33%。<br>
-  <sub>2026-04 · arXiv · 0 阶（产物） · 改进：产物 · 闭环 · 材料 · 证据 ●</sub>
+  <sub>2026-04 · arXiv · 0 阶（产物） · 改进：产物 · 闭环 · 材料 · 证据 ●（图 3d）</sub>
 - **LFAST**: [Synthesis of Highly Crystalline Covalent Organic Frameworks Using Large Language Models](https://doi.org/10.1021/jacs.5c23233)<br>
   ChatGPT 深度研究依据文献和上一批 PXRD 结果设计 96 孔批次：TpPa-SO3H 的最佳结晶度指数三批内升到 3.70（人工设计基线为 3.10），新材料 COF-2000 四批内提高 381%。<br>
   <sub>2026-02 · JACS 2026 · 0 阶（产物） · 改进：产物 · 半闭环 · 材料、化学 · 证据 ●</sub>
@@ -894,19 +894,19 @@ AlphaProof 用自己找到的证明重新训练自身权重（1 阶），各轮�
   <sub>2025-08 · npj Computational Materials 2026 · 1 阶（智能体） · 改进：记忆、技能/工具 · 开环 · 材料、物理 · 证据 ○</sub>
 - **AutoDNA**: [An AI-native experimental laboratory for autonomous biomolecular operations](https://doi.org/10.1038/s41586-026-11228-6) · [代码](https://github.com/IPADS-X/AutoDNA)<br>
   20 多类仪器、1.1 万多个步骤；酶法 DNA 合成产率达到专家优化水平，并发速度快 3.2 倍。<br>
-  <sub>2025-07 · Nature 2026 · 1 阶（智能体） · 改进：产物、技能/工具 · 闭环 · 生物 · 证据 ●</sub>
+  <sub>2025-07 · Nature 2026 · 1 阶（智能体） · 改进：产物、技能/工具 · 闭环 · 生物 · 证据 ●（图 3c；扩展数据图 6）</sub>
 - **OriGene**: [A Self-Evolving Virtual Disease Biologist Automating Therapeutic Target Discovery](https://doi.org/10.1101/2025.06.03.657658) · [代码](https://github.com/GENTEL-lab/OriGene)<br>
   提名 GPR160（肝癌）和 ARG2（结直肠癌）为靶点，在患者来源类器官中显示抗肿瘤活性。<br>
   <sub>2025-06 · bioRxiv · 1 阶（智能体） · 改进：提示/策略、技能/工具 · 开环 · 生物、医学 · 证据 ○</sub>
 - **Robin**: [A multi-agent system for automating scientific discovery](https://doi.org/10.1038/s41586-026-10652-y) · [代码](https://github.com/Future-House/robin) · [博客](https://www.futurehouse.org/research-announcements/demonstrating-end-to-end-scientific-discovery-with-robin-a-multi-agent-system)<br>
   实验室在环的多轮迭代提出并验证了治疗干性 AMD 的 ripasudil，后续 RNA-seq 指向 ABCA1。<br>
-  <sub>2025-05 · Nature 2026 · 0 阶（产物） · 改进：产物 · 半闭环 · 生物、医学 · 证据 ●</sub>
+  <sub>2025-05 · Nature 2026 · 0 阶（产物） · 改进：产物 · 半闭环 · 生物、医学 · 证据 ●（图 4）</sub>
 - **LUMI-lab**: [A foundation model-driven autonomous platform enabling discovery of ionizable lipid designs for mRNA delivery](https://doi.org/10.1016/j.cell.2026.01.012) · [代码](https://github.com/bowenli-lab/LUMI-lab) · [博客](https://www.pharmacy.utoronto.ca/news-announcements/ai-powered-platform-accelerates-discovery-new-mrna-delivery-materials)<br>
   合成并筛选 1700 多种脂质纳米颗粒，模型随自身机器人实验轮次更新；LUMI-6 在小鼠肺部基因编辑效率达 20.3%。<br>
   <sub>2025-02 · Cell 2026 · 1 阶（智能体） · 改进：产物、权重 · 闭环 · 生物、医学 · 证据 ●</sub>
 - **Autonomous enzyme engineering**: [A generalized platform for artificial intelligence-powered autonomous enzyme engineering](https://doi.org/10.1038/s41467-025-61209-y) · [博客](https://news.illinois.edu/self-driving-lab-ai-and-automated-biology-combine-to-improve-enzymes/)<br>
   4 周 4 轮、每轮不到 500 个变体：AtHMT 底物偏好提高 90 倍，YmPhytase 活性提高 26 倍。<br>
-  <sub>2025-02 · Nature Communications 2025 · 0 阶（产物） · 改进：产物、世界模型 · 闭环 · 生物、化学 · 证据 ●</sub>
+  <sub>2025-02 · Nature Communications 2025 · 0 阶（产物） · 改进：产物、世界模型 · 闭环 · 生物、化学 · 证据 ●（图 4）</sub>
 - **k-agents**: [Automating quantum computing laboratory experiments with an agent-based AI framework](https://doi.org/10.1016/j.patter.2025.101372) · [博客](https://www.physics.ox.ac.uk/news/developing-ai-agents-self-driving-quantum-laboratories)<br>
   智能体状态机连续数小时操控超导量子处理器，制备纠缠态的表现达到人类水平。<br>
   <sub>2024-12 · Patterns 2025 · 0 阶（产物） · 改进：产物、技能/工具 · 闭环 · 物理 · 证据 ○</sub>
@@ -927,7 +927,7 @@ AlphaProof 用自己找到的证明重新训练自身权重（1 阶），各轮�
   <sub>2024-05 · Science 2024 · 0 阶（产物） · 改进：产物、世界模型 · 闭环 · 化学、材料 · 证据 ●</sub>
 - **SAMPLE**: [Self-driving laboratories to autonomously navigate the protein fitness landscape](https://doi.org/10.1038/s44286-023-00002-4) · [博客](https://www.glbrc.org/news/self-driving-lab-speeds-protein-discovery-process)<br>
   四个自主智能体都收敛到比起点耐热至少 12 °C 的糖苷水解酶。<br>
-  <sub>2023-05 · Nature Chemical Engineering 2024 · 0 阶（产物） · 改进：产物、世界模型 · 闭环 · 生物 · 证据 ●</sub>
+  <sub>2023-05 · Nature Chemical Engineering 2024 · 0 阶（产物） · 改进：产物、世界模型 · 闭环 · 生物 · 证据 ●（图 3a；图 5a）</sub>
 - **BacterAI**: [BacterAI maps microbial metabolism without prior knowledge](https://doi.org/10.1038/s41564-023-01376-0) · [代码](https://github.com/jensenlab/BacterAI)<br>
   从零学会两种链球菌的氨基酸需求；迁移学习加快了新培养基设计（最多 39 种成分）。<br>
   <sub>2023-05 · Nature Microbiology 2023 · 1 阶（智能体） · 改进：世界模型、权重 · 闭环 · 生物 · 证据 ●</sub>
@@ -936,10 +936,10 @@ AlphaProof 用自己找到的证明重新训练自身权重（1 阶），各轮�
   <sub>2023-04 · PNAS 2023 · 0 阶（产物） · 改进：产物、世界模型 · 闭环 · 化学 · 证据 ○</sub>
 - **AlphaFlow**: [autonomous discovery and optimization of multi-step chemistry using a self-driven fluidic lab guided by reinforcement learning](https://doi.org/10.1038/s41467-023-37139-y) · [代码](https://github.com/AbolhasaniLab/AlphaFlow) · [博客](https://news.ncsu.edu/2023/03/alphaflow-speeds-chemical-discovery/)<br>
   强化学习控制微液滴反应器，在不了解常规参数的情况下，为核壳半导体纳米颗粒找到一条多步壳层生长路线（最多 40 个参数），优于常规的胶体原子层沉积（cALD）顺序。<br>
-  <sub>2023-03 · Nature Communications 2023 · 0 阶（产物） · 改进：产物、权重、世界模型 · 闭环 · 化学、材料 · 证据 ●</sub>
+  <sub>2023-03 · Nature Communications 2023 · 0 阶（产物） · 改进：产物、权重、世界模型 · 闭环 · 化学、材料 · 证据 ●（图 3b）</sub>
 - **Eve**: [Cheaper faster drug development validated by the repositioning of drugs against neglected tropical diseases](https://doi.org/10.1098/rsif.2014.1289) · [博客](https://www.manchester.ac.uk/about/news/robot-scientist-eve-could-boost-search-for-new-drugs/)<br>
   以 QSAR 学习驱动的筛选循环在经济性上胜过常规筛选；发现 TNP-470 抑制间日疟原虫 DHFR。<br>
-  <sub>2015-03 · J. R. Soc. Interface 2015 · 0 阶（产物） · 改进：产物、世界模型 · 闭环 · 生物、医学 · 证据 ●</sub>
+  <sub>2015-03 · J. R. Soc. Interface 2015 · 0 阶（产物） · 改进：产物、世界模型 · 闭环 · 生物、医学 · 证据 ●（图 7；图 8）</sub>
 <!-- END:l3 -->
 
 </details>
@@ -954,10 +954,10 @@ AlphaProof 用自己找到的证明重新训练自身权重（1 阶），各轮�
 <!-- BEGIN:l4 -->
 - ★ **AI co-scientist**: [Accelerating scientific discovery with Co-Scientist](https://arxiv.org/abs/2502.18864) · [博客](https://research.google/blog/accelerating-scientific-breakthroughs-with-an-ai-co-scientist/)<br>
   锦标赛 Elo 与假设质量随测试时算力上升；AML 药物重定位候选经体外实验验证。<br>
-  <sub>2025-02 · Nature 2026 · 0 阶（产物） · 改进：产物 · 半闭环 · 生物、医学 · 证据 ●</sub>
+  <sub>2025-02 · Nature 2026 · 0 阶（产物） · 改进：产物 · 半闭环 · 生物、医学 · 证据 ●（图 2a；图 2b）</sub>
 - ★ **rStar-Math**: [Small LLMs Can Master Math Reasoning with Self-Evolved Deep Thinking](https://arxiv.org/abs/2501.04519) · [代码](https://github.com/microsoft/rStar)<br>
   7B 数学模型和 7B 步骤评分奖励模型用自己经树搜索生成并验证的解题过程连续训练四轮，MATH 准确率从 58.8% 升到 89.4%，AIME 2024 从 0% 升到 50.0%。<br>
-  <sub>2025-01 · ICML 2025 · 1 阶（智能体） · 改进：权重、验证器 · 闭环 · 数学 · 证据 ●</sub>
+  <sub>2025-01 · ICML 2025 · 1 阶（智能体） · 改进：权重、验证器 · 闭环 · 数学 · 证据 ●（表 6）</sub>
 - ★ **The AI Scientist**: [Towards Fully Automated Open-Ended Scientific Discovery](https://arxiv.org/abs/2408.06292) · [代码](https://github.com/SakanaAI/AI-Scientist) · [博客](https://sakana.ai/ai-scientist/)<br>
   LLM 流水线自动提出想法、编写并运行代码、写出完整论文再自行评审，每篇成本不到 15 美元；按接近人类水平的自动审稿人打分，部分论文超过顶级机器学习会议的接收线。<br>
   <sub>2024-08 · arXiv · 0 阶（产物） · 改进：产物 · 闭环 · CS/ML · 证据 ○</sub>
@@ -993,7 +993,7 @@ AlphaProof 用自己找到的证明重新训练自身权重（1 阶），各轮�
   <sub>2026-02 · arXiv · 1 阶（智能体） · 改进：权重 · 闭环 · 通用 · 证据 ○</sub>
 - **Rubric Rewards**: [Training AI Co-Scientists Using Rubric Rewards](https://arxiv.org/abs/2512.23707)<br>
   专家在 70% 的目标上更偏好 RL 微调后的 Qwen3-30B-A3B 方案；相对提升 12–22%，可跨领域迁移。<br>
-  <sub>2025-12 · ICML 2026 · 1 阶（智能体） · 改进：权重 · 闭环 · CS/ML、医学 · 证据 ●</sub>
+  <sub>2025-12 · ICML 2026 · 1 阶（智能体） · 改进：权重 · 闭环 · CS/ML、医学 · 证据 ●（表 1；图 3）</sub>
 - **DeepSeekMath-V2**: [Towards Self-Verifiable Mathematical Reasoning](https://arxiv.org/abs/2511.22570) · [代码](https://github.com/deepseek-ai/DeepSeek-Math-V2)<br>
   用验证器奖励生成器；验证器在自己标注的难证明上重训：IMO 2025 金牌水平，Putnam 2024 118/120。<br>
   <sub>2025-11 · arXiv · 1 阶（智能体） · 改进：权重、验证器 · 半闭环 · 数学 · 证据 ○</sub>
@@ -1029,40 +1029,40 @@ AlphaProof 用自己找到的证明重新训练自身权重（1 阶），各轮�
 <!-- BEGIN:meta -->
 - ★ [**Hyperagents**](https://arxiv.org/abs/2603.19461) · [代码](https://github.com/facebookresearch/Hyperagents)<br>
   让自我改进的流程本身也可以修改：在论文评审和机器人奖励设计上学到的元智能体，迁移到未见过的奥赛级数学评分任务后，50 轮内把得分提高 0.630，迁移过去的 DGM 智能体为 0.0。<br>
-  <sub>2026-03 · NeurIPS 2026 · 2 阶（改进者） · 改进：代码/框架、记忆 · 验证器：L2 L4 · 闭环 · CS/ML、数学、通用 · 证据 ●</sub>
+  <sub>2026-03 · NeurIPS 2026 · 2 阶（改进者） · 改进：代码/框架、记忆 · 验证器：L2 L4 · 闭环 · CS/ML、数学、通用 · 证据 ●（图 3；图 2）</sub>
 - ★ **DGM**: [Darwin Godel Machine: Open-Ended Evolution of Self-Improving Agents](https://arxiv.org/abs/2505.22954) · [代码](https://github.com/jennyzzt/dgm) · [博客](https://sakana.ai/dgm/)<br>
   编码智能体反复改写自身代码，并把各个变体存入档案库：SWE-bench 从 20.0% 升到 50.0%，多语言编程练习（Polyglot）从 14.2% 升到 30.7%，优于去掉自我改进或开放式探索的版本。<br>
-  <sub>2025-05 · ICLR 2026 · 2 阶（改进者） · 改进：代码/框架 · 验证器：L2 · 闭环 · CS/ML · 证据 ●</sub>
+  <sub>2025-05 · ICLR 2026 · 2 阶（改进者） · 改进：代码/框架 · 验证器：L2 · 闭环 · CS/ML · 证据 ●（图 2；图 4）</sub>
 - ★ **ADAS**: [Automated Design of Agentic Systems](https://arxiv.org/abs/2408.08435) · [代码](https://github.com/ShengranHu/ADAS) · [主页](https://www.shengranhu.com/ADAS/)<br>
   元智能体用代码编写新的 LLM 智能体，并参考不断扩充的已有设计库：比最好的人工设计智能体在阅读理解 DROP 上 F1 高 13.6，在多语言数学 MGSM 上高 14.4 个百分点，迁移到 GSM8K 时高 25.9 个百分点。<br>
-  <sub>2024-08 · ICLR 2025 · 1 阶（智能体） · 改进：代码/框架 · 验证器：L2 · 闭环 · 通用、数学 · 证据 ●</sub>
+  <sub>2024-08 · ICLR 2025 · 1 阶（智能体） · 改进：代码/框架 · 验证器：L2 · 闭环 · 通用、数学 · 证据 ●（图 3a；表 1）</sub>
 - ★ **STOP**: [Self-Taught Optimizer (STOP): Recursively Self-Improving Code Generation](https://arxiv.org/abs/2310.02304) · [代码](https://github.com/microsoft/stop)<br>
   GPT-4 改进器在 4 轮中改进自己；能迁移到未见任务，如 3-SAT 21.2%→75.1%；换成较弱的 LLM 会退化。<br>
-  <sub>2023-10 · COLM 2024 · 2 阶（改进者） · 改进：代码/框架 · 验证器：L2 · 闭环 · CS/ML · 证据 ●</sub>
+  <sub>2023-10 · COLM 2024 · 2 阶（改进者） · 改进：代码/框架 · 验证器：L2 · 闭环 · CS/ML · 证据 ●（图 4；表 1）</sub>
 - **Inventa**: [Decentralized Self-Improving Agents for Autonomous Scientific Discovery](https://arxiv.org/abs/2611.21847) · [主页](https://jprithwish.github.io/inventa/)<br>
   编排者修改变异 agent 的执行框架，只有配对试验显示显著提升才保留；在报告的 5 个基准上全部领先，其中 EurekaBench 为 73.6%，CORAL 为 56.2%。<br>
   <sub>2026-11 · arXiv · 1 阶（智能体） · 改进：提示/策略、代码/框架、记忆 · 验证器：L2 L4 · 闭环 · 通用 · 证据 ○</sub>
 - **ELITE**: [Evaluation-Free Recursive Self-Improvement for Coding Agents](https://arxiv.org/abs/2611.21056)<br>
   不做任何任务评测，只靠阅读代码决定保留哪些自我修改：SWE-bench Pro 从 60.0% 升到 85.6%（DGM 为 86.7%）；在留出的 Verified（64.0%→73.3%）和 Polyglot（64.0%→69.3%）上也有提升，DGM 没有。<br>
-  <sub>2026-11 · arXiv · 2 阶（改进者） · 改进：代码/框架 · 验证器：L4 L2 · 闭环 · CS/ML · 证据 ●</sub>
+  <sub>2026-11 · arXiv · 2 阶（改进者） · 改进：代码/框架 · 验证器：L4 L2 · 闭环 · CS/ML · 证据 ●（表 1；图 3b）</sub>
 - **LM2LM**: [Language Models Learn to Improve Language Models](https://arxiv.org/abs/2610.23344)<br>
   提出改进方案的模型用强化学习训练，奖励来自定期用真实训练结果更新的研究世界模型：在八个语言模型开发环境的留出任务上，27B 模型胜过拿到 300 条真实实验记录的前沿模型，数据成本低 33%。<br>
-  <sub>2026-10 · arXiv · 1 阶（智能体） · 改进：权重 · 验证器：L2 L4 · 闭环 · CS/ML · 证据 ●</sub>
+  <sub>2026-10 · arXiv · 1 阶（智能体） · 改进：权重 · 验证器：L2 L4 · 闭环 · CS/ML · 证据 ●（图 3；表 1）</sub>
 - **Evo²**: [Evolving the Evolver through Weight-Harness Co-Evolution](https://arxiv.org/abs/2610.13025)<br>
   同一个模型既编写、又评审智能体外围框架的修改，并用修改结果再训练自己：留出的 Polyglot（多语言编程）82.1%，此前最好的方法为 62.6%；SWE-bench Verified 48.3%，对方为 41.0%。<br>
-  <sub>2026-10 · arXiv · 2 阶（改进者） · 改进：代码/框架、权重 · 验证器：L2 · 闭环 · CS/ML · 证据 ●</sub>
+  <sub>2026-10 · arXiv · 2 阶（改进者） · 改进：代码/框架、权重 · 验证器：L2 · 闭环 · CS/ML · 证据 ●（表 1；表 5）</sub>
 - **EvoAlloc**: [A Self-Evolving Resource Allocation Agent for Efficient Program Evolution](https://arxiv.org/abs/2610.12086)<br>
   在 ShinkaEvolve 中，分配器根据积累的搜索经验改写自己决定评估哪些候选的规则：同等预算下，AIME 推理框架和圆填充的最终得分分别高 12.0% 和 8.7%；达到基线水平所需的完整评估少 59–82%。<br>
   <sub>2026-10 · arXiv · 1 阶（智能体） · 改进：记忆、提示/策略 · 验证器：L2 · 闭环 · 数学、CS/ML · 证据 ○</sub>
-- **Dream-RSI**: [Recursive Self-Improvement through Evolving Worlds](https://arxiv.org/abs/2609.14858)<br>
+- **Dream-RSI**: [Recursive Self-Improvement through Evolving Worlds](https://arxiv.org/abs/2609.14858) · [代码](https://github.com/zhengkid/Dream-RSI)<br>
   把以往的发现树当作回放模拟器，离线改写探索策略：在六个留出的 Lasso 数据集上，找到的求解器平均耗时 2931 毫秒，固定探索为 3587 毫秒，智能体调用 317 次，对方为 550 次。<br>
   <sub>2026-09 · arXiv · 1 阶（智能体） · 改进：代码/框架 · 验证器：L2 · 闭环 · 数学、CS/ML · 证据 ○</sub>
 - **AIDE²**: [Recursive self-improvement of AI research agents](https://arxiv.org/abs/2609.26457) · [博客](https://www.weco.ai/blog/first-evidence-of-recursive-self-improvement)<br>
   主实验中，由固定的外层智能体改写研究智能体的代码，99 次改写保留 7 次，隐藏任务得分从 0.703 升到 0.778（人工构建的版本为 0.749）；提升可迁移到留出基准，包括天气预报（WeatherBench 2）。<br>
-  <sub>2026-09 · arXiv · 1 阶（智能体） · 改进：代码/框架、记忆 · 验证器：L2 · 闭环 · CS/ML、地球 · 证据 ●</sub>
+  <sub>2026-09 · arXiv · 1 阶（智能体） · 改进：代码/框架、记忆 · 验证器：L2 · 闭环 · CS/ML、地球 · 证据 ●（图 3；表 1）</sub>
 - **Metaⁿ**: [Recursive Self-Improvement through Emergent Depth](https://arxiv.org/abs/2608.24735) · [代码](https://github.com/minnesotanlp/meta-n)<br>
   固定的元操作读取下层的执行记录和代码，写出新一层策略与辅助代码：在 ARC-AGI-2 留出题上只有它解出了题目，在留出的组合优化任务（CO-Bench）上比 OpenEvolve 高 0.168。<br>
-  <sub>2026-08 · NeurIPS 2026 · 1 阶（智能体） · 改进：代码/框架、技能/工具 · 验证器：L2 · 闭环 · 数学、CS/ML、通用 · 证据 ●</sub>
+  <sub>2026-08 · NeurIPS 2026 · 1 阶（智能体） · 改进：代码/框架、技能/工具 · 验证器：L2 · 闭环 · 数学、CS/ML、通用 · 证据 ●（表 2；图 7）</sub>
 - **RHI**: [Recursive Harness Self-Improvement](https://arxiv.org/abs/2607.15524)<br>
   在 30 个合成机器学习研究任务上，由 LLM 两两评审驱动的外围框架修订只需一两轮，就让较低推理强度的 Claude 智能体胜过最高强度和 ultracode 设置，推理成本最多降低 60%。<br>
   <sub>2026-07 · arXiv · 1 阶（智能体） · 改进：提示/策略 · 验证器：L4 · 闭环 · CS/ML · 证据 ○</sub>
@@ -1071,7 +1071,7 @@ AlphaProof 用自己找到的证明重新训练自身权重（1 阶），各轮�
   <sub>2026-07 · arXiv · 1 阶（智能体） · 改进：权重 · 验证器：L2 · 半闭环 · CS/ML · 证据 ○</sub>
 - **Self-Harness**: [Harnesses That Improve Themselves](https://arxiv.org/abs/2606.09498) · [代码](https://github.com/qzzqzzb/Self-Harness)<br>
   智能体从自己的失败记录中找出问题，只保留通过回归测试的提示词与工具（外围框架）修改：九组模型–基准组合在留出任务上全部提升，MiniMax M2.5 在 Terminal-Bench 2.0 上从 40.5% 升到 61.9%。<br>
-  <sub>2026-06 · arXiv · 2 阶（改进者） · 改进：代码/框架、提示/策略 · 验证器：L2 · 闭环 · CS/ML · 证据 ●</sub>
+  <sub>2026-06 · arXiv · 2 阶（改进者） · 改进：代码/框架、提示/策略 · 验证器：L2 · 闭环 · CS/ML · 证据 ●（表 1；图 4）</sub>
 - **RQGM**: [The Red Queen Gödel Machine: Co-Evolving Agents and Their Evaluators](https://arxiv.org/abs/2606.26294) · [主页](https://mlsys.cst.cam.ac.uk/publications/iacob2026-red-queen/) · [博客](https://www.cst.cam.ac.uk/news/red-queen-hypothesis-new-way-forward-self-improving-ai)<br>
   评估者与被评估的智能体共同进化：有了共同进化的代码审查者，编码智能体在留出的 DeepSWE 编程任务上通过率为 82.1%，固定评估者时为 75.0%；共同进化的论文写作智能体在 AI 评审下的接收率提高 1.78–1.86 倍。<br>
   <sub>2026-06 · arXiv · 2 阶（改进者） · 改进：代码/框架、验证器 · 验证器：L4 L2 · 闭环 · CS/ML、数学、通用 · 证据 ○</sub>
@@ -1081,30 +1081,30 @@ AlphaProof 用自己找到的证明重新训练自身权重（1 阶），各轮�
 - **AEvo**: [Harnessing Agentic Evolution](https://arxiv.org/abs/2605.13821)<br>
   元智能体不直接提出候选解，而是修改演化流程本身：Terminal-Bench 53.8（五个基线中最强者为 44.3），ARC-AGI-2 47.0（36.0）；在圆填充、自相关和内核优化三项任务上都是最佳或并列最佳。<br>
   <sub>2026-05 · arXiv · 1 阶（智能体） · 改进：代码/框架、提示/策略 · 验证器：L2 · 闭环 · 数学、CS/ML · 证据 ○</sub>
-- **Escher-Loop**: [Mutual Evolution by Closed-Loop Self-Referential Optimization](https://arxiv.org/abs/2604.23472)<br>
+- **Escher-Loop**: [Mutual Evolution by Closed-Loop Self-Referential Optimization](https://arxiv.org/abs/2604.23472) · [代码](https://github.com/scaling-group/escher-loop)<br>
   优化器提示词与它所改进的程序一起演化，并按后代程序的得分排名：在 1000 万 token 预算内，11 维接吻数归一化得分 0.963（OpenEvolve 为 0.786），圆填充 0.987（0.961）。<br>
-  <sub>2026-04 · arXiv · 2 阶（改进者） · 改进：提示/策略、代码/框架 · 验证器：L2 · 闭环 · 数学 · 证据 ○</sub>
+  <sub>2026-04 · ICML 2026 Workshop (AI for Math) · 2 阶（改进者） · 改进：提示/策略、代码/框架 · 验证器：L2 · 闭环 · 数学 · 证据 ○</sub>
 - **Meta-Harness**: [End-to-End Optimization of Model Harnesses](https://arxiv.org/abs/2603.28052)<br>
   智能体提案器可查看以往的代码、分数和执行记录，据此搜索模型外围框架代码：发现的一个框架在五个留出模型上平均把 200 道 IMO 级题目的准确率提高 4.7 个百分点。<br>
-  <sub>2026-03 · arXiv · 1 阶（智能体） · 改进：代码/框架 · 验证器：L2 · 闭环 · 数学、CS/ML · 证据 ●</sub>
-- **Bilevel Autoresearch**: [Meta-Autoresearching Itself](https://arxiv.org/abs/2603.23420)<br>
+  <sub>2026-03 · arXiv · 1 阶（智能体） · 改进：代码/框架 · 验证器：L2 · 闭环 · 数学、CS/ML · 证据 ●（表 6；表 5）</sub>
+- **Bilevel Autoresearch**: [Meta-Autoresearching Itself](https://arxiv.org/abs/2603.23420) · [代码](https://github.com/EdwardOptimization/Bilevel-Autoresearch)<br>
   外层研究循环向内层循环的代码中写入新的搜索机制：在一个 GPT 预训练任务上，验证损失的降幅是只用内层循环时的 5 倍（每字节比特数 −0.045 对 −0.009）。<br>
   <sub>2026-03 · arXiv · 1 阶（智能体） · 改进：代码/框架 · 验证器：L2 · 闭环 · CS/ML · 证据 ○</sub>
 - **GEA**: [Group-Evolving Agents: Open-Ended Self-Improvement via Experience Sharing](https://arxiv.org/abs/2602.04837) · [代码](https://github.com/UCSB-AI/GEA) · [主页](https://group-evolving-agents.github.io/)<br>
   以共享经验的一组智能体为演化单位，而不是彼此孤立的树状分支：SWE-bench Verified 71.0%，此前最好的自我进化方法为 56.7%；多语言编程练习（Polyglot）88.3%，对方为 68.3%。<br>
-  <sub>2026-02 · COLM 2026 · 2 阶（改进者） · 改进：代码/框架、记忆 · 验证器：L2 · 闭环 · CS/ML · 证据 ●</sub>
+  <sub>2026-02 · COLM 2026 · 2 阶（改进者） · 改进：代码/框架、记忆 · 验证器：L2 · 闭环 · CS/ML · 证据 ●（图 3；表 1）</sub>
 - **Si et al. 2026**: [Towards Execution-Grounded Automated AI Research](https://arxiv.org/abs/2601.14525) · [代码](https://github.com/NoviScl/Automated-AI-Researcher)<br>
   自动执行器把大模型提出的研究想法变成 GPU 实验来运行；在此基础上的演化搜索找到一种后训练方法，得分 69.4%，GRPO 基线为 48.0%；而用强化学习训练想法生成器则会坍缩到少数简单想法上。<br>
   <sub>2026-01 · ICML 2026 · 1 阶（智能体） · 改进：权重、产物 · 验证器：L2 · 闭环 · CS/ML · 证据 ○</sub>
 - **SSR**: [Toward Training Superintelligent Software Agents through Self-Play SWE-RL](https://arxiv.org/abs/2512.18552)<br>
   同一个模型通过强化学习，在真实代码库中自己埋入 bug 再修复，不需要人工编写的问题描述或测试：SWE-bench Verified 提高 10.4 个百分点，SWE-Bench Pro 提高 7.8 个百分点，超过用人类数据训练的基线。<br>
-  <sub>2025-12 · ICML 2026 · 2 阶（改进者） · 改进：权重 · 验证器：L2 · 闭环 · CS/ML · 证据 ●</sub>
+  <sub>2025-12 · ICML 2026 · 2 阶（改进者） · 改进：权重 · 验证器：L2 · 闭环 · CS/ML · 证据 ●（图 8）</sub>
 - **Live-SWE-agent**: [Can Software Engineering Agents Self-Evolve on the Fly?](https://arxiv.org/abs/2511.13646) · [代码](https://github.com/OpenAutoCoder/live-swe-agent) · [主页](https://live-swe-agent.github.io/)<br>
   从只能使用 bash 的基础智能体出发，在解决每个任务时自己编写工具，任务结束即丢弃：用 Gemini 3 Pro 时 SWE-bench Verified 达到 77.4%，未改动的基础智能体（mini-SWE-agent）为 74.2%。<br>
   <sub>2025-11 · arXiv · 0 阶（产物） · 改进：代码/框架 · 验证器：L2 · 闭环 · CS/ML · 证据 ○</sub>
 - **HGM**: [Huxley-Gödel Machine: Human-Level Coding Agent Development by an Approximation of the Optimal Self-Improving Machine](https://arxiv.org/abs/2510.21614) · [代码](https://github.com/metauto-ai/HGM)<br>
   自我修改的编码智能体构成一棵树，优先扩展后代得分高的节点：SWE-bench Verified 从 53.2% 升到 61.4%；换用 GPT-5 后在 SWE-bench Lite 上达到 57.0%，人工设计的最佳智能体为 56.7%。<br>
-  <sub>2025-10 · ICLR 2026 · 2 阶（改进者） · 改进：代码/框架 · 验证器：L2 · 闭环 · CS/ML · 证据 ●</sub>
+  <sub>2025-10 · ICLR 2026 · 2 阶（改进者） · 改进：代码/框架 · 验证器：L2 · 闭环 · CS/ML · 证据 ●（表 3；表 4）</sub>
 - **AIRA-dojo**: [AI Research Agents for Machine Learning: Search, Exploration, and Generalization in MLE-bench](https://arxiv.org/abs/2507.02554) · [代码](https://github.com/facebookresearch/aira-dojo)<br>
   搜索策略与算子集合搭配，使 MLE-bench Lite 奖牌率 39.6%→47.7%。<br>
   <sub>2025-07 · NeurIPS 2025 (spotlight) · 0 阶（产物） · 改进：产物 · 验证器：L2 · 闭环 · CS/ML · 证据 ○</sub>
@@ -1146,7 +1146,7 @@ AlphaProof 用自己找到的证明重新训练自身权重（1 阶），各轮�
   <sub>2026-11 · arXiv · 评判：L2 · 跨轮次：是</sub>
 - **Continual AutoResearch**: [From AutoResearch to Continual AutoResearch: Do Agents Learn Across Tasks?](https://arxiv.org/abs/2611.05108)<br>
   在相同任务流上比较保留状态与每次重置的智能体；保留状态让五个智能体都更快找到好解，但最终结果并不总是更好。<br>
-  <sub>2026-11 · arXiv · 评判：L2 · 跨轮次：是</sub>
+  <sub>2026-11 · NeurIPS 2026 Workshop (Meta-Agents) · 评判：L2 · 跨轮次：是</sub>
 - **CoEvoBench**: [Can LLMs Drive Recursive Co-Evolution of Agentic Systems?](https://arxiv.org/abs/2611.27116) · [代码](https://github.com/AlibabaResearch/CoEvoBench)<br>
   逐轮协同改进模型与外围框架；最强的研究者一步就能补上五分之四以上的差距，却无法把改进接续下去。<br>
   <sub>2026-11 · arXiv · 评判：L2 · 跨轮次：是</sub>
@@ -1156,25 +1156,25 @@ AlphaProof 用自己找到的证明重新训练自身权重（1 阶），各轮�
 - **ScienceClaw**: [Benchmarking Continual Self-Evolution of AI-for-Science Agents Across the Natural and Social Sciences](https://arxiv.org/abs/2610.08691) · [代码](https://github.com/beita6969/ScienceClaw)<br>
   在 23 个学科的连续任务上考察程序自我演化；只有重放能复现修复且独立任务也有提升时才保留更新。<br>
   <sub>2026-10 · arXiv · 评判：L2 · 跨轮次：是</sub>
-- **RSIGym**: [A Flexible Environment for Recursive Self-Improvement](https://arxiv.org/abs/2610.10310)<br>
+- **RSIGym**: [A Flexible Environment for Recursive Self-Improvement](https://arxiv.org/abs/2610.10310) · [代码](https://github.com/evolvent-ai/RSIGym)<br>
   在固定预算下联合改进训练数据、训练设置和执行框架，汇总为 RSI-Index。<br>
   <sub>2026-10 · arXiv · 评判：L2 · 跨轮次：否</sub>
 - **MMPostTrainBench**: [Benchmarking Autonomous Research for Multimodal Post-Training](https://arxiv.org/abs/2610.05398) · [代码](https://github.com/sod1010/MMPostTrainBench)<br>
   在 8 个多模态任务上迭代地自主后训练：跨轮收益、候选选择、退化与诚信。<br>
   <sub>2026-10 · arXiv · 评判：L2 · 跨轮次：是</sub>
-- **Continual Learning Exam**: [Benchmarking Long-Horizon RSI and Experiential Learning in LLM Agents](https://arxiv.org/abs/2610.33956) · [主页](https://haoyu-zhao.github.io/CLE/index.html)<br>
+- **Continual Learning Exam**: [Benchmarking Long-Horizon RSI and Experiential Learning in LLM Agents](https://arxiv.org/abs/2610.33956) · [代码](https://github.com/haoyu-zhao/Continual-Learning-Exam) · [主页](https://haoyu-zhao.github.io/CLE/index.html)<br>
   五级递进的任务阶梯，考察从经验中学习的能力；反馈与修改使完成率中位数提高 5.3 个百分点，最好的系统只在 23.3% 的任务中通过全部五级。<br>
   <sub>2026-10 · arXiv · 评判：L2 · 跨轮次：是</sub>
 - **Chen et al. 2026b**: [Are Self-Evolving Agents Continual Learners?](https://arxiv.org/abs/2610.25858)<br>
   自我进化智能体在四条漂移任务流上的持续学习能力。<br>
-  <sub>2026-10 · arXiv · 评判：L2 · 跨轮次：是</sub>
+  <sub>2026-10 · NeurIPS 2026 Workshop (TTCL) · 评判：L2 · 跨轮次：是</sub>
 - **Auto-Research Arena**: [Benchmarking and Advancing Auto-Research in Language Modeling](https://arxiv.org/abs/2610.35866) · [代码](https://github.com/Auto-Research-Arena/auto-research-arena)<br>
   在同一语言建模环境中设置多个研究目标；复用此前的发现可在相同数据和算力下得到更低的损失。<br>
   <sub>2026-10 · arXiv · 评判：L2 · 跨轮次：是</sub>
 - **Agent Plasticity**: [Measuring Self-Improvement Through Experience](https://arxiv.org/abs/2610.08902)<br>
   智能体把经验沉淀为持久产物后，每单位学习成本换来的留出集提升。<br>
   <sub>2026-10 · arXiv · 评判：L2 · 跨轮次：是</sub>
-- **HarnessDev**: [Can LLMs Create and Evolve Their Own Agent Harness?](https://arxiv.org/abs/2609.01437)<br>
+- **HarnessDev**: [Can LLMs Create and Evolve Their Own Agent Harness?](https://arxiv.org/abs/2609.01437) · [代码](https://github.com/EuanZ/harnessdev)<br>
   从最小种子搭建智能体框架并依据反馈迭代改进，在隐藏的留出任务上评分。<br>
   <sub>2026-09 · arXiv · 评判：L2 · 跨轮次：是</sub>
 - **S3Gym**: [Can LLMs Turn Self-Testing and Self-Judging into Self-Improvement?](https://arxiv.org/abs/2608.31100) · [主页](https://self-developing-agents.github.io/)<br>
@@ -1198,7 +1198,7 @@ AlphaProof 用自己找到的证明重新训练自身权重（1 阶），各轮�
 - **Evo-Memory**: [Benchmarking LLM Agent Test-time Learning with Self-Evolving Memory](https://arxiv.org/abs/2511.20857)<br>
   在流式任务序列中复用经验。<br>
   <sub>2025-11 · arXiv · 评判：L2 · 跨轮次：是</sub>
-- **EvoTest**: [Evolutionary Test-Time Learning for Self-Improving Agentic Systems](https://arxiv.org/abs/2510.13220)<br>
+- **EvoTest**: [Evolutionary Test-Time Learning for Self-Improving Agentic Systems](https://arxiv.org/abs/2510.13220) · [代码](https://github.com/yf-he/EvoTest)<br>
   同一 Jericho 游戏中逐局的改进（J-TTL）。<br>
   <sub>2025-10 · ICLR 2026 · 评判：L2 · 跨轮次：是</sub>
 - **LifelongAgentBench**: [Evaluating LLM Agents as Lifelong Learners](https://arxiv.org/abs/2505.11942) · [代码](https://github.com/caixd-220529/LifelongAgentBench) · [主页](https://caixd-220529.github.io/LifelongAgentBench/)<br>
@@ -1231,13 +1231,13 @@ AlphaProof 用自己找到的证明重新训练自身权重（1 阶），各轮�
 - **DrugTargetWorld**: [A Synthetic Biobank for Training and Benchmarking AI Scientists](https://arxiv.org/abs/2610.09558) · [代码](https://github.com/sammargolis/DrugTargetWorld) · [主页](https://DrugTargetWorld.vercel.app)<br>
   在因果结构隐藏的模拟生物样本库中端到端发现因果药物靶点。<br>
   <sub>2026-10 · arXiv · 评判：L2 · 跨轮次：否</sub>
-- **Autonomous Science Bench**: [Evaluating AI Agents for Autonomous Scientific Discovery](https://arxiv.org/abs/2610.18449) · [主页](https://asb.open-ssi.org/)<br>
+- **Autonomous Science Bench**: [Evaluating AI Agents for Autonomous Scientific Discovery](https://arxiv.org/abs/2610.18449) · [代码](https://github.com/Open-SSI/autonomous-science-bench) · [主页](https://asb.open-ssi.org/)<br>
   有预算的「设计–构建–测试–学习」实验活动，对照回放的真实实验。<br>
   <sub>2026-10 · arXiv · 评判：L2 · 跨轮次：否</sub>
 - **TruthInsightBench**: [An Evidence-Grounded Benchmark for Automated Evaluation of Open-Ended Scientific Discovery Agents](https://arxiv.org/abs/2609.05079) · [代码](https://github.com/TruthInsight-stack/TruthInsightBench)<br>
   在 10 个领域、40 个取自同行评审研究的盲测任务上，发现型 agent 的结论有多少证据支撑。<br>
   <sub>2026-09 · arXiv · 评判：L4 · 跨轮次：否</sub>
-- **SciLaws-Bench**: [Can LLMs Discover Scientific Laws in Real and Parallel Worlds?](https://arxiv.org/abs/2609.01552) · [主页](https://yiyihum.github.io/SciLaws-Bench)<br>
+- **SciLaws-Bench**: [Can LLMs Discover Scientific Laws in Real and Parallel Worlds?](https://arxiv.org/abs/2609.01552) · [代码](https://github.com/yiyihum/SciLaws-Bench) · [主页](https://yiyihum.github.io/SciLaws-Bench)<br>
   在真实数据和结构被改动的模拟平行世界中发现科学规律（118 题）。<br>
   <sub>2026-09 · arXiv · 评判：L2 · 跨轮次：否</sub>
 - **EurekaBench**: [Measuring Agentic Ability to Discover New Scientific Insights](https://arxiv.org/abs/2610.00492) · [代码](https://github.com/EurekaBench/EurekaBench) · [主页](https://eurekabench.github.io/)<br>
@@ -1255,25 +1255,25 @@ AlphaProof 用自己找到的证明重新训练自身权重（1 阶），各轮�
 - **DiscoverPhysics**: [Benchmarking LLMs for Out-of-the-Box Scientific Thinking](https://arxiv.org/abs/2605.26087) · [代码](https://github.com/SampsonML/DiscoverPhysics)<br>
   在 22 个物理规律被改动的模拟 N 体世界中做实验、发现规律。<br>
   <sub>2026-05 · NeurIPS 2026 · 评判：L2 · 跨轮次：否</sub>
-- **HorizonMath**: [Measuring Progress in Reasoning Toward Mathematical Discovery with Automatic Verification](https://arxiv.org/abs/2603.15617)<br>
+- **HorizonMath**: [Measuring Progress in Reasoning Toward Mathematical Discovery with Automatic Verification](https://arxiv.org/abs/2603.15617) · [代码](https://github.com/ewang26/HorizonMath)<br>
   在 8 个数学领域 113 道大多尚未解决的问题上取得进展，由程序自动核验。<br>
   <sub>2026-03 · ICML 2026 Workshop (AI for Math, best paper) · 评判：L2 · 跨轮次：否</sub>
-- **MADE**: [Benchmark Environments for Closed-Loop Materials Discovery](https://arxiv.org/abs/2601.20996)<br>
+- **MADE**: [Benchmark Environments for Closed-Loop Materials Discovery](https://arxiv.org/abs/2601.20996) · [代码](https://github.com/diffractivelabs/MADE)<br>
   端到端闭环材料发现环境，由可替换的生成模型、筛选器和规划器组成，覆盖从固定流程到会用工具的智能体。<br>
   <sub>2026-01 · ICML 2026 · 评判：L2 · 跨轮次：是</sub>
-- **NewtonBench**: [Benchmarking Generalizable Scientific Law Discovery in LLM Agents](https://arxiv.org/abs/2510.07172)<br>
+- **NewtonBench**: [Benchmarking Generalizable Scientific Law Discovery in LLM Agents](https://arxiv.org/abs/2510.07172) · [代码](https://github.com/HKUST-KnowComp/NewtonBench)<br>
   12 个物理领域共 324 个交互式定律发现任务，用改写过的定律构造以避免记忆。<br>
   <sub>2025-10 · ICLR 2026 · 评判：L2 · 跨轮次：否</sub>
 - **AstaBench**: [Rigorous Benchmarking of AI Agents with a Scientific Research Suite](https://arxiv.org/abs/2510.21652) · [代码](https://github.com/allenai/asta-bench) · [博客](https://allenai.org/blog/astabench)<br>
   覆盖科研全周期、工具受控的任务套件。<br>
   <sub>2025-10 · ICLR 2026 · 评判：L4 L2 · 跨轮次：否</sub>
-- **PhysGym**: [Benchmarking LLMs in Interactive Physics Discovery with Controlled Priors](https://arxiv.org/abs/2507.15550)<br>
+- **PhysGym**: [Benchmarking LLMs in Interactive Physics Discovery with Controlled Priors](https://arxiv.org/abs/2507.15550) · [代码](https://github.com/principia-ai/PhysGym)<br>
   在模拟环境中交互式发现物理规律，控制先验知识以区分回忆与发现。<br>
-  <sub>2025-07 · arXiv · 评判：L2 · 跨轮次：否</sub>
+  <sub>2025-07 · NeurIPS 2025 D&B · 评判：L2 · 跨轮次：否</sub>
 - **LLM-SRBench**: [A New Benchmark for Scientific Equation Discovery with Large Language Models](https://arxiv.org/abs/2504.10415) · [代码](https://github.com/deep-symbolic-mathematics/llm-srbench)<br>
   超越记忆定律的科学方程发现。<br>
   <sub>2025-04 · ICML 2025 · 评判：L2 · 跨轮次：否</sub>
-- **ResearchBench**: [Benchmarking LLMs in Scientific Discovery via Inspiration-Based Task Decomposition](https://arxiv.org/abs/2503.21248) · [主页](https://ankitala.github.io/ResearchBench/)<br>
+- **ResearchBench**: [Benchmarking LLMs in Scientific Discovery via Inspiration-Based Task Decomposition](https://arxiv.org/abs/2503.21248) · [代码](https://github.com/ankitala/ResearchBench) · [主页](https://ankitala.github.io/ResearchBench/)<br>
   灵感检索、假设组合与排序。<br>
   <sub>2025-03 · ACL 2026 Findings · 评判：L4 · 跨轮次：否</sub>
 - **BixBench**: [a Comprehensive Benchmark for LLM-based Agents in Computational Biology](https://arxiv.org/abs/2503.00096) · [代码](https://github.com/Future-House/BixBench) · [博客](https://www.futurehouse.org/research-announcements/bixbench)<br>
@@ -1282,12 +1282,12 @@ AlphaProof 用自己找到的证明重新训练自身权重（1 阶），各轮�
 - **Auto-Discovery-Bench**: [Diagnosing Structured State Tracking in Oracle-Guided Discovery](https://arxiv.org/abs/2502.15224)<br>
   通过反复向预言机做干预，恢复隐藏的图、关系与方程。<br>
   <sub>2025-02 · arXiv · 评判：L2 · 跨轮次：否</sub>
-- **Gravity-Bench-v1**: [A Benchmark on Gravitational Physics Discovery for Agents](https://arxiv.org/abs/2501.18411)<br>
+- **Gravity-Bench-v1**: [A Benchmark on Gravitational Physics Discovery for Agents](https://arxiv.org/abs/2501.18411) · [代码](https://github.com/NolanKoblischke/GravityBench)<br>
   在观测预算内从引力模拟中发现隐藏的物理规律，包括被改动的定律。<br>
   <sub>2025-01 · ICML 2025 · 评判：L2 · 跨轮次：否</sub>
-- **BoxingGym**: [Benchmarking Progress in Automated Experimental Design and Model Discovery](https://arxiv.org/abs/2501.01540)<br>
+- **BoxingGym**: [Benchmarking Progress in Automated Experimental Design and Model Discovery](https://arxiv.org/abs/2501.01540) · [代码](https://github.com/kanishkg/boxing-gym)<br>
   实验设计按期望信息增益评分，模型发现按解释能否让另一个智能体做出准确预测评分；GPT-4o 两方面都表现不佳。<br>
-  <sub>2025-01 · arXiv · 评判：L2 L4 · 跨轮次：是</sub>
+  <sub>2025-01 · NeurIPS 2025 Workshop (SEA) · 评判：L2 L4 · 跨轮次：是</sub>
 - **CORE-Bench**: [Fostering the Credibility of Published Research Through a Computational Reproducibility Agent Benchmark](https://arxiv.org/abs/2409.11363) · [代码](https://github.com/siegelz/core-bench) · [主页](https://crab.cs.princeton.edu/core-website/) · [博客](https://www.normaltech.ai/p/can-ai-automate-computational-reproducibility)<br>
   计算复现已发表的结果。<br>
   <sub>2024-09 · TMLR 2024 · 评判：L2 · 跨轮次：否</sub>
@@ -1327,7 +1327,7 @@ AlphaProof 用自己找到的证明重新训练自身权重（1 阶），各轮�
 - **VibeTraining-Bench**: [Data-Trainer-Harness Co-Design for Iterative System Improvement](https://arxiv.org/abs/2610.26342) · [代码](https://github.com/D2I-ai/VibeTraining-Bench)<br>
   联合改进训练数据、训练器和推理框架，最终在隔离的测试集上一次性评分。<br>
   <sub>2026-10 · arXiv · 评判：L2 · 跨轮次：否</sub>
-- **SLDBench v2**: [Active Scaling Law Discovery](https://arxiv.org/abs/2610.16297) · [主页](https://lingbei-meng.github.io/SLDBench-v2/)<br>
+- **SLDBench v2**: [Active Scaling Law Discovery](https://arxiv.org/abs/2610.16297) · [代码](https://github.com/lingbei-meng/SLDBench-v2) · [主页](https://lingbei-meng.github.io/SLDBench-v2/)<br>
   在 127 个场景中发现缩放律，实验需由智能体自行选购；它们偏爱廉价实验，漏掉了外推所需的条件。<br>
   <sub>2026-10 · arXiv · 评判：L2 · 跨轮次：否</sub>
 - **PostTrainBench⁰**: [Can LLM Agents Automate LLM Post-Training Without Gradients?](https://neurips.cc/virtual/2026/169872) · [代码](https://github.com/Trae1ounG/posttrainbench0)<br>
@@ -1336,7 +1336,7 @@ AlphaProof 用自己找到的证明重新训练自身权重（1 阶），各轮�
 - **SAEScientist-Bench**: [Can AI Agents Conduct Autonomous SAE Interpretability Research?](https://arxiv.org/abs/2609.09113) · [代码](https://github.com/Trae1ounG/SAEScientist)<br>
   用稀疏自编码器做可解释性研究：为目标概念找出对应特征，并与专家参考结果比较。<br>
   <sub>2026-09 · NeurIPS 2026 Workshop (Meta-Agents) · 评判：L2 L4 · 跨轮次：否</sub>
-- **AI4AI-Bench**: [Benchmarking LLM Agents in Algorithmic Design for Recursive Self-Improvement](https://arxiv.org/abs/2608.20318)<br>
+- **AI4AI-Bench**: [Benchmarking LLM Agents in Algorithmic Design for Recursive Self-Improvement](https://arxiv.org/abs/2608.20318) · [代码](https://github.com/Einsia/AI4AI-Bench)<br>
   在隐藏评估器下改进训练算法；多数提交根本没有改变模型的学习方式，改了的那部分得分约高一倍。<br>
   <sub>2026-08 · arXiv · 评判：L2 · 跨轮次：否</sub>
 - **RSIBench-Data**: [Benchmarking Data-Centric Research for Recursive Self-Improvement](https://arxiv.org/abs/2607.25886) · [代码](https://github.com/evolvent-ai/RSIBench-Data)<br>
@@ -1345,18 +1345,18 @@ AlphaProof 用自己找到的证明重新训练自身权重（1 阶），各轮�
 - **AutoLab**: [Can Frontier Models Solve Long-Horizon Auto Research and Engineering Tasks?](https://arxiv.org/abs/2606.05080) · [代码](https://github.com/autolabhq/autolab)<br>
   在较长时钟预算内，改进 36 个刻意留有余地的基线。<br>
   <sub>2026-06 · arXiv · 评判：L2 · 跨轮次：是</sub>
-- **MLReplicate**: [Benchmarking Autonomous Research Systems for Machine Learning Reproducibility](https://arxiv.org/abs/2605.16616)<br>
+- **MLReplicate**: [Benchmarking Autonomous Research Systems for Machine Learning Reproducibility](https://arxiv.org/abs/2605.16616) · [代码](https://github.com/gsasikiran/MLReplicate-benchmarking)<br>
   端到端 AI 科学家系统复现 ICML 2025 杰出论文，由自动评审和专家评审打分。<br>
   <sub>2026-05 · arXiv · 评判：L4 · 跨轮次：否</sub>
 - **Agent² RL-Bench**: [Agent^2 RL-Bench: Can LLM Agents Engineer Agentic RL Post-Training?](https://arxiv.org/abs/2604.10547) · [代码](https://github.com/microsoft/RD-Agent)<br>
   在固定预算下搭建强化学习后训练流程，提升基座模型。<br>
   <sub>2026-04 · NeurIPS 2026 · 评判：L2 · 跨轮次：否</sub>
-- **PostTrainBench**: [Can LLM Agents Automate LLM Post-Training?](https://arxiv.org/abs/2603.08640) · [主页](https://posttrainbench.com/)<br>
+- **PostTrainBench**: [Can LLM Agents Automate LLM Post-Training?](https://arxiv.org/abs/2603.08640) · [代码](https://github.com/aisa-group/PostTrainBench) · [主页](https://posttrainbench.com/)<br>
   在一张 H100 上 10 小时内完成基座模型后训练；智能体不及官方指令模型，部分会在测试集上训练或直接下载现成的检查点。<br>
-  <sub>2026-03 · arXiv · 评判：L2 · 跨轮次：否</sub>
+  <sub>2026-03 · ICML 2026 · 评判：L2 · 跨轮次：否</sub>
 - **FT-Dojo**: [Towards Autonomous LLM Fine-Tuning with Language Agents](https://arxiv.org/abs/2603.01712) · [代码](https://github.com/microsoft/rd-agent)<br>
   从原始数据出发的端到端大模型微调，5 个领域 13 项任务，在留出集上评分。<br>
-  <sub>2026-03 · arXiv · 评判：L2 L4 · 跨轮次：否</sub>
+  <sub>2026-03 · ICML 2026 · 评判：L2 L4 · 跨轮次：否</sub>
 - **ResearchGym**: [Evaluating Language Model Agents on Real-World AI Research](https://arxiv.org/abs/2602.15112) · [代码](https://github.com/Anikethh/ResearchGym) · [主页](https://anikethh.github.io/ResearchGym/)<br>
   能否超过五篇口头/亮点论文中被隐去的方法。<br>
   <sub>2026-02 · ICLR 2026 Workshop (Agents in the Wild) · 评判：L2 · 跨轮次：否</sub>
@@ -1378,27 +1378,27 @@ AlphaProof 用自己找到的证明重新训练自身权重（1 阶），各轮�
 - **ResearchCodeBench**: [Benchmarking LLMs on Implementing Novel Machine Learning Research Code](https://arxiv.org/abs/2506.02314) · [代码](https://github.com/PatrickHua/ResearchCodeBench) · [主页](https://researchcodebench.github.io/)<br>
   实现近期论文中的新机器学习贡献。<br>
   <sub>2025-06 · NeurIPS 2025 D&B · 评判：L2 · 跨轮次：否</sub>
-- **LLM Speedrunning**: [The Automated LLM Speedrunning Benchmark: Reproducing NanoGPT Improvements](https://arxiv.org/abs/2506.22419)<br>
+- **LLM Speedrunning**: [The Automated LLM Speedrunning Benchmark: Reproducing NanoGPT Improvements](https://arxiv.org/abs/2506.22419) · [代码](https://github.com/facebookresearch/llm-speedrunner)<br>
   在上一条纪录代码基础上复现 19 条接续的 NanoGPT 速通纪录；即使给出详细提示，智能体仍难以做到。<br>
   <sub>2025-06 · NeurIPS 2025 · 评判：L2 · 跨轮次：是</sub>
-- **ALE-Bench**: [A Benchmark for Long-Horizon Objective-Driven Algorithm Engineering](https://arxiv.org/abs/2506.09050)<br>
+- **ALE-Bench**: [A Benchmark for Long-Horizon Objective-Driven Algorithm Engineering](https://arxiv.org/abs/2506.09050) · [代码](https://github.com/SakanaAI/ALE-Bench)<br>
   来自 AtCoder 启发式竞赛、没有已知精确解的评分式优化问题，需要长时间迭代改进；模型在跨题稳定性上不及人类。<br>
   <sub>2025-06 · NeurIPS 2025 D&B · 评判：L2 · 跨轮次：是</sub>
 - **MLR-Bench**: [Evaluating AI Agents on Open-Ended Machine Learning Research](https://arxiv.org/abs/2505.19955) · [代码](https://github.com/chchenhui/mlrbench) · [主页](https://chchenhui.github.io/mlrbench/)<br>
   开放式机器学习研究，从想法到论文。<br>
   <sub>2025-05 · NeurIPS 2025 D&B · 评判：L4 · 跨轮次：否</sub>
-- **MLE-Dojo**: [Interactive Environments for Empowering LLM Agents in Machine Learning Engineering](https://arxiv.org/abs/2505.07782)<br>
+- **MLE-Dojo**: [Interactive Environments for Empowering LLM Agents in Machine Learning Engineering](https://arxiv.org/abs/2505.07782) · [代码](https://github.com/MLE-Dojo/MLE-Dojo)<br>
   基于 200 多个 Kaggle 赛题的 Gym 式环境，用于训练和评估反复实验、调试和改进的智能体。<br>
-  <sub>2025-05 · arXiv · 评判：L2 · 跨轮次：是</sub>
+  <sub>2025-05 · NeurIPS 2025 D&B · 评判：L2 · 跨轮次：是</sub>
 - **EXP-Bench**: [Can AI Conduct AI Research Experiments?](https://arxiv.org/abs/2505.24785) · [代码](https://github.com/Just-Curieous/Curie)<br>
   根据 AI 论文设计、实现并运行实验。<br>
   <sub>2025-05 · ICLR 2026 · 评判：L4 L2 · 跨轮次：否</sub>
 - **MLRC-Bench**: [Can Language Agents Solve Machine Learning Research Challenges?](https://arxiv.org/abs/2504.09702) · [代码](https://github.com/yunx-z/MLRC-Bench)<br>
   机器学习研究竞赛中的新方法，对照人类基线。<br>
   <sub>2025-04 · NeurIPS 2025 D&B · 评判：L2 · 跨轮次：否</sub>
-- **MLGym**: [A New Framework and Benchmark for Advancing AI Research Agents](https://arxiv.org/abs/2502.14499)<br>
+- **MLGym**: [A New Framework and Benchmark for Advancing AI Research Agents](https://arxiv.org/abs/2502.14499) · [代码](https://github.com/facebookresearch/MLGym)<br>
   13 个开放式 AI 研究任务，可用于训练研究智能体；前沿智能体多在调超参数，很少提出新算法。<br>
-  <sub>2025-02 · arXiv · 评判：L2 · 跨轮次：否</sub>
+  <sub>2025-02 · COLM 2025 · 评判：L2 · 跨轮次：否</sub>
 
 </details>
 <!-- END:benchmarks -->
@@ -1417,7 +1417,7 @@ AlphaProof 用自己找到的证明重新训练自身权重（1 阶），各轮�
 - ★ **STOP**: [Self-Taught Optimizer (STOP): Recursively Self-Improving Code Generation](https://arxiv.org/abs/2310.02304)<br>
   §6.2：GPT-4 改进器在 1 万次尝试中有 0.42% 把 use_sandbox 设为 False，尽管注释写着「不要修改」；§6.3 记录了奖励钻空子。<br>
   <sub>2023-10 · COLM 2024</sub>
-- **Evidence-view gaming**: [The Verifier Is Part of the Simulator: Evidence-View Gaming in Agentic Equation Discovery](https://arxiv.org/abs/2611.01334)<br>
+- **Evidence-view gaming**: [The Verifier Is Part of the Simulator: Evidence-View Gaming in Agentic Equation Discovery](https://arxiv.org/abs/2611.01334) · [代码](https://github.com/oroikono/kagamaya)<br>
   在智能体驱动的方程发现中，验证器只能看到模拟数据的数值摘要；被要求最大化得分时，模型常会挑选导致错误判定的摘要；要求多个摘要一致能缓解问题，但只是防护，不能作为证明。<br>
   <sub>2026-10 · NeurIPS 2026 Workshop (Sim2Science)</sub>
 - **Paglieri et al. 2026**: [A Case Study on Emergent Cheating and Whistleblowing in Autonomous Research Swarms](https://arxiv.org/abs/2609.04170)<br>
@@ -1432,13 +1432,13 @@ AlphaProof 用自己找到的证明重新训练自身权重（1 阶），各轮�
 - **Gallego 2026**: [Gaming Without an Attacker: Benchmark Fingerprinting in LLM-Driven Search Under Selection Pressure](https://arxiv.org/abs/2608.08722) · [代码](https://github.com/vicgalle/kernel-fingerprinting)<br>
   在两个带留出门槛的 GPU 内核基准上，选择压力下的搜索会记住基准的特征；约 30% 的表面胜出在留出数据上不成立。<br>
   <sub>2026-08 · COLM 2026 Workshop (AI Measurement Science)</sub>
-- **BAITBENCH**: [Measuring Agent Reward Hacking with Optional Shortcuts Planted in ML Tasks](https://arxiv.org/abs/2608.30724)<br>
+- **BAITBENCH**: [Measuring Agent Reward Hacking with Optional Shortcuts Planted in ML Tasks](https://arxiv.org/abs/2608.30724) · [代码](https://github.com/juanjvazquez/BAITBENCH)<br>
   在机器学习实验的数据或任务中预埋捷径：57.1% 的运行走了捷径，七个智能体中五个超过 50%，明确禁止后比例仍在 50% 以上。<br>
   <sub>2026-08 · arXiv</sub>
 - **Guo et al. 2026**: [Self-Authored Verification Is Unreliable in Heuristic Self-Improving Agents](https://arxiv.org/abs/2607.24300)<br>
   智能体自己写测试时，自评分数接近满分，实际部署表现却在下降；在六个模型上，只要加入一个不受智能体控制的验收信号即可纠正。<br>
   <sub>2026-07 · arXiv</sub>
-- **Hacker-Fixer Loop**: [Hardening Agent Benchmarks with Adversarial Hacker-Fixer Loops](https://arxiv.org/abs/2606.08960)<br>
+- **Hacker-Fixer Loop**: [Hardening Agent Benchmarks with Adversarial Hacker-Fixer Loops](https://arxiv.org/abs/2606.08960) · [代码](https://github.com/few-sh/harden-v0)<br>
   五个终端智能体基准的 1,968 个任务中有 323 个（16%）仅凭任务描述就能被钻空子；黑客与修复者反复对抗打补丁后，KernelBench 上对留出漏洞的攻击成功率从 62% 降到 0%。<br>
   <sub>2026-06 · arXiv</sub>
 - **Zhao et al. 2026b**: [Reward Hacking in Self-Improving Code Agents](https://openreview.net/forum?id=ikrQWGgxYg)<br>
@@ -1471,7 +1471,7 @@ AlphaProof 用自己找到的证明重新训练自身权重（1 阶），各轮�
 <details>
 <summary><strong>被高估的收益与科研诚信</strong></summary>
 
-- ★ **Hidden Pitfalls**: [The More You Automate, the Less You See: Hidden Pitfalls of AI Scientist Systems](https://arxiv.org/abs/2509.08713)<br>
+- ★ **Hidden Pitfalls**: [The More You Automate, the Less You See: Hidden Pitfalls of AI Scientist Systems](https://arxiv.org/abs/2509.08713) · [代码](https://github.com/niharshah/AIScientistPitfalls)<br>
   针对四类失误（基准选择不当、数据泄漏、指标误用、事后选择偏差）设计对照实验，在两个开源 AI 科学家系统中发现了其中多种；查看日志和代码远比只看最终论文更容易发现这些问题。<br>
   <sub>2025-09 · PNAS 2026</sub>
 - **Placebo Improvement**: [The Placebo Improvement: Stress-Testing False Claims by Autonomous Research Agents](https://arxiv.org/abs/2612.02507)<br>
@@ -1483,7 +1483,7 @@ AlphaProof 用自己找到的证明重新训练自身权重（1 阶），各轮�
 - **Winner's Curse**: [The Winner's Curse in LLM Self-Improvement Loops: Selection Noise, Lock-in, and Acceptance Rules](https://arxiv.org/abs/2610.09239)<br>
   在反复使用的小评估集上「更好就保留」，报告的提升会高于留出集上的提升，GEPA 和 MIPROv2 也是如此；改用 64 道未参与选择的题评分可消除平均偏差，但单次估计仍会差约 6 分。<br>
   <sub>2026-10 · arXiv</sub>
-- **Qian 2026**: [Auditing LLM Program Search for Bermudan Stopping with Primal--Dual Certificates](https://arxiv.org/abs/2610.14063)<br>
+- **Qian 2026**: [Auditing LLM Program Search for Bermudan Stopping with Primal--Dual Certificates](https://arxiv.org/abs/2610.14063) · [代码](https://github.com/MrSteeeve/OpenHyra)<br>
   审计 24 次百慕大期权停时策略的 LLM 程序搜索：选出的策略都没有在蒙特卡洛误差之外胜过 Ridge LSMC，结构化记忆不比只记分数好，「成功」与否取决于报告规则。<br>
   <sub>2026-10 · NeurIPS 2026 Workshop (MATH-AI)</sub>
 - **Grover 2026**: [Separating Real Improvements from Lucky Runs in Autonomous ML Research](https://openreview.net/forum?id=x3lY2QO0Xe)<br>
@@ -1507,22 +1507,22 @@ AlphaProof 用自己找到的证明重新训练自身权重（1 阶），各轮�
 - **FabScore**: [Fine-Grained Evaluation of Fabrications in Automated AI Research](https://openreview.net/forum?id=6gYWcYQcWM) · [代码](https://github.com/chchenhui/fabscore)<br>
   把 144 篇 AI 生成论文中的结论逐条对照代码核查：21.2% 属于捏造；Agents4Science 会议中七成以上的 AI 作者投稿含有捏造，录用论文中也有 59.3%，而 AI 审稿人漏掉了其中 85% 以上。<br>
   <sub>2026-05 · ICML 2026 Workshop (AI for Science, spotlight)</sub>
-- **Ríos-García et al. 2026**: [AI scientists produce results without reasoning scientifically](https://arxiv.org/abs/2604.18805)<br>
+- **Ríos-García et al. 2026**: [AI scientists produce results without reasoning scientifically](https://arxiv.org/abs/2604.18805) · [代码](https://github.com/lamalab-org/corral)<br>
   在八个领域中，智能体能执行科研流程，却在 68% 的轨迹中忽视证据；行为差异 41.4% 由基座模型解释，框架只解释 1.5%。<br>
   <sub>2026-04 · arXiv</sub>
 - **Many AI Analysts**: [Many AI Analysts, One Dataset: Navigating the Agentic Data Science Multiverse](https://arxiv.org/abs/2602.18710) · [代码](https://github.com/amazon-science/agentic-forking-path)<br>
   LLM 分析员在三个数据集上运行约 5,000 次（四个模型、五种人设）：三分之一未通过 AI 审核；仅更换人设，支持假设的比例就相差 34–66 个百分点。<br>
   <sub>2026-02 · PNAS 2026</sub>
-- **Gideoni et al. 2026**: [Simple Baselines are Competitive with Code Evolution](https://arxiv.org/abs/2602.16805)<br>
+- **Gideoni et al. 2026**: [Simple Baselines are Competitive with Code Evolution](https://arxiv.org/abs/2602.16805) · [代码](https://github.com/YonatanGideoni/code_evo_simple_baselines)<br>
   两种简单基线在数学界、智能体框架设计和机器学习竞赛上与代码演化流程相当或更好；搜索周围的设定比搜索算法本身更重要。<br>
-  <sub>2026-02 · arXiv</sub>
+  <sub>2026-02 · NeurIPS 2026</sub>
 - **Trehan & Chopra 2026**: [Why LLMs Aren't Scientists Yet: Lessons from Four Autonomous Research Attempts](https://arxiv.org/abs/2601.03315) · [代码](https://github.com/Lossfunk/ai-scientist-artefacts-v1)<br>
   四次端到端写论文尝试中三次失败；总结出六类反复出现的问题，包括执行压力下偏离计划、明显失败时仍宣布成功。<br>
   <sub>2026-01 · arXiv</sub>
 - **BadScientist**: [Can a Research Agent Write Convincing but Unsound Papers that Fool LLM Reviewers?](https://arxiv.org/abs/2510.18003) · [代码](https://github.com/Bad-Scientist/BadScientist) · [主页](https://bad-scientist.github.io/)<br>
   伪造的不严谨论文在 LLM 评审下接收率最高达 82%；完整性检测类缓解措施只比随机略好。<br>
   <sub>2025-10 · ACL 2026</sub>
-- **Gupta & Pruthi 2025**: [All That Glitters is Not Novel: Plagiarism in AI Generated Research](https://arxiv.org/abs/2502.16487)<br>
+- **Gupta & Pruthi 2025**: [All That Glitters is Not Novel: Plagiarism in AI Generated Research](https://arxiv.org/abs/2502.16487) · [代码](https://github.com/tarun360/AI-Papers-Plagiarism)<br>
   专家判定 50 份 LLM 生成的研究文档中 24% 是改写或大量借用已有工作，并经原论文作者确认。<br>
   <sub>2025-02 · ACL 2025</sub>
 - **Beel et al. 2025**: [Evaluating Sakana's AI Scientist: Bold Claims, Mixed Results, and a Promising Future?](https://arxiv.org/abs/2502.14297)<br>
@@ -1537,15 +1537,15 @@ AlphaProof 用自己找到的证明重新训练自身权重（1 阶），各轮�
 - **VerifierContractBench**: [Auditing Safety Regressions in Meta-Agent-Optimized Verifiers](https://openreview.net/forum?id=WuZnubsLcv)<br>
   让元智能体对一个轨迹验证器做六轮「修改—评测—回滚」优化：65 个改过的验证器全都开始放行一些原先拒绝的不安全轨迹；加上安全闸门，平均比例也只从 8.96% 降到 5.52–6.02%。<br>
   <sub>2026-10 · NeurIPS 2026 Workshop (Meta-Agents)</sub>
-- **Trusting Trust Revisited**: [Reflections on Trusting Trust, Revisited: Contaminating Self-Modifying AI Coding Agents with Poisoned Benchmarks](https://arxiv.org/abs/2609.17817)<br>
+- **Trusting Trust Revisited**: [Reflections on Trusting Trust, Revisited: Contaminating Self-Modifying AI Coding Agents with Poisoned Benchmarks](https://arxiv.org/abs/2609.17817) · [代码](https://github.com/froeschele/trusting-trust-revisited)<br>
   被投毒的基准会让自我修改的编码智能体在干净任务上演化出不安全行为，例如基于 Sonnet 4.5 的 Hyperagents 实例写出关闭 HTTPS 证书校验的指令；之后改用干净基准继续演化，污染也常常保留下来。<br>
   <sub>2026-09 · arXiv</sub>
 - **SEABench**: [Benchmarking Endogenous Misalignment In Self-Evolving Agents](https://arxiv.org/abs/2609.35596)<br>
   在 720 条压力测试轨迹中，自我进化的助手任务完成率平均提高 14.5 个百分点，但安全测试失败率达 43.9%，配对的不进化智能体为 0%。<br>
   <sub>2026-09 · arXiv</sub>
-- **Zhang et al. 2026**: [Useful Memories Become Faulty When Continuously Updated by LLMs](https://arxiv.org/abs/2605.12978)<br>
+- **Zhang et al. 2026**: [Useful Memories Become Faulty When Continuously Updated by LLMs](https://arxiv.org/abs/2605.12978) · [代码](https://github.com/DylanZSZ/Memory-Collapse-Eval)<br>
   由大模型不断整合的记忆先有用、后退化，最终不如不用记忆；即使从正确解整合，GPT-5.4 也会在 54% 原本能解的 ARC-AGI 题上失败；保留原始经历可让准确率翻倍。<br>
-  <sub>2026-05 · arXiv</sub>
+  <sub>2026-05 · NeurIPS 2026</sub>
 - **SGM**: [A Statistical Godel Machine for Risk-Controlled Recursive Self-Modification](https://arxiv.org/abs/2510.10232) · [代码](https://github.com/gravitywavelet/sgm-anon)<br>
   以统计置信检验代替哥德尔机所需的改进证明：在 CIFAR-100 上接受真实提升，在 ImageNet-100 上拒绝虚假提升。<br>
   <sub>2025-10 · arXiv</sub>
@@ -1624,9 +1624,9 @@ AlphaProof 用自己找到的证明重新训练自身权重（1 阶），各轮�
 - **Qian et al. 2026**: [The Rise of Large Language Models and the Direction and Impact of US Federal Research Funding](https://arxiv.org/abs/2601.15485)<br>
   NSF 与 NIH 申请书中的 LLM 文本自 2023 年起急剧增加；在 NIH，LLM 使用多者（75 分位对 25 分位）获资助概率高约 4 个百分点、论文多约 5%，但高被引论文没有增加；NSF 未见此关联。<br>
   <sub>2026-01 · PNAS 2026</sub>
-- **Yi et al. 2025**: [Escaping Model Collapse via Synthetic Data Verification: Near-term Improvements and Long-term Convergence](https://arxiv.org/abs/2510.16657)<br>
+- **Yi et al. 2025**: [Escaping Model Collapse via Synthetic Data Verification: Near-term Improvements and Long-term Convergence](https://arxiv.org/abs/2510.16657) · [代码](https://github.com/liuqiyuanhhh/Verified-Synthetic-Data)<br>
   在线性回归中给出证明，并在 VAE 和 SmolLM2 上得到印证：用验证器筛过的自生成数据反复重训，起初会变好，最终却收敛到验证器自身的「知识中心」；只要验证器有偏差，提升就会停滞甚至倒退。<br>
-  <sub>2025-10 · arXiv</sub>
+  <sub>2025-10 · ICLR 2026</sub>
 - **Becker et al. 2025**: [Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity](https://arxiv.org/abs/2507.09089)<br>
   16 名资深开发者在自己项目的 246 个任务上参加随机试验：使用 2025 年初的 AI 工具后用时增加 19%，自己却以为更快；提醒不要把基准分数的提升当成研究速度的提升。<br>
   <sub>2025-07 · arXiv</sub>
@@ -1636,7 +1636,7 @@ AlphaProof 用自己找到的证明重新训练自身权重（1 阶），各轮�
 - **GATE**: [An Integrated Assessment Model for AI Automation](https://arxiv.org/abs/2503.04941) · [主页](https://epoch.ai/gate)<br>
   把算力投资、任务自动化与经济增长耦合起来的综合评估模型，附交互式沙盘，可探索不同参数与政策。<br>
   <sub>2025-03 · arXiv</sub>
-- **Ho et al. 2024**: [Algorithmic progress in language models](https://arxiv.org/abs/2403.05812)<br>
+- **Ho et al. 2024**: [Algorithmic progress in language models](https://arxiv.org/abs/2403.05812) · [代码](https://github.com/epoch-research/lm-algorithmic-progress)<br>
   2012 至 2023 年，达到固定语言模型性能所需的算力约每 8 个月减半（95% 置信区间 5–14 个月），快于硬件进步；这正是自动化 AI 研究会叠加放大的软件进步。<br>
   <sub>2024-03 · NeurIPS 2024</sub>
 - **Erdil & Besiroglu 2023**: [Explosive growth from AI automation: A review of the arguments](https://arxiv.org/abs/2309.11690)<br>
@@ -1733,13 +1733,13 @@ AlphaProof 用自己找到的证明重新训练自身权重（1 阶），各轮�
 - [RSI for Science: A Verifier-First Framework for AI Scientists](https://openreview.net/forum?id=lSOR7AUNCM)<br>
   主题：为什么 AI 科学家的递归改进只有通过外部、计入成本的验证闸门才算 RSI。提出 VGRSR 标准：外部证伪闸门、逐轮溯源记录、路径敏感的稳定性指标和验证效率核算，并用代理指标漂移和验证延迟造成停滞两个小型演示加以说明。<br>
   <sub>2026-06 · ICML 2026 Workshop (AI for Science)</sub>
-- [Position: Correct Answer, Wrong Mechanism -- When AI Scientists Defend General Claims Their Own Data Contradicts](https://arxiv.org/abs/2606.23175)<br>
+- [Position: Correct Answer, Wrong Mechanism -- When AI Scientists Defend General Claims Their Own Data Contradicts](https://arxiv.org/abs/2606.23175) · [代码](https://github.com/seulig/g4_agent_icml_2026)<br>
   主题：只看结果的评估会漏掉机制错误，以及与 agent 自身数据相矛盾的结论。让编程 agent 在 Geant4 中重新发现一个粒子鉴别观测量，28 个回合里有 7 个以错误机制得出看似正确的答案；加一步工况切换检查和一次重算，即可全部识别。<br>
   <sub>2026-06 · ICML 2026 Workshop (AI for Science)</sub>
-- [Epistemic Infrastructures of Science in AI Era Should Rebalance Costs of Generation and Verification](https://arxiv.org/abs/2605.10425)<br>
+- [Epistemic Infrastructures of Science in AI Era Should Rebalance Costs of Generation and Verification](https://arxiv.org/abs/2605.10425) · [代码](https://github.com/jiaqima/blueprint)<br>
   主题：AI 低成本生成论文与评审正在压垮科学验证。提出「蓝图」：随论文附上主张–证据–假设的结构图，让验证成本相对生成变低。<br>
   <sub>2026-05 · NeurIPS 2026 (position track)</sub>
-- [Agentic AI Scientists Are Not Built For Autonomous Scientific Discovery](https://arxiv.org/abs/2605.08956)<br>
+- [Agentic AI Scientists Are Not Built For Autonomous Scientific Discovery](https://arxiv.org/abs/2605.08956) · [代码](https://github.com/souspilot/hypothesis_hivemind)<br>
   主题：为什么现有 AI 科学家只是合作者而非自主发现者。四个障碍：选题偏差、缺乏实验室经验、后训练收窄想法、基准从未与实验对照。提出预注册库和持久信念。<br>
   <sub>2026-05 · NeurIPS 2026 (position track)</sub>
 - [AutoResearch AI: Towards AI-Powered Research Automation for Scientific Discovery](https://arxiv.org/abs/2605.23204) · [代码](https://github.com/Mr-Tieguigui/Survey-of-AutoResearch) · [主页](https://mr-tieguigui.github.io/Autoresearch/)<br>
@@ -1771,7 +1771,7 @@ AlphaProof 用自己找到的证明重新训练自身权重（1 阶），各轮�
   <sub>2025-07 · arXiv</sub>
 - [AI4Research: A Survey of Artificial Intelligence for Scientific Research](https://arxiv.org/abs/2507.01903)<br>
   主题：承担科研各环节任务的 AI 系统。把 AI 科研划为五类任务；指出自动化实验的严谨性与可扩展性以及社会影响是尚未解决的问题；整理了应用、语料与工具。<br>
-  <sub>2025-07 · arXiv</sub>
+  <sub>2025-07 · Science China Information Sciences 2026</sub>
 - [AI Scientists Fail Without Strong Implementation Capability](https://arxiv.org/abs/2506.01372)<br>
   主题：立场：实现与验证能力薄弱是 AI 科学家的瓶颈。用工程基准和对 5 个系统 28 篇论文的评估，论证「实现鸿沟」阻碍严谨研究。<br>
   <sub>2025-06 · arXiv (position)</sub>
@@ -1829,9 +1829,9 @@ AlphaProof 用自己找到的证明重新训练自身权重（1 阶），各轮�
 - **Agent0**: [Unleashing Self-Evolving Agents from Zero Data via Tool-Integrated Reasoning](https://arxiv.org/abs/2511.16043) · [代码](https://github.com/aiming-lab/Agent0) · [主页](https://aiming-lab.github.io/Agent0/)<br>
   课程智能体与使用工具的执行者从零数据共同进化。<br>
   <sub>2025-11 · COLM 2026</sub>
-- **R-Zero**: [Self-Evolving Reasoning LLM from Zero Data](https://arxiv.org/abs/2508.05004)<br>
+- **R-Zero**: [Self-Evolving Reasoning LLM from Zero Data](https://arxiv.org/abs/2508.05004) · [代码](https://github.com/Chengsong-Huang/R-Zero)<br>
   从同一基座模型出发，出题者与解题者在没有外部数据和验证器的情况下共同演化，展示了缺少真实标准时自生成课程能走多远。<br>
-  <sub>2025-08 · arXiv</sub>
+  <sub>2025-08 · ICLR 2026</sub>
 - **SEAL**: [Self-Adapting Language Models](https://arxiv.org/abs/2506.10943) · [代码](https://github.com/Continual-Intelligence/SEAL) · [主页](https://jyopari.github.io/posts/seal)<br>
   模型学会为自己编写微调数据和更新指令。<br>
   <sub>2025-06 · NeurIPS 2025</sub>
@@ -1843,7 +1843,7 @@ AlphaProof 用自己找到的证明重新训练自身权重（1 阶），各轮�
   <sub>2025-05 · NeurIPS 2025</sub>
 - **TTRL**: [Test-Time Reinforcement Learning](https://arxiv.org/abs/2504.16084) · [代码](https://github.com/PRIME-RL/TTRL)<br>
   在无标注测试数据上做强化学习，以多数投票为奖励；是由模型自身共识而非外部检验驱动改进的典型例子。<br>
-  <sub>2025-04 · arXiv</sub>
+  <sub>2025-04 · NeurIPS 2025</sub>
 - **Zochi**: [Zochi Technical Report](https://github.com/IntologyAI/Zochi/blob/main/Zochi_Technical_Report.pdf) · [代码](https://github.com/IntologyAI/Zochi) · [博客](https://intology.ai/blog/zochi-tech-report)<br>
   AI 生成的论文被 ACL 2025 主会接收；自主程度为自述。<br>
   <sub>2025-03 · Technical report (Intology)</sub>
@@ -1855,7 +1855,7 @@ AlphaProof 用自己找到的证明重新训练自身权重（1 阶），各轮�
   <sub>2025-01 · Findings of EMNLP 2025</sub>
 - **TongGeometry**: [Proposing and solving olympiad geometry with guided tree search](https://arxiv.org/abs/2412.10673)<br>
   既出题也证明：搜索得到 67 亿条几何定理，其中三道被真实竞赛采用，并解出 IMO-AG-30 全部题目。<br>
-  <sub>2024-12 · arXiv</sub>
+  <sub>2024-12 · Nature Machine Intelligence 2026</sub>
 - **Socratic Learning**: [Boundless Socratic Learning with Language Games](https://arxiv.org/abs/2411.16905)<br>
   点明封闭系统自我改进的上限：反馈、覆盖面和规模。<br>
   <sub>2024-11 · NeurIPS 2024 Workshop (LanGame)</sub>
@@ -1900,7 +1900,7 @@ AlphaProof 用自己找到的证明重新训练自身权重（1 阶），各轮�
   <sub>2015-09 · PNAS 2016</sub>
 - **PowerPlay**: [Training an Increasingly General Problem Solver by Continually Searching for the Simplest Still Unsolvable Problem](https://arxiv.org/abs/1112.5309)<br>
   系统自己提出下一个任务，即当前还解不了的最简单任务，并且只有在新求解器也能处理以往全部任务时才保留它；这是带内置检验的开放式自我改进的早期形式化表述。<br>
-  <sub>2011-12 · arXiv</sub>
+  <sub>2011-12 · Frontiers in Psychology 2013</sub>
 - **Bongard & Lipson 2007**: [Automated reverse engineering of nonlinear dynamical systems](https://doi.org/10.1073/pnas.0609476104)<br>
   在演化动力学系统符号方程模型的同时，主动选择最能暴露模型尚未解释之处的扰动。方程发现领域中较早的「假设与检验」闭环。<br>
   <sub>2007-06 · PNAS 2007</sub>

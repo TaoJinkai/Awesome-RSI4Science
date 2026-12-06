@@ -38,25 +38,25 @@
   <sub>2026-08 · arXiv · Order 1 (agent) · Improves: Memory, Weights · Loop: closed · Physics, Chem, Bio, Materials · Evidence ○</sub>
 - **RLVP**: [Reinforcement Learning with Verifiable Physics: Post-training LLMs with Continuous Rewards](https://arxiv.org/abs/2607.10474)<br>
   GRPO post-training rewarded by PDE residuals and error against reference solutions lifts a 14B model's pass@1 on trained PDE families from 0.06 to 0.89; on ten unseen PDEs a 7B model's pass@8 rises from 0.28 to 0.57.<br>
-  <sub>2026-07 · arXiv · Order 1 (agent) · Improves: Weights · Loop: closed · Math, Physics · Evidence ○</sub>
+  <sub>2026-07 · NeurIPS 2026 · Order 1 (agent) · Improves: Weights · Loop: closed · Math, Physics · Evidence ○</sub>
 - **Sun et al. 2026**: [Self-Evolving Scientific Agent Designs Physically Reasoned White-Box Fluid Control](https://arxiv.org/abs/2606.08405) · [code](https://github.com/scaling-group/agent-fluid)<br>
   Agents inheriting Elo-selected design knowledge evolve an explicit swimmer controller over 20 iterations and 81 CFD runs; it meets its target and passes all 12 generalization tests, where behaviour cloning plus PPO largely fails.<br>
   <sub>2026-06 · arXiv · Order 1 (agent) · Improves: Memory, Code · Loop: closed · Physics · Evidence ○</sub>
-- **HExA**: [Hierarchical Experimentalist Agents](https://arxiv.org/abs/2606.29315)<br>
+- **HExA**: [Hierarchical Experimentalist Agents](https://arxiv.org/abs/2606.29315) · [code](https://github.com/General-Exp-3-Continual-Learning-Agent/HeXA-Hierarchical-Experimentalist-Agents)<br>
   An LLM agent distilling its own experiments into reusable skills took the two hardest Interphyre simulated-physics puzzles from 0% to 83% and 96% held-out success; skills from easier puzzles lifted one from 11% (standard agent) to 44%.<br>
-  <sub>2026-06 · NeurIPS 2026 Workshop (Meta-Agents) · Order 1 (agent) · Improves: Skills · Loop: closed · Physics, General · Evidence ●</sub>
+  <sub>2026-06 · NeurIPS 2026 Workshop (Meta-Agents) · Order 1 (agent) · Improves: Skills · Loop: closed · Physics, General · Evidence ● (Fig. 4)</sub>
 - **Heitritter et al. 2026**: [Evolving Quantum Error-Correcting Encodings for Molecular Simulation](https://arxiv.org/abs/2606.25870) · [blog](https://qbraid.com/press/qbraid-uses-alphaevolve-for-quantum-error-correction)<br>
   LLM-guided program evolution found superfast fermion-to-qubit encodings for molecules with exact code distance 5 (6 on one instance), the first beyond distance 3 to the authors' knowledge, using 4.2–5.0× fewer data qubits than a Jordan–Wigner plus surface-code route.<br>
-  <sub>2026-06 · arXiv · Order 0 (artifact) · Improves: Artifact, Code · Loop: partial · Physics, Chem · Evidence ●</sub>
+  <sub>2026-06 · arXiv · Order 0 (artifact) · Improves: Artifact, Code · Loop: partial · Physics, Chem · Evidence ● (Table 2; Table 3)</sub>
 - **FunctionEvolve**: [Structure-Guided Symbolic Regression with LLMs](https://arxiv.org/abs/2606.07704) · [code](https://github.com/Phoinikas03/FunctionEvolve)<br>
   LLM-guided evolution over expression trees with structure-aware coefficient fitting recovers 107 of 129 exact equations on LLM-SRBench's synthetic set; its top-1 recovery rate is 3.6 times the best previously published.<br>
-  <sub>2026-06 · arXiv · Order 0 (artifact) · Improves: Artifact · Loop: closed · Physics, Chem, Bio, Materials · Evidence ○</sub>
+  <sub>2026-06 · NeurIPS 2026 · Order 0 (artifact) · Improves: Artifact · Loop: closed · Physics, Chem, Bio, Materials · Evidence ○</sub>
 - **Deliberate Evolution**: [Agentic Reasoning for Sample-Efficient Symbolic Regression with LLMs](https://arxiv.org/abs/2606.04360) · [code](https://github.com/Xinyu-Pang/Deliberate-Evolution)<br>
   Separates proposing equations from steering the search, with adaptive operators, diagnostic tools and reflective memory; beats LLM-based symbolic regression baselines across LLM-SRBench domains with 40% of the usual sample budget.<br>
   <sub>2026-06 · ICML 2026 · Order 0 (artifact) · Improves: Artifact · Loop: closed · Physics, Chem, Bio, Materials · Evidence ○</sub>
 - **LLM-AutoSciLab**: [Closed-Loop Scientific Discovery via Active Experimentation with LLMs](https://arxiv.org/abs/2605.24043) · [code](https://github.com/scientific-discovery/LLM-AutoSciLab)<br>
   The LLM proposes candidate mechanisms, chooses the simulated experiments that best separate them and refines; 67.6% symbolic accuracy on NewtonBench with 2–5 times the sample efficiency of the strongest baselines.<br>
-  <sub>2026-05 · arXiv · Order 0 (artifact) · Improves: Artifact · Loop: closed · Physics, Chem, Bio · Evidence ○</sub>
+  <sub>2026-05 · COLM 2026 · Order 0 (artifact) · Improves: Artifact · Loop: closed · Physics, Chem, Bio · Evidence ○</sub>
 - **GRAFT-ATHENA**: [Self-Improving Agentic Teams for Autonomous Discovery and Evolutionary Numerical Algorithms](https://arxiv.org/abs/2605.11117)<br>
   A memory of solved cases (problem, method, outcome) guides new problems: Helmholtz accepted in 1 attempt versus 10 without it, expert PINN baselines beaten on 4 PDEs, Apollo hypersonic loading within 1.8% of experiment.<br>
   <sub>2026-05 · arXiv · Order 1 (agent) · Improves: Memory · Loop: partial · Physics, Math · Evidence ○</sub>
@@ -65,7 +65,7 @@
   <sub>2026-05 · arXiv · Order 0 (artifact) · Improves: Artifact, Code · Loop: closed · Physics · Evidence ○</sub>
 - **SimpleTES**: [Structured Scaling of AI Discovery Across Diverse Scientific Domains](https://arxiv.org/abs/2604.19341) · [code](https://github.com/wq-will/SimpleTES)<br>
   Evaluation-driven test-time search structured so signals compound, then post-training on trajectory outcomes: a lower-error whole-brain activity predictor, the fastest reported TriMul kernel, and gains on held-out maths problems.<br>
-  <sub>2026-04 · arXiv · Order 1 (agent) · Improves: Weights · Loop: closed · Math, CS/ML, Physics, Bio · Evidence ●</sub>
+  <sub>2026-04 · arXiv · Order 1 (agent) · Improves: Weights · Loop: closed · Math, CS/ML, Physics, Bio · Evidence ● (Fig. 6j; Fig. 6l)</sub>
 - **Cmbagent (weak lensing)**: [Competing with AI Scientists: Agent-Driven Approach to Astrophysics Research](https://arxiv.org/abs/2604.09621)<br>
   Agent-written inference pipelines, refined over many rounds and redirected by humans, took first place (score 11.70) in the FAIR Universe Weak Lensing Uncertainty Challenge; fully autonomous runs fell short of expert level.<br>
   <sub>2026-03 · arXiv · Order 0 (artifact) · Improves: Artifact, Code · Loop: partial · Physics · Evidence ○</sub>
@@ -74,7 +74,7 @@
   <sub>2026-02 · KDD 2026 · Order 1 (agent) · Improves: Weights · Loop: closed · Physics · Evidence ○</sub>
 - **MadEvolve**: [Evolutionary Optimization of Cosmological Algorithms with Large Language Models](https://arxiv.org/abs/2602.15951) · [project](https://madevolve.org)<br>
   AlphaEvolve-style code evolution with explicit tuning of free parameters: substantial gains over the human algorithms for initial-condition reconstruction, 21 cm foreground removal and baryonic effects in N-body simulations.<br>
-  <sub>2026-02 · arXiv · Order 0 (artifact) · Improves: Code · Loop: closed · Physics · Evidence ○</sub>
+  <sub>2026-02 · Machine Learning: Science and Technology 2026 · Order 0 (artifact) · Improves: Code · Loop: closed · Physics · Evidence ○</sub>
 - **AutoNumerics**: [An Autonomous, PDE-Agnostic Multi-Agent Pipeline for Scientific Computing](https://arxiv.org/abs/2602.17607) · [code](https://github.com/Daviddjddu/Autonumerics)<br>
   Agents choose, implement, debug and verify classical numerical solvers from a natural-language PDE description, tested on 24 problems; on the 5 CodePDE problems the geometric-mean error is about six orders of magnitude below CodePDE and FNO.<br>
   <sub>2026-02 · arXiv · Order 0 (artifact) · Improves: Artifact · Loop: closed · Math, Physics · Evidence ○</sub>
@@ -84,10 +84,10 @@
 - **SR-LLM**: [An incremental symbolic regression framework driven by LLM-based retrieval-augmented generation](https://doi.org/10.1073/pnas.2516995122) · [code](https://github.com/ThuOneLab/SR-LLM)<br>
   An LLM retrieves from a growing knowledge base to compose symbol groups that deep reinforcement learning assembles into equations; recovers 76.1% of 100 Feynman equations exactly and derives new car-following models from real driving data.<br>
   <sub>2025-12 · PNAS 2025 · Order 0 (artifact) · Improves: Artifact, Memory · Loop: closed · Physics, General · Evidence ○</sub>
-- **SR-Scientist**: [Scientific Equation Discovery With Agentic AI](https://arxiv.org/abs/2510.11661)<br>
+- **SR-Scientist**: [Scientific Equation Discovery With Agentic AI](https://arxiv.org/abs/2510.11661) · [code](https://github.com/GAIR-NLP/SR-Scientist)<br>
   The LLM analyses data, writes the equation as code, submits it for evaluation and revises over a long horizon, then is trained further by RL: 6–35 points above baselines across four disciplines, with out-of-domain generalisation.<br>
   <sub>2025-10 · ICLR 2026 · Order 1 (agent) · Improves: Weights · Loop: closed · Physics, Chem, Materials · Evidence ○</sub>
-- **Evo-MCTS**: [Automated Algorithmic Discovery for Scientific Computing through LLM-Guided Evolutionary Search: A Case Study in Gravitational-Wave Detection](https://arxiv.org/abs/2508.03661)<br>
+- **Evo-MCTS**: [Automated Algorithmic Discovery for Scientific Computing through LLM-Guided Evolutionary Search: A Case Study in Gravitational-Wave Detection](https://arxiv.org/abs/2508.03661) · [code](https://github.com/iphysresearch/evo-mcts)<br>
   Evolutionary tree search over LLM-written gravitational-wave detection pipelines beats domain-specific methods by 20.2% and LLM optimization frameworks by 59.1% on MLGWSC-1, with fitness holding on an independent test set.<br>
   <sub>2025-08 · arXiv · Order 0 (artifact) · Improves: Artifact, Code · Loop: closed · Physics · Evidence ○</sub>
 - **CodePDE**: [An Inference Framework for LLM-driven PDE Solver Generation](https://arxiv.org/abs/2505.08783) · [code](https://github.com/LithiumDA/CodePDE)<br>

@@ -6,6 +6,7 @@ on:
   pull_request:
   schedule:
     - cron: "0 3 * * 1" # weekly link check, Mondays 03:00 UTC
+    - cron: "0 4 1 * *" # monthly venue report, 1st of the month 04:00 UTC
   workflow_dispatch:
 
 jobs:
@@ -21,7 +22,7 @@ jobs:
         run: python scripts/build.py --check
 
   links:
-    if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+    if: github.event.schedule == '0 3 * * 1' || github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -31,3 +32,15 @@ jobs:
       - run: pip install pyyaml
       - name: arXiv IDs, titles, dates and other links resolve
         run: python scripts/verify_links.py
+
+  venues:
+    if: github.event.schedule == '0 4 1 * *' || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pyyaml
+      - name: Preprints that have since appeared at a venue (report in the run summary)
+        run: python scripts/refresh_meta.py venues --out "$GITHUB_STEP_SUMMARY"

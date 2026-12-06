@@ -16,7 +16,7 @@
   <sub>listed under [Theory and forecasts](../../README.md#theory-forecasts-and-measurement)</sub>
 - **AlphaEvolve-Math**: [Mathematical exploration and discovery at scale](https://arxiv.org/abs/2511.02864) · [code](https://github.com/google-deepmind/alphaevolve_repository_of_problems) · [project](https://google-deepmind.github.io/alphaevolve_repository_of_problems/) · [blog](https://terrytao.wordpress.com/2025/11/05/mathematical-exploration-and-discovery-at-scale/)<br>
   <sub>listed under [L2 Execution](../../README.md#l2-executable-and-simulated-loops)</sub>
-- ★ **Hidden Pitfalls**: [The More You Automate, the Less You See: Hidden Pitfalls of AI Scientist Systems](https://arxiv.org/abs/2509.08713)<br>
+- ★ **Hidden Pitfalls**: [The More You Automate, the Less You See: Hidden Pitfalls of AI Scientist Systems](https://arxiv.org/abs/2509.08713) · [code](https://github.com/niharshah/AIScientistPitfalls)<br>
   <sub>listed under [Failure modes](../../README.md#failure-modes-and-safety)</sub>
 
 ## 2025

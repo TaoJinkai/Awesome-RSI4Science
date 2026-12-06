@@ -2,12 +2,16 @@
 
 [All venues](../README.md) · [Main list](../../README.md)
 
-7 papers in this list appeared in other journals, 1965 to 2026. Newest first.
+10 papers in this list appeared in other journals, 1965 to 2026. Newest first.
 
 ## 2026
 
+- **MadEvolve**: [Evolutionary Optimization of Cosmological Algorithms with Large Language Models](https://arxiv.org/abs/2602.15951) · [project](https://madevolve.org)<br>
+  <sub>Machine Learning: Science and Technology · listed under [L2 Execution](../../README.md#l2-executable-and-simulated-loops)</sub>
 - **Lin et al. 2025**: [Hidden Prompts in Manuscripts Exploit AI-Assisted Peer Review](https://arxiv.org/abs/2507.06185)<br>
   <sub>Communications of the ACM · listed under [Failure modes](../../README.md#failure-modes-and-safety)</sub>
+- **LLM-Meta-SR**: [In-Context Learning for Evolving Selection Operators in Symbolic Regression](https://arxiv.org/abs/2505.18602)<br>
+  <sub>IEEE Transactions on Evolutionary Computation · listed under [L2 Execution](../../README.md#l2-executable-and-simulated-loops)</sub>
 
 ## 2025
 
@@ -22,6 +26,11 @@
 
 - **Eve**: [Cheaper faster drug development validated by the repositioning of drugs against neglected tropical diseases](https://doi.org/10.1098/rsif.2014.1289) · [blog](https://www.manchester.ac.uk/about/news/robot-scientist-eve-could-boost-search-for-new-drugs/)<br>
   <sub>J. R. Soc. Interface · listed under [L3 Experiment](../../README.md#l3-laboratory-loops)</sub>
+
+## 2013
+
+- **PowerPlay**: [Training an Increasingly General Problem Solver by Continually Searching for the Simplest Still Unsolvable Problem](https://arxiv.org/abs/1112.5309)<br>
+  <sub>Frontiers in Psychology · listed under [Precursors](../../README.md#precursors)</sub>
 
 ## 1987
 

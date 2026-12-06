@@ -38,25 +38,25 @@
   <sub>2026-08 · arXiv · 1 阶（智能体） · 改进：记忆、权重 · 闭环 · 物理、化学、生物、材料 · 证据 ○</sub>
 - **RLVP**: [Reinforcement Learning with Verifiable Physics: Post-training LLMs with Continuous Rewards](https://arxiv.org/abs/2607.10474)<br>
   以 PDE 残差和相对参考解的误差为奖励做 GRPO 后训练，14B 模型在训练过的 PDE 类型上 pass@1 从 0.06 升到 0.89；在 10 个未见过的 PDE 上，7B 模型的 pass@8 从 0.28 升到 0.57。<br>
-  <sub>2026-07 · arXiv · 1 阶（智能体） · 改进：权重 · 闭环 · 数学、物理 · 证据 ○</sub>
+  <sub>2026-07 · NeurIPS 2026 · 1 阶（智能体） · 改进：权重 · 闭环 · 数学、物理 · 证据 ○</sub>
 - **Sun et al. 2026**: [Self-Evolving Scientific Agent Designs Physically Reasoned White-Box Fluid Control](https://arxiv.org/abs/2606.08405) · [代码](https://github.com/scaling-group/agent-fluid)<br>
   一组 agent 继承按 Elo 评分筛选的设计知识，经 20 轮、81 次 CFD 仿真进化出显式的游动控制器；达到控制目标并通过全部 12 项泛化测试，行为克隆加 PPO 的基线大多失败。<br>
   <sub>2026-06 · arXiv · 1 阶（智能体） · 改进：记忆、代码/框架 · 闭环 · 物理 · 证据 ○</sub>
-- **HExA**: [Hierarchical Experimentalist Agents](https://arxiv.org/abs/2606.29315)<br>
+- **HExA**: [Hierarchical Experimentalist Agents](https://arxiv.org/abs/2606.29315) · [代码](https://github.com/General-Exp-3-Continual-Learning-Agent/HeXA-Hierarchical-Experimentalist-Agents)<br>
   LLM 智能体把自己做实验的经验提炼成可复用的技能：在模拟物理谜题集 Interphyre 最难的两关上，留出测试的成功率从 0% 升到 83% 和 96%；从较易谜题迁移来的技能把其中一关从 11%（标准智能体）提到 44%。<br>
-  <sub>2026-06 · NeurIPS 2026 Workshop (Meta-Agents) · 1 阶（智能体） · 改进：技能/工具 · 闭环 · 物理、通用 · 证据 ●</sub>
+  <sub>2026-06 · NeurIPS 2026 Workshop (Meta-Agents) · 1 阶（智能体） · 改进：技能/工具 · 闭环 · 物理、通用 · 证据 ●（图 4）</sub>
 - **Heitritter et al. 2026**: [Evolving Quantum Error-Correcting Encodings for Molecular Simulation](https://arxiv.org/abs/2606.25870) · [博客](https://qbraid.com/press/qbraid-uses-alphaevolve-for-quantum-error-correction)<br>
   LLM 引导的程序进化为分子找到码距精确为 5（一个实例为 6）的超快费米子–量子比特编码，据作者所知是首个码距超过 3 的此类编码，所需数据量子比特比 Jordan–Wigner 加表面码方案少 4.2–5.0 倍。<br>
-  <sub>2026-06 · arXiv · 0 阶（产物） · 改进：产物、代码/框架 · 半闭环 · 物理、化学 · 证据 ●</sub>
+  <sub>2026-06 · arXiv · 0 阶（产物） · 改进：产物、代码/框架 · 半闭环 · 物理、化学 · 证据 ●（表 2；表 3）</sub>
 - **FunctionEvolve**: [Structure-Guided Symbolic Regression with LLMs](https://arxiv.org/abs/2606.07704) · [代码](https://github.com/Phoinikas03/FunctionEvolve)<br>
   在 LLM 引导下进化表达式树，并按结构拟合系数；在 LLM-SRBench 合成题中精确还原 129 个方程里的 107 个，首选答案的还原率是此前最好结果的 3.6 倍。<br>
-  <sub>2026-06 · arXiv · 0 阶（产物） · 改进：产物 · 闭环 · 物理、化学、生物、材料 · 证据 ○</sub>
+  <sub>2026-06 · NeurIPS 2026 · 0 阶（产物） · 改进：产物 · 闭环 · 物理、化学、生物、材料 · 证据 ○</sub>
 - **Deliberate Evolution**: [Agentic Reasoning for Sample-Efficient Symbolic Regression with LLMs](https://arxiv.org/abs/2606.04360) · [代码](https://github.com/Xinyu-Pang/Deliberate-Evolution)<br>
   把提出方程与调控搜索分开，配以自适应算子、诊断工具和反思记忆；在 LLM-SRBench 各领域超过基于 LLM 的符号回归基线，只用常规采样预算的 40%。<br>
   <sub>2026-06 · ICML 2026 · 0 阶（产物） · 改进：产物 · 闭环 · 物理、化学、生物、材料 · 证据 ○</sub>
 - **LLM-AutoSciLab**: [Closed-Loop Scientific Discovery via Active Experimentation with LLMs](https://arxiv.org/abs/2605.24043) · [代码](https://github.com/scientific-discovery/LLM-AutoSciLab)<br>
   LLM 提出候选机制，挑选最能区分它们的模拟实验，再据结果修正；NewtonBench 符号准确率 67.6%，样本效率是最强基线的 2–5 倍。<br>
-  <sub>2026-05 · arXiv · 0 阶（产物） · 改进：产物 · 闭环 · 物理、化学、生物 · 证据 ○</sub>
+  <sub>2026-05 · COLM 2026 · 0 阶（产物） · 改进：产物 · 闭环 · 物理、化学、生物 · 证据 ○</sub>
 - **GRAFT-ATHENA**: [Self-Improving Agentic Teams for Autonomous Discovery and Evolutionary Numerical Algorithms](https://arxiv.org/abs/2605.11117)<br>
   把已解决的问题、所用方法和结果存成案例库，用来指导新问题：Helmholtz 方程一次通过（不用案例库要 10 次），4 个 PDE 上误差低于专家设计的 PINN，阿波罗指令舱高超声速载荷与实验相差不到 1.8%。<br>
   <sub>2026-05 · arXiv · 1 阶（智能体） · 改进：记忆 · 半闭环 · 物理、数学 · 证据 ○</sub>
@@ -65,7 +65,7 @@
   <sub>2026-05 · arXiv · 0 阶（产物） · 改进：产物、代码/框架 · 闭环 · 物理 · 证据 ○</sub>
 - **SimpleTES**: [Structured Scaling of AI Discovery Across Diverse Scientific Domains](https://arxiv.org/abs/2604.19341) · [代码](https://github.com/wq-will/SimpleTES)<br>
   结构化的评估驱动测试时搜索让反馈信号逐步累积，再按轨迹最终结果做后训练：得到误差更低的全脑神经活动预测器、已报道最快的 TriMul 内核，并在留出的数学问题上提升。<br>
-  <sub>2026-04 · arXiv · 1 阶（智能体） · 改进：权重 · 闭环 · 数学、CS/ML、物理、生物 · 证据 ●</sub>
+  <sub>2026-04 · arXiv · 1 阶（智能体） · 改进：权重 · 闭环 · 数学、CS/ML、物理、生物 · 证据 ●（图 6j；图 6l）</sub>
 - **Cmbagent (weak lensing)**: [Competing with AI Scientists: Agent-Driven Approach to Astrophysics Research](https://arxiv.org/abs/2604.09621)<br>
   智能体编写并多轮改进的推断流程在人工引导下拿下 FAIR Universe 弱引力透镜不确定性挑战赛第一名（得分 11.70）；完全自主运行未达到专家水平。<br>
   <sub>2026-03 · arXiv · 0 阶（产物） · 改进：产物、代码/框架 · 半闭环 · 物理 · 证据 ○</sub>
@@ -74,7 +74,7 @@
   <sub>2026-02 · KDD 2026 · 1 阶（智能体） · 改进：权重 · 闭环 · 物理 · 证据 ○</sub>
 - **MadEvolve**: [Evolutionary Optimization of Cosmological Algorithms with Large Language Models](https://arxiv.org/abs/2602.15951) · [主页](https://madevolve.org)<br>
   AlphaEvolve 式代码演化，并显式优化自由参数：在宇宙学初始条件重建、21 厘米前景去除和 N 体模拟重子效应三项任务上都明显优于人类算法。<br>
-  <sub>2026-02 · arXiv · 0 阶（产物） · 改进：代码/框架 · 闭环 · 物理 · 证据 ○</sub>
+  <sub>2026-02 · Machine Learning: Science and Technology 2026 · 0 阶（产物） · 改进：代码/框架 · 闭环 · 物理 · 证据 ○</sub>
 - **AutoNumerics**: [An Autonomous, PDE-Agnostic Multi-Agent Pipeline for Scientific Computing](https://arxiv.org/abs/2602.17607) · [代码](https://github.com/Daviddjddu/Autonumerics)<br>
   根据自然语言描述的 PDE，由 agent 选择数值格式，并实现、调试和验证经典求解器，共测试 24 个问题；在 CodePDE 的 5 道题上，误差的几何平均比 CodePDE 和 FNO 低约 6 个数量级。<br>
   <sub>2026-02 · arXiv · 0 阶（产物） · 改进：产物 · 闭环 · 数学、物理 · 证据 ○</sub>
@@ -84,10 +84,10 @@
 - **SR-LLM**: [An incremental symbolic regression framework driven by LLM-based retrieval-augmented generation](https://doi.org/10.1073/pnas.2516995122) · [代码](https://github.com/ThuOneLab/SR-LLM)<br>
   LLM 从不断积累的知识库中检索、组合符号单元，再由深度强化学习拼成方程；精确还原 100 个 Feynman 方程中的 76.1%，并从真实驾驶数据中推出新的跟车模型。<br>
   <sub>2025-12 · PNAS 2025 · 0 阶（产物） · 改进：产物、记忆 · 闭环 · 物理、通用 · 证据 ○</sub>
-- **SR-Scientist**: [Scientific Equation Discovery With Agentic AI](https://arxiv.org/abs/2510.11661)<br>
+- **SR-Scientist**: [Scientific Equation Discovery With Agentic AI](https://arxiv.org/abs/2510.11661) · [代码](https://github.com/GAIR-NLP/SR-Scientist)<br>
   LLM 自行分析数据、把方程写成代码提交评估并长程修改，再用强化学习进一步训练：在四个学科上比基线高 6–35 个百分点，并能泛化到域外数据。<br>
   <sub>2025-10 · ICLR 2026 · 1 阶（智能体） · 改进：权重 · 闭环 · 物理、化学、材料 · 证据 ○</sub>
-- **Evo-MCTS**: [Automated Algorithmic Discovery for Scientific Computing through LLM-Guided Evolutionary Search: A Case Study in Gravitational-Wave Detection](https://arxiv.org/abs/2508.03661)<br>
+- **Evo-MCTS**: [Automated Algorithmic Discovery for Scientific Computing through LLM-Guided Evolutionary Search: A Case Study in Gravitational-Wave Detection](https://arxiv.org/abs/2508.03661) · [代码](https://github.com/iphysresearch/evo-mcts)<br>
   对 LLM 编写的引力波探测流程做演化树搜索：在 MLGWSC-1 上比领域专用方法高 20.2%，比 LLM 优化框架高 59.1%，适应度在独立测试集上依然成立。<br>
   <sub>2025-08 · arXiv · 0 阶（产物） · 改进：产物、代码/框架 · 闭环 · 物理 · 证据 ○</sub>
 - **CodePDE**: [An Inference Framework for LLM-driven PDE Solver Generation](https://arxiv.org/abs/2505.08783) · [代码](https://github.com/LithiumDA/CodePDE)<br>

@@ -2,12 +2,14 @@
 
 [All venues](../README.md) · [Main list](../../README.md)
 
-7 papers in this list appeared in Nature Portfolio journals, 2023 to 2026. Newest first.
+8 papers in this list appeared in Nature Portfolio journals, 2023 to 2026. Newest first.
 
 ## 2026
 
 - **Vriza et al. 2026**: [Operating advanced scientific instruments with AI agents that learn on the job](https://doi.org/10.1038/s41524-026-02005-0) · [code](https://github.com/AdvancedPhotonSource/CALMS)<br>
   <sub>npj Computational Materials · listed under [L3 Experiment](../../README.md#l3-laboratory-loops)</sub>
+- **TongGeometry**: [Proposing and solving olympiad geometry with guided tree search](https://arxiv.org/abs/2412.10673)<br>
+  <sub>Nature Machine Intelligence · listed under [Precursors](../../README.md#precursors)</sub>
 
 ## 2025
 

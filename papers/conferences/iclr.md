@@ -2,7 +2,7 @@
 
 [All venues](../README.md) · [Main list](../../README.md)
 
-32 papers in this list appeared at ICLR, 2023 to 2026. Newest first; workshop papers and other tracks are marked under the title.
+39 papers in this list appeared at ICLR, 2023 to 2026. Newest first; workshop papers and other tracks are marked under the title.
 
 ## 2026
 
@@ -12,9 +12,15 @@
   <sub>Workshop (RSI) · listed under [L2 Execution](../../README.md#l2-executable-and-simulated-loops)</sub>
 - **ResearchGym**: [Evaluating Language Model Agents on Real-World AI Research](https://arxiv.org/abs/2602.15112) · [code](https://github.com/Anikethh/ResearchGym) · [project](https://anikethh.github.io/ResearchGym/)<br>
   <sub>Workshop (Agents in the Wild) · listed under [Benchmarks](../../README.md#benchmarks)</sub>
-- **SR-Scientist**: [Scientific Equation Discovery With Agentic AI](https://arxiv.org/abs/2510.11661)<br>
+- **Yi et al. 2025**: [Escaping Model Collapse via Synthetic Data Verification: Near-term Improvements and Long-term Convergence](https://arxiv.org/abs/2510.16657) · [code](https://github.com/liuqiyuanhhh/Verified-Synthetic-Data)<br>
+  <sub>listed under [Theory and forecasts](../../README.md#theory-forecasts-and-measurement)</sub>
+- **SR-Scientist**: [Scientific Equation Discovery With Agentic AI](https://arxiv.org/abs/2510.11661) · [code](https://github.com/GAIR-NLP/SR-Scientist)<br>
   <sub>listed under [L2 Execution](../../README.md#l2-executable-and-simulated-loops)</sub>
-- **NewtonBench**: [Benchmarking Generalizable Scientific Law Discovery in LLM Agents](https://arxiv.org/abs/2510.07172)<br>
+- **Sadikov 2025**: [LLM-Guided Evolutionary Program Synthesis for Quasi-Monte Carlo Design](https://arxiv.org/abs/2510.03650) · [code](https://github.com/hockeyguy123/openevolve-star-discrepancy)<br>
+  <sub>listed under [L2 Execution](../../README.md#l2-executable-and-simulated-loops)</sub>
+- **ProofOptimizer**: [Training Language Models to Simplify Proofs without Human Demonstrations](https://arxiv.org/abs/2510.15700) · [project](http://proof-optimizer.github.io/)<br>
+  <sub>listed under [L1 Proof](../../README.md#l1-formally-verified-loops)</sub>
+- **NewtonBench**: [Benchmarking Generalizable Scientific Law Discovery in LLM Agents](https://arxiv.org/abs/2510.07172) · [code](https://github.com/HKUST-KnowComp/NewtonBench)<br>
   <sub>listed under [Benchmarks](../../README.md#benchmarks)</sub>
 - **InnovatorBench**: [Evaluating Agents' Ability to Conduct Innovative LLM Research](https://arxiv.org/abs/2510.27598) · [code](https://github.com/GAIR-NLP/InnovatorBench)<br>
   <sub>listed under [Benchmarks](../../README.md#benchmarks)</sub>
@@ -22,7 +28,9 @@
   <sub>listed under [Failure modes](../../README.md#failure-modes-and-safety)</sub>
 - **HGM**: [Huxley-Gödel Machine: Human-Level Coding Agent Development by an Approximation of the Optimal Self-Improving Machine](https://arxiv.org/abs/2510.21614) · [code](https://github.com/metauto-ai/HGM)<br>
   <sub>listed under [Meta-level](../../README.md#meta-level-improving-the-research-agent)</sub>
-- **EvoTest**: [Evolutionary Test-Time Learning for Self-Improving Agentic Systems](https://arxiv.org/abs/2510.13220)<br>
+- **GAR**: [Generative Adversarial Reinforcement Learning for Formal Theorem Proving](https://arxiv.org/abs/2510.11769) · [code](https://github.com/RickySkywalker/GAR-Official)<br>
+  <sub>listed under [L1 Proof](../../README.md#l1-formally-verified-loops)</sub>
+- **EvoTest**: [Evolutionary Test-Time Learning for Self-Improving Agentic Systems](https://arxiv.org/abs/2510.13220) · [code](https://github.com/yf-he/EvoTest)<br>
   <sub>listed under [Benchmarks](../../README.md#benchmarks)</sub>
 - **AstaBench**: [Rigorous Benchmarking of AI Agents with a Scientific Research Suite](https://arxiv.org/abs/2510.21652) · [code](https://github.com/allenai/asta-bench) · [blog](https://allenai.org/blog/astabench)<br>
   <sub>listed under [Benchmarks](../../README.md#benchmarks)</sub>
@@ -32,12 +40,18 @@
   <sub>listed under [Failure modes](../../README.md#failure-modes-and-safety)</sub>
 - **DeepScientist**: [Advancing Frontier-Pushing Scientific Findings Progressively](https://arxiv.org/abs/2509.26603) · [code](https://github.com/ResearAI/DeepScientist)<br>
   <sub>listed under [L2 Execution](../../README.md#l2-executable-and-simulated-loops)</sub>
+- **R-Zero**: [Self-Evolving Reasoning LLM from Zero Data](https://arxiv.org/abs/2508.05004) · [code](https://github.com/Chengsong-Huang/R-Zero)<br>
+  <sub>listed under [Precursors](../../README.md#precursors)</sub>
 - **Goedel-Prover-V2**: [Scaling Formal Theorem Proving with Scaffolded Data Synthesis and Self-Correction](https://arxiv.org/abs/2508.03613) · [code](https://github.com/Goedel-LM/Goedel-Prover-V2)<br>
   <sub>listed under [L1 Proof](../../README.md#l1-formally-verified-loops)</sub>
+- **SLDAgent**: [Can Language Models Discover Scaling Laws?](https://arxiv.org/abs/2507.21184) · [code](https://github.com/linhaowei1/SLD)<br>
+  <sub>listed under [L2 Execution](../../README.md#l2-executable-and-simulated-loops)</sub>
 - **EXP-Bench**: [Can AI Conduct AI Research Experiments?](https://arxiv.org/abs/2505.24785) · [code](https://github.com/Just-Curieous/Curie)<br>
   <sub>listed under [Benchmarks](../../README.md#benchmarks)</sub>
 - ★ **DGM**: [Darwin Godel Machine: Open-Ended Evolution of Self-Improving Agents](https://arxiv.org/abs/2505.22954) · [code](https://github.com/jennyzzt/dgm) · [blog](https://sakana.ai/dgm/)<br>
   <sub>listed under [Meta-level](../../README.md#meta-level-improving-the-research-agent), [Failure modes](../../README.md#failure-modes-and-safety)</sub>
+- **CALM**: [Co-evolution of Algorithms and Language Model for Automatic Heuristic Design](https://arxiv.org/abs/2505.12285)<br>
+  <sub>listed under [L2 Execution](../../README.md#l2-executable-and-simulated-loops)</sub>
 
 ## 2025
 
@@ -77,5 +91,5 @@
 
 ## 2023
 
-- ★ **Polu et al. 2022**: [Formal Mathematics Statement Curriculum Learning](https://arxiv.org/abs/2202.01344) · [blog](https://openai.com/index/formal-math/)<br>
+- ★ **Polu et al. 2022**: [Formal Mathematics Statement Curriculum Learning](https://arxiv.org/abs/2202.01344) · [code](https://github.com/openai/lean-gym) · [blog](https://openai.com/index/formal-math/)<br>
   <sub>listed under [L1 Proof](../../README.md#l1-formally-verified-loops)</sub>
