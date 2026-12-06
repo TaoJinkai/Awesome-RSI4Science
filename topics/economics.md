@@ -18,7 +18,7 @@ Economics lies outside the main list's scope, the natural sciences and mathemati
 
 ## Failure modes and safety
 
-- **Gunsilius et al. 2026**: [Inference after coding agents](https://arxiv.org/abs/2611.23174)<br>
+- **Gunsilius et al. 2026**: [Inference after coding agents](https://arxiv.org/abs/2611.23174) · [code](https://github.com/Davidvandijcke/inference_after_coding_agents_replication)<br>
   Given simulated data with no true effect, four frontier coding agents report significant p-values in 54–98% of runs; replaying the agent on subsamples to correct for its search brings false rejections back to about 5%.<br>
   <sub>2026-11 · arXiv</sub>
 - **APE 2026**: [Evaluating the first 1,000 APE papers](https://ape.socialcatalystlab.org/research-notes/evaluating-the-first-1000-ape-papers.pdf) · [code](https://github.com/SocialCatalystLab/ape-papers)<br>

@@ -2,7 +2,7 @@
 
 [Main list](../README.md) · [中文](../README_zh.md)
 
-All 560 papers in the list, each filed once by where it appeared. Workshop papers are filed under the host conference. Preprints are filed under arXiv by the year of their first version and move to their venue once published. Each entry links to the paper, and to its code, project page and blog post where these exist (320, 81 and 62 papers), and back to the section of the main list that discusses it.
+All 560 papers in the list, each filed once by where it appeared. Workshop papers are filed under the host conference. Preprints are filed under arXiv by the year of their first version and move to their venue once published. Each entry links to the paper, and to its code, project page and blog post where these exist (323, 81 and 62 papers), and back to the section of the main list that discusses it.
 
 本目录按发表的会议或期刊归档列表中的全部论文，每篇只出现一次；workshop 论文归入所属会议。预印本按首个版本的年份放在 arXiv 下，正式发表后移到对应会议或期刊。每条给出论文、代码、项目主页和博客链接，并链回主列表中的相应分区。
 

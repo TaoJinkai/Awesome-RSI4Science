@@ -16481,6 +16481,7 @@
    "Finance"
   ],
   "evidence": "green",
+  "evidence_at": "Fig. 3",
   "key_result": "A quant research agent keeps a memory of past cycles that steers later ones; on held-out 2022–2025 data, mean RankIC rises from the first to the last generation by 46% to 295% across six market and horizon settings",
   "key_result_zh": "量化研究 agent 把以往各轮的经验存入记忆，指导后续各轮；在 2022–2025 年留出数据上，六种市场与持有期设定下，平均 RankIC 从第一代到最后一代提高 46% 至 295%",
   "authors": [
@@ -16639,6 +16640,7 @@
   "date": "2026-08",
   "venue": "arXiv",
   "paper": "https://arxiv.org/abs/2608.11250",
+  "code": "https://github.com/AutoResearch-Factory/AgonAlpha",
   "section": "l2",
   "theme": "science",
   "order": 0,
@@ -16745,6 +16747,7 @@
   "date": "2025-11",
   "venue": "ACL 2026",
   "paper": "https://arxiv.org/abs/2511.18850",
+  "code": "https://github.com/OpenFinMind/CogAlpha_Prompt",
   "section": "l2",
   "theme": "science",
   "order": 0,
@@ -17719,6 +17722,7 @@
   "date": "2026-11",
   "venue": "arXiv",
   "paper": "https://arxiv.org/abs/2611.23174",
+  "code": "https://github.com/Davidvandijcke/inference_after_coding_agents_replication",
   "section": "risks",
   "theme": "claims",
   "domain": [

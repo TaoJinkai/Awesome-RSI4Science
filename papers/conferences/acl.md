@@ -6,7 +6,7 @@
 
 ## 2026
 
-- **CogAlpha**: [Cognitive Alpha Mining via LLM-Driven Code-Based Evolution](https://arxiv.org/abs/2511.18850)<br>
+- **CogAlpha**: [Cognitive Alpha Mining via LLM-Driven Code-Based Evolution](https://arxiv.org/abs/2511.18850) · [code](https://github.com/OpenFinMind/CogAlpha_Prompt)<br>
   <sub>listed under [Finance](../../topics/finance.md)</sub>
 - **BadScientist**: [Can a Research Agent Write Convincing but Unsound Papers that Fool LLM Reviewers?](https://arxiv.org/abs/2510.18003) · [code](https://github.com/Bad-Scientist/BadScientist) · [project](https://bad-scientist.github.io/)<br>
   <sub>listed under [Failure modes](../../README.md#failure-modes-and-safety)</sub>

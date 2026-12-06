@@ -21,12 +21,12 @@
 - **AQuA**: [Recursively Self-Improving Quantitative Trading Research Agents](https://arxiv.org/abs/2608.12841)<br>
   因子与模型配置两条研究循环把每次实验写入记忆，用来指导后续提案；在美股上，2021–2025 年留出期扣除成本后的多空夏普比率最高 2.50，但没有关闭记忆的对照实验。<br>
   <sub>2026-08 · arXiv · 1 阶（智能体） · 改进：记忆 · 半闭环 · 金融 · 证据 ○</sub>
-- **AgonAlpha**: [Autonomous Alpha Discovery via Prompt Economy and Scalable Agentic Search](https://arxiv.org/abs/2608.11250)<br>
+- **AgonAlpha**: [Autonomous Alpha Discovery via Prompt Economy and Scalable Agentic Search](https://arxiv.org/abs/2608.11250) · [代码](https://github.com/AutoResearch-Factory/AgonAlpha)<br>
   把 Agon 科研系统用于 WorldQuant BRAIN 平台上的 alpha 搜索，并设有可否决提案的对抗评审；5 位用户、6 种模型后端下最好的 alpha 夏普比率为 3.48，全部来自平台的样本内区间。<br>
   <sub>2026-08 · arXiv · 0 阶（产物） · 改进：产物 · 闭环 · 金融 · 证据 ○</sub>
 - **X-Alpha**: [An AI Quant Researcher with Memory-Driven Self-Evolution](https://arxiv.org/abs/2607.08332)<br>
   量化研究 agent 把以往各轮的经验存入记忆，指导后续各轮；在 2022–2025 年留出数据上，六种市场与持有期设定下，平均 RankIC 从第一代到最后一代提高 46% 至 295%。<br>
-  <sub>2026-07 · arXiv · 1 阶（智能体） · 改进：记忆、产物 · 闭环 · 金融 · 证据 ●</sub>
+  <sub>2026-07 · arXiv · 1 阶（智能体） · 改进：记忆、产物 · 闭环 · 金融 · 证据 ●（图 3）</sub>
 - **Koijen & Levy 2026**: [Assessing the Benefits of Optimized Agentic AI Systems for Asset Pricing](https://www.nber.org/papers/w35431) · [主页](https://explainingmarkets.ai)<br>
   用 GEPA 和 ACE 优化 LLM agent 的提示与上下文，从业绩电话会记录解释财报公告期收益；2025 年第四季度样本外 R² 接近 20%，此前研究约为 8%，检验只覆盖一个季度。<br>
   <sub>2026-06 · NBER Working Paper · 1 阶（智能体） · 改进：提示/策略、记忆 · 闭环 · 金融 · 证据 ○</sub>
@@ -48,7 +48,7 @@
 - **FactorMiner**: [A Self-Evolving Agent with Skills and Experience Memory for Financial Alpha Discovery](https://arxiv.org/abs/2602.14670)<br>
   借助可复用技能和记录成败的经验记忆挖掘 alpha 因子；在中证 500 十分钟行情上，2025 年样本外因子库的 IC 为 8.25%，遗传编程为 6.04%。<br>
   <sub>2026-02 · KDD 2026 · 1 阶（智能体） · 改进：记忆、技能/工具 · 闭环 · 金融 · 证据 ○</sub>
-- **CogAlpha**: [Cognitive Alpha Mining via LLM-Driven Code-Based Evolution](https://arxiv.org/abs/2511.18850)<br>
+- **CogAlpha**: [Cognitive Alpha Mining via LLM-Driven Code-Based Evolution](https://arxiv.org/abs/2511.18850) · [代码](https://github.com/OpenFinMind/CogAlpha_Prompt)<br>
   以 LLM 变异把 alpha 因子当作代码进化 24 代，并用单元测试防止前视泄漏；沪深 300 测试期（2021–2024）IC 为 0.059，Alpha158 因子库为 0.036。<br>
   <sub>2025-11 · ACL 2026 · 0 阶（产物） · 改进：产物 · 闭环 · 金融 · 证据 ○</sub>
 - **Trading-R1**: [Financial Trading with LLM Reasoning via Reinforcement Learning](https://arxiv.org/abs/2509.11420) · [代码](https://github.com/TauricResearch/Trading-R1)<br>

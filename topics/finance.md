@@ -21,12 +21,12 @@ Finance lies outside the main list's scope, the natural sciences and mathematics
 - **AQuA**: [Recursively Self-Improving Quantitative Trading Research Agents](https://arxiv.org/abs/2608.12841)<br>
   Two research loops, for factors and for model configuration, log every experiment to a memory that guides later proposals; on US equities the held-out 2021–2025 long-short Sharpe ratio reaches up to 2.50 after costs, with no memory-off ablation.<br>
   <sub>2026-08 · arXiv · Order 1 (agent) · Improves: Memory · Loop: partial · Finance · Evidence ○</sub>
-- **AgonAlpha**: [Autonomous Alpha Discovery via Prompt Economy and Scalable Agentic Search](https://arxiv.org/abs/2608.11250)<br>
+- **AgonAlpha**: [Autonomous Alpha Discovery via Prompt Economy and Scalable Agentic Search](https://arxiv.org/abs/2608.11250) · [code](https://github.com/AutoResearch-Factory/AgonAlpha)<br>
   Applies the Agon research system to alpha search on the WorldQuant BRAIN platform, with an adversarial reviewer that can veto; across 5 users and 6 model backends the best alpha reaches a Sharpe ratio of 3.48, all within the platform's in-sample window.<br>
   <sub>2026-08 · arXiv · Order 0 (artifact) · Improves: Artifact · Loop: closed · Finance · Evidence ○</sub>
 - **X-Alpha**: [An AI Quant Researcher with Memory-Driven Self-Evolution](https://arxiv.org/abs/2607.08332)<br>
   A quant research agent keeps a memory of past cycles that steers later ones; on held-out 2022–2025 data, mean RankIC rises from the first to the last generation by 46% to 295% across six market and horizon settings.<br>
-  <sub>2026-07 · arXiv · Order 1 (agent) · Improves: Memory, Artifact · Loop: closed · Finance · Evidence ●</sub>
+  <sub>2026-07 · arXiv · Order 1 (agent) · Improves: Memory, Artifact · Loop: closed · Finance · Evidence ● (Fig. 3)</sub>
 - **Koijen & Levy 2026**: [Assessing the Benefits of Optimized Agentic AI Systems for Asset Pricing](https://www.nber.org/papers/w35431) · [project](https://explainingmarkets.ai)<br>
   Optimizes the prompts and context of LLM agents (GEPA and ACE) to explain earnings-announcement returns from call transcripts; out-of-sample R² for Q4 2025 rises to nearly 20%, against about 8% in prior work, over a single quarter.<br>
   <sub>2026-06 · NBER Working Paper · Order 1 (agent) · Improves: Prompt, Memory · Loop: closed · Finance · Evidence ○</sub>
@@ -48,7 +48,7 @@ Finance lies outside the main list's scope, the natural sciences and mathematics
 - **FactorMiner**: [A Self-Evolving Agent with Skills and Experience Memory for Financial Alpha Discovery](https://arxiv.org/abs/2602.14670)<br>
   Mines alpha factors with reusable skills and an experience memory of what passed and failed; its out-of-sample 2025 factor library on CSI 500 ten-minute bars reaches IC 8.25%, against 6.04% for genetic programming.<br>
   <sub>2026-02 · KDD 2026 · Order 1 (agent) · Improves: Memory, Skills · Loop: closed · Finance · Evidence ○</sub>
-- **CogAlpha**: [Cognitive Alpha Mining via LLM-Driven Code-Based Evolution](https://arxiv.org/abs/2511.18850)<br>
+- **CogAlpha**: [Cognitive Alpha Mining via LLM-Driven Code-Based Evolution](https://arxiv.org/abs/2511.18850) · [code](https://github.com/OpenFinMind/CogAlpha_Prompt)<br>
   Evolves alpha factors as code over 24 generations of LLM mutation, with a unit test against look-ahead leakage; on CSI 300 test data (2021–2024) IC reaches 0.059 against 0.036 for the Alpha158 library.<br>
   <sub>2025-11 · ACL 2026 · Order 0 (artifact) · Improves: Artifact · Loop: closed · Finance · Evidence ○</sub>
 - **Trading-R1**: [Financial Trading with LLM Reasoning via Reinforcement Learning](https://arxiv.org/abs/2509.11420) · [code](https://github.com/TauricResearch/Trading-R1)<br>

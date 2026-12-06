@@ -18,7 +18,7 @@
 
 ## 失效模式与安全
 
-- **Gunsilius et al. 2026**: [Inference after coding agents](https://arxiv.org/abs/2611.23174)<br>
+- **Gunsilius et al. 2026**: [Inference after coding agents](https://arxiv.org/abs/2611.23174) · [代码](https://github.com/Davidvandijcke/inference_after_coding_agents_replication)<br>
   在真实效应为零的模拟数据上，四个前沿编码 agent 在 54–98% 的运行中报告了显著的 p 值；在子样本上重放 agent 以校正其搜索过程后，错误拒绝率回到约 5%。<br>
   <sub>2026-11 · arXiv</sub>
 - **APE 2026**: [Evaluating the first 1,000 APE papers](https://ape.socialcatalystlab.org/research-notes/evaluating-the-first-1000-ape-papers.pdf) · [代码](https://github.com/SocialCatalystLab/ape-papers)<br>
