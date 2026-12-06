@@ -650,6 +650,89 @@ def item_line(head, total, years):
     return "- %s · %s<br>\n  <sub>%s</sub>" % (head, total, years)
 
 
+# --------------------------------------------------------------------------- topics
+# topics/ regroups the list by domain, one page per domain in English and Chinese.
+
+TOPICS = ROOT / "topics"
+TOPIC_PAGES = [  # slug, domain value, English title, Chinese title
+    ("math", "Math", "Mathematics", "数学"),
+    ("cs-ml", "CS/ML", "Computer science and machine learning", "计算机科学与机器学习"),
+    ("physics", "Physics", "Physics", "物理"),
+    ("chemistry", "Chem", "Chemistry", "化学"),
+    ("biology", "Bio", "Biology", "生物"),
+    ("materials", "Materials", "Materials", "材料"),
+    ("medicine", "Medicine", "Medicine", "医学"),
+    ("earth", "Earth", "Earth sciences", "地球科学"),
+]
+TOPIC_OF = {d: (slug, en, zh) for slug, d, en, zh in TOPIC_PAGES}
+SECTION_TITLE = {
+    "l1": ("L1: Formally verified loops", "L1：形式化验证循环"),
+    "l2": ("L2: Executable and simulated loops", "L2：可执行与仿真循环"),
+    "l3": ("L3: Laboratory loops", "L3：实验室循环"),
+    "l4": ("L4: Judgment-driven research agents", "L4：以判断驱动的科研智能体"),
+    "meta": ("Meta-level: improving the research agent", "元层面：改进科研智能体本身"),
+    "benchmarks": ("Benchmarks", "基准"),
+    "risks": ("Failure modes and safety", "失效模式与安全"),
+    "theory": ("Theory, forecasts and measurement", "理论、预测与测量"),
+    "surveys": ("Surveys and position papers", "综述与立场论文"),
+    "precursors": ("Precursors", "前身工作"),
+}
+TOPIC_SECTIONS = SYSTEM_SECTIONS + ["benchmarks", "risks", "theory", "surveys", "precursors"]
+TOPIC_TEXT = {
+    "en": {"all": "All topics", "main": "Main list", "other": "中文",
+           "science": "%d entries in the [main list](../README.md) are tagged %s. They are grouped here by primary verifier, landmarks first and the rest newest first. An entry tagged with several domains appears on each of their pages."},
+    "zh": {"all": "全部主题", "main": "主列表", "other": "English",
+           "science": "[主列表](../../README_zh.md)中有 %d 条标注为%s。这里按主要验证器分组，先列标志性工作，其余按时间由新到旧。标注了多个领域的条目会出现在每个对应的页面上。"},
+}
+
+
+def topic_entries(entries, domain):
+    return [e for e in entries if domain in as_list(e.get("domain"))]
+
+
+def topic_page(entries, slug, domain, lang):
+    """One domain's page: English at topics/<slug>.md, Chinese at topics/zh/<slug>.md."""
+    t, (_, en, zh) = TOPIC_TEXT[lang], TOPIC_OF[domain]
+    title = en if lang == "en" else zh
+    if lang == "en":
+        nav = "[All topics](README.md) · [Main list](../README.md) · [中文](zh/%s.md)" % slug
+    else:
+        nav = "[全部主题](README.md) · [主列表](../../README_zh.md) · [English](../%s.md)" % slug
+    intro = t["science"] % (len(entries), title)
+    lines = ["# %s" % title, "", nav, "", intro, ""]
+    for sec in TOPIC_SECTIONS:
+        es = by_date([e for e in entries if e["section"] == sec])
+        if es:
+            es = [e for e in es if e.get("landmark")] + [e for e in es if not e.get("landmark")]
+            lines += ["## %s" % SECTION_TITLE[sec][0 if lang == "en" else 1], ""]
+            lines += [render_entry(sec, e, lang) for e in es] + [""]
+    return "\n".join(lines)
+
+
+def render_topics(entries):
+    """Returns {path: content} for every file under topics/."""
+    out, rows = {}, {"en": [], "zh": []}
+    for slug, domain, en, zh in TOPIC_PAGES:
+        es = topic_entries(entries, domain)
+        if not es:
+            continue
+        out[TOPICS / ("%s.md" % slug)] = topic_page(es, slug, domain, "en")
+        out[TOPICS / "zh" / ("%s.md" % slug)] = topic_page(es, slug, domain, "zh")
+        rows["en"].append("- [%s](%s.md) · %d entries" % (en, slug, len(es)))
+        rows["zh"].append("- [%s](%s.md) · %d 条" % (zh, slug, len(es)))
+    foot = "<sub>%s [`data/papers.yaml`](%sdata/papers.yaml) %s `scripts/build.py`%s</sub>"
+    out[TOPICS / "README.md"] = "\n".join([
+        "# Topics", "", "[Main list](../README.md) · [中文](zh/README.md) · [Papers by venue](../papers/README.md)", "",
+        "The main list is organized by what verifies each round. These pages regroup its entries by domain, so that a reader "
+        "from one field can find the systems that work on its problems.", "",
+    ] + rows["en"] + ["", foot % ("Generated from", "../", "by", "; please edit the data file rather than these pages."), ""])
+    out[TOPICS / "zh" / "README.md"] = "\n".join([
+        "# 按领域浏览", "", "[主列表](../../README_zh.md) · [English](../README.md) · [按会议与期刊浏览论文](../../papers/README.md)", "",
+        "主列表按每一轮由什么验证来组织，这里按领域重新归类，方便各领域的读者找到与本领域问题相关的系统。", "",
+    ] + rows["zh"] + ["", foot % ("由", "../../", "经", " 生成，请修改数据文件，不要直接编辑这些页面。"), ""])
+    return out
+
+
 # --------------------------------------------------------------------------- figures
 #
 # The figures are printed plates: a hairline frame, a Didone serif
@@ -1166,6 +1249,7 @@ def main():
         doc = replace_block(doc, "example", render_example(entries, lang), path)
         outputs[path] = doc
     outputs.update(render_papers(entries))
+    outputs.update(render_topics(entries))
     suffix = {"en": "", "zh": "-zh"}
     for lang in ["en", "zh"]:
         for mode in ["light", "dark"]:
@@ -1174,7 +1258,7 @@ def main():
             outputs[ASSETS / ("masthead%s-%s.svg" % (suffix[lang], mode))] = render_masthead(lang, mode)
 
     stale = [p for p, c in outputs.items() if not p.exists() or p.read_text(encoding="utf-8") != c]
-    extra = [p for p in PAPERS.rglob("*.md") if p not in outputs] if PAPERS.exists() else []
+    extra = [p for d in (PAPERS, TOPICS) if d.exists() for p in d.rglob("*.md") if p not in outputs]
     if args.check:
         if extra:
             fail("no longer generated: %s (run `python scripts/build.py`)"

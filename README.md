@@ -9,7 +9,7 @@
 [![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re) [![Entries](https://img.shields.io/badge/entries-512-2A4A6D?style=flat-square&labelColor=5E574D)](#contents) [![License: CC0](https://img.shields.io/badge/license-CC0-958C7E?style=flat-square&labelColor=5E574D)](LICENSE) [![Last commit](https://img.shields.io/github/last-commit/TaoJinkai/Awesome-RSI4Science?style=flat-square&labelColor=5E574D&color=958C7E)](https://github.com/TaoJinkai/Awesome-RSI4Science/commits/main)
 <!-- END:badge -->
 
-[News](#news) · [Perspective](#perspective) · [Landscape](#landscape) · [Roadmap](roadmap/README.md) · [Papers by venue](papers/README.md) · [Contributing](#contributing)
+[News](#news) · [Perspective](#perspective) · [Landscape](#landscape) · [Roadmap](roadmap/README.md) · [Papers by venue](papers/README.md) · [Topics](topics/README.md) · [Contributing](#contributing)
 
 **English** · [中文](README_zh.md)
 
@@ -20,7 +20,7 @@ This list collects work on AI systems that become better at scientific tasks thr
 ## Contents
 
 - **Overview**: [News](#news) · [Perspective](#perspective) · [Landscape](#landscape) · [Suggested reading](#suggested-reading) · [Scope and annotation](#scope-and-annotation)
-- **Guides**: [Roadmap](roadmap/README.md), a reading path in ten stages · [Papers by venue](papers/README.md), every paper filed by conference, journal or year
+- **Guides**: [Roadmap](roadmap/README.md), a reading path in ten stages · [Papers by venue](papers/README.md), every paper filed by conference, journal or year · [Topics](topics/README.md), the list regrouped by domain
 - **The list**
   - [L1: Formally verified loops](#l1-formally-verified-loops)
   - [L2: Executable and simulated loops](#l2-executable-and-simulated-loops)

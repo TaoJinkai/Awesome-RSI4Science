@@ -8,7 +8,7 @@ Contributions of three kinds are welcome.
 
 ## Editing the list
 
-All paper lists, counts and figures are generated from one file: [`data/papers.yaml`](data/papers.yaml). This includes the lists in both READMEs and the pages under [`papers/`](papers/README.md), which file every paper by conference, journal or year. The section on organizations and programs is generated in the same way from [`data/orgs.yaml`](data/orgs.yaml), where each entry needs a summary in English and Chinese drawn from the organization's own publications. Please don't edit generated text by hand; the build overwrites it.
+All paper lists, counts and figures are generated from one file: [`data/papers.yaml`](data/papers.yaml). This includes the lists in both READMEs, the pages under [`papers/`](papers/README.md), which file every paper by conference, journal or year, and the pages under [`topics/`](topics/README.md), which regroup the list by domain. The section on organizations and programs is generated in the same way from [`data/orgs.yaml`](data/orgs.yaml), where each entry needs a summary in English and Chinese drawn from the organization's own publications. Please don't edit generated text by hand; the build overwrites it.
 
 ```bash
 pip install -r requirements.txt   # PyYAML; HarfBuzz and fontTools set the type in the figures

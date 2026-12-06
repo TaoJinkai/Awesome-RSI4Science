@@ -9,7 +9,7 @@
 [![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re) [![Entries](https://img.shields.io/badge/%E6%9D%A1%E7%9B%AE-512-2A4A6D?style=flat-square&labelColor=5E574D)](#目录) [![License: CC0](https://img.shields.io/badge/license-CC0-958C7E?style=flat-square&labelColor=5E574D)](LICENSE) [![Last commit](https://img.shields.io/github/last-commit/TaoJinkai/Awesome-RSI4Science?style=flat-square&labelColor=5E574D&color=958C7E)](https://github.com/TaoJinkai/Awesome-RSI4Science/commits/main)
 <!-- END:badge -->
 
-[动态](#动态) · [观点](#观点) · [全景](#全景) · [路线图](roadmap/zh/README.md) · [按会议与期刊浏览论文](papers/README.md) · [参与贡献](#参与贡献)
+[动态](#动态) · [观点](#观点) · [全景](#全景) · [路线图](roadmap/zh/README.md) · [按会议与期刊浏览论文](papers/README.md) · [按领域浏览](topics/zh/README.md) · [参与贡献](#参与贡献)
 
 [English](README.md) · **中文**
 
@@ -20,7 +20,7 @@
 ## 目录
 
 - **概览**：[动态](#动态) · [观点](#观点) · [全景](#全景) · [推荐阅读](#推荐阅读) · [收录范围与标注](#收录范围与标注)
-- **导读**：[路线图](roadmap/zh/README.md)，分十站的阅读路线 · [按会议与期刊浏览论文](papers/README.md)，按会议、期刊或年份归档的全部论文
+- **导读**：[路线图](roadmap/zh/README.md)，分十站的阅读路线 · [按会议与期刊浏览论文](papers/README.md)，按会议、期刊或年份归档的全部论文 · [按领域浏览](topics/zh/README.md)，按领域重新归类的列表
 - **论文列表**
   - [L1：形式化验证循环](#l1形式化验证循环)
   - [L2：可执行与仿真循环](#l2可执行与仿真循环)
