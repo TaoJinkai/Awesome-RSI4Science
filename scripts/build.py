@@ -484,7 +484,7 @@ JOURNALS = [
     ("nature-portfolio", "Nature Portfolio journals", r"^(Nature [A-Z]|npj )"), ("tmlr", "TMLR", r"^TMLR\b"),
     ("other-journals", "Other journals", r"."),
 ]
-PREPRINT = r"^(arXiv|bioRxiv|medRxiv|ChemRxiv|Preprints\.org)"
+PREPRINT = r"^(arXiv|bioRxiv|medRxiv|ChemRxiv|Preprints\.org|Research Square)"
 REPORT = r"GitHub|[Rr]eport|framework|primer|blog"
 SECTION_LINK = {
     "surveys": ("Surveys", "surveys-and-position-papers"), "l1": ("L1 Proof", "l1-formally-verified-loops"),

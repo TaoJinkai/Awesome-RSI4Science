@@ -2,7 +2,7 @@
 
 [All venues](README.md) · [Main list](../README.md)
 
-19 papers that are reports, software or blog posts rather than papers. Newest first.
+18 papers that are reports, software or blog posts rather than papers. Newest first.
 
 - **UK AISI**: [Technical primer: how AI is being used to build AI](https://www.aisi.gov.uk/blog/technical-primer-how-ai-is-being-used-to-build-ai)<br>
   <sub>2026-11 · UK AISI technical primer (blog) · listed under [Failure modes](../README.md#failure-modes-and-safety)</sub>
@@ -16,8 +16,6 @@
   <sub>2026-10 · Google DeepMind report 2026 · listed under [Theory and forecasts](../README.md#theory-forecasts-and-measurement)</sub>
 - **Anthropic Institute 2026b**: [Illuminating the frontier: measuring the pace of AI development](https://www.anthropic.com/institute/measuring-pace-of-ai-development)<br>
   <sub>2026-09 · Anthropic Institute report 2026 · listed under [Theory and forecasts](../README.md#theory-forecasts-and-measurement)</sub>
-- [What's Missing in Autonomous Research? A Systematization of Systems, Benchmarks, and Verification](https://www.researchgate.net/publication/406952713_What%27s_Missing_in_Autonomous_Research_A_Systematization_of_SystemsBenchmarks_and_Verification) · [project](https://haizhaoyang.github.io/research/autoresearch-survey.html)<br>
-  <sub>2026-06 · Technical report (ResearchGate) · listed under [Surveys](../README.md#surveys-and-position-papers)</sub>
 - **Anthropic Institute 2026a**: [When AI builds itself](https://www.anthropic.com/institute/recursive-self-improvement)<br>
   <sub>2026-06 · Anthropic Institute report 2026 · listed under [Theory and forecasts](../README.md#theory-forecasts-and-measurement)</sub>
 - **Google DeepMind FSF v3.1**: [Frontier Safety Framework, Version 3.1](https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/strengthening-our-frontier-safety-framework/frontier-safety-framework_3-1.pdf)<br>

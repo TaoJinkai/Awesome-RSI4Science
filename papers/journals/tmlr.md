@@ -2,7 +2,7 @@
 
 [All venues](../README.md) · [Main list](../../README.md)
 
-6 papers in this list appeared in TMLR, 2024 to 2026. Newest first.
+7 papers in this list appeared in TMLR, 2024 to 2026. Newest first.
 
 ## 2026
 
@@ -14,6 +14,11 @@
   <sub>listed under [Precursors](../../README.md#precursors)</sub>
 - ★ [A Survey of Self-Evolving Agents: What, When, How, and Where to Evolve on the Path to Artificial Super Intelligence](https://arxiv.org/abs/2507.21046) · [code](https://github.com/CharlesQ9/Self-Evolving-Agents)<br>
   <sub>listed under [Surveys](../../README.md#surveys-and-position-papers)</sub>
+
+## 2025
+
+- **CodePDE**: [An Inference Framework for LLM-driven PDE Solver Generation](https://arxiv.org/abs/2505.08783) · [code](https://github.com/LithiumDA/CodePDE)<br>
+  <sub>listed under [L2 Execution](../../README.md#l2-executable-and-simulated-loops)</sub>
 
 ## 2024
 

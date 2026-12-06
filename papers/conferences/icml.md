@@ -2,7 +2,7 @@
 
 [All venues](../README.md) · [Main list](../../README.md)
 
-36 papers in this list appeared at ICML, 2020 to 2026. Newest first; workshop papers and other tracks are marked under the title.
+40 papers in this list appeared at ICML, 2020 to 2026. Newest first; workshop papers and other tracks are marked under the title.
 
 ## 2026
 
@@ -16,6 +16,14 @@
   <sub>Workshop (AI for Science) · listed under [Surveys](../../README.md#surveys-and-position-papers)</sub>
 - **HASTE**: [Why Solve It Twice? Hierarchical Accumulation of Skills for Transfer-Efficient ML Engineering](https://arxiv.org/abs/2606.30911)<br>
   <sub>Workshop (DL4C) · listed under [L2 Execution](../../README.md#l2-executable-and-simulated-loops)</sub>
+- [Position: Correct Answer, Wrong Mechanism -- When AI Scientists Defend General Claims Their Own Data Contradicts](https://arxiv.org/abs/2606.23175)<br>
+  <sub>Workshop (AI for Science) · listed under [Surveys](../../README.md#surveys-and-position-papers)</sub>
+- **Deliberate Evolution**: [Agentic Reasoning for Sample-Efficient Symbolic Regression with LLMs](https://arxiv.org/abs/2606.04360) · [code](https://github.com/Xinyu-Pang/Deliberate-Evolution)<br>
+  <sub>listed under [L2 Execution](../../README.md#l2-executable-and-simulated-loops)</sub>
+- **Metal-Sci**: [A Scientific Compute Benchmark for Evolutionary LLM Kernel Search on Apple Silicon](https://arxiv.org/abs/2605.09708) · [code](https://github.com/vicgalle/metal-sci-kernels)<br>
+  <sub>Workshop (DL4C) · listed under [Benchmarks](../../README.md#benchmarks)</sub>
+- **IGSR**: [Influence-Guided Symbolic Regression: Scientific Discovery via LLM-Driven Equation Search with Granular Feedback](https://arxiv.org/abs/2605.29184) · [code](https://github.com/DrShushen/IGSR)<br>
+  <sub>listed under [L2 Execution](../../README.md#l2-executable-and-simulated-loops)</sub>
 - **FabScore**: [Fine-Grained Evaluation of Fabrications in Automated AI Research](https://openreview.net/forum?id=6gYWcYQcWM) · [code](https://github.com/chchenhui/fabscore)<br>
   <sub>Workshop (AI for Science, spotlight) · listed under [Failure modes](../../README.md#failure-modes-and-safety)</sub>
 - **ElementsClaw**: [Agentic Fusion of Large Atomic and Language Models to Accelerate Superconductor Discovery](https://arxiv.org/abs/2604.23758)<br>

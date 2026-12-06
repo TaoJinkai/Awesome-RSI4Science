@@ -2,7 +2,7 @@
 
 [All venues](../README.md) · [Main list](../../README.md)
 
-59 papers in this list appeared at NeurIPS, 2022 to 2026. Newest first; workshop papers and other tracks are marked under the title.
+61 papers in this list appeared at NeurIPS, 2022 to 2026. Newest first; workshop papers and other tracks are marked under the title.
 
 ## 2026
 
@@ -12,6 +12,8 @@
   <sub>Workshop (Autonomous ML Research, oral) · listed under [L2 Execution](../../README.md#l2-executable-and-simulated-loops)</sub>
 - [**Agentic Computational Algebra**](https://arxiv.org/abs/2611.16073)<br>
   <sub>Workshop (MATH-AI) · listed under [Benchmarks](../../README.md#benchmarks)</sub>
+- [Are We Measuring Scientific Intelligence? Rethinking the Evaluation of AI Scientists](https://arxiv.org/abs/2610.04915)<br>
+  <sub>Workshop (Agentic AI for Biological Discovery) · listed under [Surveys](../../README.md#surveys-and-position-papers)</sub>
 - **Xu et al. 2026**: [Viva La Vida: Verification and Accumulation Failures in Multi-Agent Proof Search](https://arxiv.org/abs/2610.04829)<br>
   <sub>Workshop (MATH-AI) · listed under [Failure modes](../../README.md#failure-modes-and-safety)</sub>
 - **VerifierContractBench**: [Auditing Safety Regressions in Meta-Agent-Optimized Verifiers](https://openreview.net/forum?id=WuZnubsLcv)<br>
@@ -62,6 +64,8 @@
   <sub>Position track · listed under [Surveys](../../README.md#surveys-and-position-papers)</sub>
 - **Du et al. 2026**: [Trees and Graphs with Non Log-concave Dominating Set Sequence via AI Tools](https://arxiv.org/abs/2605.02193) · [code](https://github.com/sheilman77/dominating_sets_PatternBoost)<br>
   <sub>Workshop (MATH-AI) · listed under [L2 Execution](../../README.md#l2-executable-and-simulated-loops)</sub>
+- **DiscoverPhysics**: [Benchmarking LLMs for Out-of-the-Box Scientific Thinking](https://arxiv.org/abs/2605.26087) · [code](https://github.com/SampsonML/DiscoverPhysics)<br>
+  <sub>listed under [Benchmarks](../../README.md#benchmarks)</sub>
 - [Agentic AI Scientists Are Not Built For Autonomous Scientific Discovery](https://arxiv.org/abs/2605.08956)<br>
   <sub>Position track · listed under [Surveys](../../README.md#surveys-and-position-papers)</sub>
 - **AutoTTS**: [LLMs Improving LLMs: Agentic Discovery for Test-Time Scaling](https://arxiv.org/abs/2605.08083) · [code](https://github.com/zhengkid/AutoTTS)<br>

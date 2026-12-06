@@ -2,7 +2,7 @@
 
 [All venues](../README.md) · [Main list](../../README.md)
 
-11 papers in this list appeared in PNAS, 2007 to 2026. Newest first.
+12 papers in this list appeared in PNAS, 2007 to 2026. Newest first.
 
 ## 2026
 
@@ -21,6 +21,8 @@
 
 ## 2025
 
+- **SR-LLM**: [An incremental symbolic regression framework driven by LLM-based retrieval-augmented generation](https://doi.org/10.1073/pnas.2516995122) · [code](https://github.com/ThuOneLab/SR-LLM)<br>
+  <sub>listed under [L2 Execution](../../README.md#l2-executable-and-simulated-loops)</sub>
 - ★ [Automating the Practice of Science: Opportunities, Challenges, and Implications](https://arxiv.org/abs/2409.05890)<br>
   <sub>listed under [Surveys](../../README.md#surveys-and-position-papers)</sub>
 

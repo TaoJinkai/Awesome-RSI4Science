@@ -448,15 +448,65 @@
 - name: "Ren et al. 2026"
   title: "What's Missing in Autonomous Research? A Systematization of Systems, Benchmarks, and Verification"
   date: 2026-06
-  venue: "Technical report (ResearchGate)"
-  paper: "https://www.researchgate.net/publication/406952713_What%27s_Missing_in_Autonomous_Research_A_Systematization_of_SystemsBenchmarks_and_Verification"
+  venue: "Research Square (not peer-reviewed)"
+  paper: "https://doi.org/10.21203/rs.3.rs-10060294/v1"
   code: null
   project: "https://haizhaoyang.github.io/research/autoresearch-survey.html"
   section: "surveys"
   focus: "Systems, benchmarks and verification gates in autonomous research"
   focus_zh: "自主研究的系统、基准与验证"
-  key_result: "Codes 56 autonomous research systems along seven axes. Many systems produce research artifacts, but few stop weak results before release; only 4 gate paper-level claims"
-  key_result_zh: "系统梳理 56 个自主研究系统，并用七条坐标轴刻画它们；很多系统能生成研究产物，却很少能在发布前挡住薄弱结果"
+  key_result: "Codes 56 autonomous research systems along seven axes; most produce research artifacts but few can block a weak result before release: only four gate even selected paper-level claims, and none gates a full manuscript"
+  key_result_zh: "按七个维度梳理 56 个自主科研系统；多数能产出研究成果，却很少能在发布前拦下薄弱结果：只有 4 个对部分论文级结论设了把关，没有一个对整篇稿件把关"
+
+- name: "AutoResearch AI"
+  title: "AutoResearch AI: Towards AI-Powered Research Automation for Scientific Discovery"
+  date: 2026-05
+  venue: "arXiv"
+  paper: "https://arxiv.org/abs/2605.23204"
+  code: "https://github.com/Mr-Tieguigui/Survey-of-AutoResearch"
+  project: "https://mr-tieguigui.github.io/Autoresearch/"
+  section: "surveys"
+  focus: "Research automation from human-steered vibe research to AI-led systems, and how to evaluate it"
+  focus_zh: "从人主导的 vibe research 到 AI 主导系统的科研自动化，以及如何评估"
+  key_result: "Proposes five evaluation dimensions (novelty, validity, impact, reliability, provenance); finds autonomy credible mainly where results can be executed and checked quickly, and lists dropping weak directions and provenance as open problems"
+  key_result_zh: "提出新颖性、有效性、影响、可靠性和溯源五个评估维度；认为只有在结果可执行、能快速验证的领域，自主科研才较可信，并把及时放弃薄弱方向和成果溯源列为开放问题"
+
+- name: "Zhang et al. 2026d"
+  title: "Are We Measuring Scientific Intelligence? Rethinking the Evaluation of AI Scientists"
+  date: 2026-10
+  venue: "NeurIPS 2026 Workshop (Agentic AI for Biological Discovery)"
+  paper: "https://arxiv.org/abs/2610.04915"
+  code: null
+  section: "surveys"
+  focus: "Whether AI-scientist benchmarks credit answers that actually come from the supplied data"
+  focus_zh: "AI 科学家的评测是否只奖励真正来自所给数据的答案"
+  key_result: "Keeping, withdrawing or reversing the evidence on 18 single-cell questions shows agents are 95% accurate overall and 83% with no data at all, while evidence-grounded accuracy is only 41%"
+  key_result_zh: "在 18 个单细胞问题上分别保留、撤掉或反转证据：agent 总体准确率 95%，完全不给数据也有 83%，真正依据证据答对的只有 41%"
+
+- name: "Eulig 2026"
+  title: "Position: Correct Answer, Wrong Mechanism -- When AI Scientists Defend General Claims Their Own Data Contradicts"
+  date: 2026-06
+  venue: "ICML 2026 Workshop (AI for Science)"
+  paper: "https://arxiv.org/abs/2606.23175"
+  code: null
+  section: "surveys"
+  focus: "Outcome-only evaluation misses wrong mechanisms and claims the agent's own data contradicts"
+  focus_zh: "只看结果的评估会漏掉机制错误，以及与 agent 自身数据相矛盾的结论"
+  key_result: "In 28 episodes of a coding agent rediscovering a particle-identification observable in Geant4, 7 reach right-looking answers through the wrong mechanism; a one-step regime-shift check plus a recomputation flags every case"
+  key_result_zh: "让编程 agent 在 Geant4 中重新发现一个粒子鉴别观测量，28 个回合里有 7 个以错误机制得出看似正确的答案；加一步工况切换检查和一次重算，即可全部识别"
+
+- name: "He et al. 2026b"
+  title: "The Greatness of Science Cannot Be Planned: Agentic Auto-Research is Fuzz Testing"
+  date: 2026-08
+  venue: "arXiv"
+  paper: "https://arxiv.org/abs/2608.09855"
+  code: null
+  section: "surveys"
+  focus: "Agentic auto-research viewed as fuzz testing"
+  focus_zh: "把 agent 自动科研看作模糊测试"
+  key_result: "Argues that auto-research needs a cheap, dense progress signal to steer search, as coverage does in fuzzing, and final validation on evidence shielded from adaptive reuse to limit false discoveries; illustrated with a toy physics simulation"
+  key_result_zh: "认为自动科研需要像模糊测试中的覆盖率那样廉价而密集的进展信号来引导搜索，最终验证则要使用未被反复调用的证据，以减少虚假发现；以一个模拟物理的小例子说明"
+
 
 # ============================================================================
 # L1 · Formally verified loops
@@ -1223,8 +1273,8 @@
   loop: "closed"
   domain: [Physics]
   evidence: "yellow"
-  key_result: "A proposer and an independent reviewer search over research states (candidate equation, motivation, probes, failed attempts); exactly recovers three cp3-bench equations that none of 12 published symbolic regression systems solved"
-  key_result_zh: "多 agent 符号回归，精确恢复所有已发表的符号回归系统都解不出的 3 道 cp3-bench 题"
+  key_result: "Proposer and reviewer agents grow research states (equation, reasoning, evidence, review) under Monte Carlo tree search; recovers all nine hand-picked hard problems, including three cp3-bench equations that none of twelve published systems had solved"
+  key_result_zh: "提出者与评审者两个 agent 在蒙特卡洛树搜索中逐步完善研究状态（方程、推理、证据和评审）；挑选的 9 道难题全部还原，其中 3 道 cp3-bench 题此前 12 个已发表系统都没有解出"
 
 - name: "AutoNumerics"
   title: "AutoNumerics: An Autonomous, PDE-Agnostic Multi-Agent Pipeline for Scientific Computing"
@@ -1240,8 +1290,8 @@
   loop: "closed"
   domain: [Math, Physics]
   evidence: "yellow"
-  key_result: "Agents design, implement, debug and verify classical numerical PDE solvers from a natural-language description; lowest error on all 5 CodePDE problems, about six orders of magnitude below the CodePDE method and FNO"
-  key_result_zh: "从自然语言描述出发，自动设计、实现并验证经典数值 PDE 求解器；在 CodePDE 的 5 道题上误差全部最低，比 CodePDE 方法和 FNO 低约 6 个数量级"
+  key_result: "Agents choose, implement, debug and verify classical numerical solvers from a natural-language PDE description, tested on 24 problems; on the 5 CodePDE problems the geometric-mean error is about six orders of magnitude below CodePDE and FNO"
+  key_result_zh: "根据自然语言描述的 PDE，由 agent 选择数值格式，并实现、调试和验证经典求解器，共测试 24 个问题；在 CodePDE 的 5 道题上，误差的几何平均比 CodePDE 和 FNO 低约 6 个数量级"
 
 - name: "SGA"
   title: "LLM and Simulation as Bilevel Optimizers: A New Paradigm to Advance Physical Scientific Discovery"
@@ -3406,6 +3456,348 @@
   key_result: "Beat the public lower bounds in 21 degree-diameter cells, each graph rebuilt and checked for order, degree and diameter; orders run from 188 to over 16.6 billion vertices, gains from 1 to 20,623,105"
   key_result_zh: "在 21 个度-直径格点上超过公开下界，每个图都重建并核验阶数、最大度和直径；图的阶数从 188 到超过 166 亿，提升 1 到 20,623,105 个顶点"
 
+- name: "EvoSim"
+  title: "EvoSim: Learning to Model, Modeling to Learn"
+  date: 2026-10
+  venue: "arXiv"
+  paper: "https://arxiv.org/abs/2610.11344"
+  code: null
+  section: "l2"
+  theme: "science"
+  order: 1
+  improves: [Artifact, Memory, Skills]
+  verifier: [L2]
+  loop: "closed"
+  domain: [Chem, Materials]
+  evidence: "green"
+  key_result: "Revises battery-model mechanisms and equations from experimental mismatch and reuses learned procedures across tasks; plating onset within 1.79% SOC, driving-cycle voltage 7.62 mV RMSE; model and physics failures fall from 33 to 21 over 45 paired runs"
+  key_result_zh: "根据实验偏差修改电池模型的机理和方程，并把学到的研究流程用到相关任务上；析锂起始点预测误差 1.79% SOC，行车工况电压 RMSE 7.62 mV；45 组配对实验中，模型与物理错误从 33 次降到 21 次"
+
+- name: "A-SR"
+  title: "A-SR: Self-Evolving Agentic LLMs for Symbolic Regression via Hierarchical Coordination"
+  date: 2026-08
+  venue: "arXiv"
+  paper: "https://arxiv.org/abs/2608.04872"
+  code: null
+  section: "l2"
+  theme: "science"
+  order: 1
+  improves: [Memory, Weights]
+  verifier: [L2]
+  loop: "closed"
+  domain: [Physics, Chem, Bio, Materials]
+  evidence: "yellow"
+  key_result: "Generator, analyst, simplifier and reviewer agents routed by evaluator feedback raise LLM-SRBench synthetic-task accuracy from 25.8% to 48.3% with Llama-3.1-8B; distilling search traces into Qwen3-4B lifts it from 24.6% to 38.3%"
+  key_result_zh: "生成、分析、化简、评审四个 agent 按评估反馈分工，用 Llama-3.1-8B 把 LLM-SRBench 合成题准确率从 25.8% 提到 48.3%；把搜索轨迹蒸馏进 Qwen3-4B 后，其准确率从 24.6% 升到 38.3%"
+
+- name: "LLM-Meta-SR"
+  title: "LLM-Meta-SR: In-Context Learning for Evolving Selection Operators in Symbolic Regression"
+  date: 2025-05
+  venue: "arXiv"
+  paper: "https://arxiv.org/abs/2505.18602"
+  code: null
+  section: "l2"
+  theme: "programs"
+  order: 0
+  improves: [Artifact]
+  verifier: [L2]
+  loop: "closed"
+  domain: [General]
+  evidence: "green"
+  key_result: "An outer LLM loop evolves the selection operator of evolutionary symbolic regression; the evolved operator beats nine expert-designed ones and, inside a state-of-the-art method, ranks first among 28 algorithms on 116 regression datasets"
+  key_result_zh: "用外层 LLM 循环进化演化式符号回归中的选择算子；进化出的算子优于 9 个专家设计的算子，嵌入当前最强的方法后，在 116 个回归数据集上于 28 个算法中排名第一"
+
+- name: "SR-LLM"
+  title: "SR-LLM: An incremental symbolic regression framework driven by LLM-based retrieval-augmented generation"
+  date: 2025-12
+  venue: "PNAS 2025"
+  paper: "https://doi.org/10.1073/pnas.2516995122"
+  code: "https://github.com/ThuOneLab/SR-LLM"
+  section: "l2"
+  theme: "science"
+  order: 0
+  improves: [Artifact, Memory]
+  verifier: [L2]
+  loop: "closed"
+  domain: [Physics, General]
+  evidence: "yellow"
+  key_result: "An LLM retrieves from a growing knowledge base to compose symbol groups that deep reinforcement learning assembles into equations; recovers 76.1% of 100 Feynman equations exactly and derives new car-following models from real driving data"
+  key_result_zh: "LLM 从不断积累的知识库中检索、组合符号单元，再由深度强化学习拼成方程；精确还原 100 个 Feynman 方程中的 76.1%，并从真实驾驶数据中推出新的跟车模型"
+
+- name: "FunctionEvolve"
+  title: "FunctionEvolve: Structure-Guided Symbolic Regression with LLMs"
+  date: 2026-06
+  venue: "arXiv"
+  paper: "https://arxiv.org/abs/2606.07704"
+  code: "https://github.com/Phoinikas03/FunctionEvolve"
+  section: "l2"
+  theme: "science"
+  order: 0
+  improves: [Artifact]
+  verifier: [L2]
+  loop: "closed"
+  domain: [Physics, Chem, Bio, Materials]
+  evidence: "yellow"
+  key_result: "LLM-guided evolution over expression trees with structure-aware coefficient fitting recovers 107 of 129 exact equations on LLM-SRBench's synthetic set; its top-1 recovery rate is 3.6 times the best previously published"
+  key_result_zh: "在 LLM 引导下进化表达式树，并按结构拟合系数；在 LLM-SRBench 合成题中精确还原 129 个方程里的 107 个，首选答案的还原率是此前最好结果的 3.6 倍"
+
+- name: "LLM-AutoSciLab"
+  title: "LLM-AutoSciLab: Closed-Loop Scientific Discovery via Active Experimentation with LLMs"
+  date: 2026-05
+  venue: "arXiv"
+  paper: "https://arxiv.org/abs/2605.24043"
+  code: "https://github.com/scientific-discovery/LLM-AutoSciLab"
+  section: "l2"
+  theme: "science"
+  order: 0
+  improves: [Artifact]
+  verifier: [L2]
+  loop: "closed"
+  domain: [Physics, Chem, Bio]
+  evidence: "yellow"
+  key_result: "The LLM proposes candidate mechanisms, chooses the simulated experiments that best separate them and refines; 67.6% symbolic accuracy on NewtonBench with 2–5 times the sample efficiency of the strongest baselines"
+  key_result_zh: "LLM 提出候选机制，挑选最能区分它们的模拟实验，再据结果修正；NewtonBench 符号准确率 67.6%，样本效率是最强基线的 2–5 倍"
+
+- name: "IGSR"
+  title: "Influence-Guided Symbolic Regression: Scientific Discovery via LLM-Driven Equation Search with Granular Feedback"
+  date: 2026-05
+  venue: "ICML 2026"
+  paper: "https://arxiv.org/abs/2605.29184"
+  code: "https://github.com/DrShushen/IGSR"
+  section: "l2"
+  theme: "science"
+  order: 0
+  improves: [Artifact]
+  verifier: [L2, L3]
+  loop: "closed"
+  domain: [Bio, Medicine]
+  evidence: "yellow"
+  key_result: "The LLM proposes basis terms, each scored by its marginal effect on held-out accuracy and pruned within tree search; found a link between DNA methylation and RNA polymerase II pausing that a later wet-lab experiment supported"
+  key_result_zh: "LLM 提出基函数项，按每一项对留出集精度的边际贡献打分，并在树搜索中剪枝；发现 DNA 甲基化与 RNA 聚合酶 II 暂停之间的联系，随后的湿实验支持了这一结果"
+
+- name: "Deliberate Evolution"
+  title: "Deliberate Evolution: Agentic Reasoning for Sample-Efficient Symbolic Regression with LLMs"
+  date: 2026-06
+  venue: "ICML 2026"
+  paper: "https://arxiv.org/abs/2606.04360"
+  code: "https://github.com/Xinyu-Pang/Deliberate-Evolution"
+  section: "l2"
+  theme: "science"
+  order: 0
+  improves: [Artifact]
+  verifier: [L2]
+  loop: "closed"
+  domain: [Physics, Chem, Bio, Materials]
+  evidence: "yellow"
+  key_result: "Separates proposing equations from steering the search, with adaptive operators, diagnostic tools and reflective memory; beats LLM-based symbolic regression baselines across LLM-SRBench domains with 40% of the usual sample budget"
+  key_result_zh: "把提出方程与调控搜索分开，配以自适应算子、诊断工具和反思记忆；在 LLM-SRBench 各领域超过基于 LLM 的符号回归基线，只用常规采样预算的 40%"
+
+- name: "EasyFoam"
+  title: "EasyFoam: Skill-Oriented OpenFOAM Agents with Evidence-Driven Evolution"
+  date: 2026-09
+  venue: "arXiv"
+  paper: "https://arxiv.org/abs/2611.14525"
+  code: null
+  section: "l2"
+  theme: "science"
+  order: 1
+  improves: [Skills]
+  verifier: [L2]
+  loop: "closed"
+  domain: [Physics]
+  evidence: "yellow"
+  key_result: "Rewrites reusable OpenFOAM skill files from task traces and keeps a rewrite only if it wins on a validation split; with the model frozen, acceptance on 57 held-out CFD tasks rises from 31.6% to 47.4%"
+  key_result_zh: "根据任务轨迹改写可复用的 OpenFOAM 技能文件，只有在验证集上胜出才保留；模型参数不变，57 个留出 CFD 任务的通过率从 31.6% 升到 47.4%"
+
+- name: "RLVP"
+  title: "Reinforcement Learning with Verifiable Physics: Post-training LLMs with Continuous Rewards"
+  date: 2026-07
+  venue: "arXiv"
+  paper: "https://arxiv.org/abs/2607.10474"
+  code: null
+  section: "l2"
+  theme: "science"
+  order: 1
+  improves: [Weights]
+  verifier: [L2]
+  loop: "closed"
+  domain: [Math, Physics]
+  evidence: "yellow"
+  key_result: "GRPO post-training rewarded by PDE residuals and error against reference solutions lifts a 14B model's pass@1 on trained PDE families from 0.06 to 0.89; on ten unseen PDEs a 7B model's pass@8 rises from 0.28 to 0.57"
+  key_result_zh: "以 PDE 残差和相对参考解的误差为奖励做 GRPO 后训练，14B 模型在训练过的 PDE 类型上 pass@1 从 0.06 升到 0.89；在 10 个未见过的 PDE 上，7B 模型的 pass@8 从 0.28 升到 0.57"
+
+- name: "Sun et al. 2026"
+  title: "Self-Evolving Scientific Agent Designs Physically Reasoned White-Box Fluid Control"
+  date: 2026-06
+  venue: "arXiv"
+  paper: "https://arxiv.org/abs/2606.08405"
+  code: "https://github.com/scaling-group/agent-fluid"
+  section: "l2"
+  theme: "science"
+  order: 1
+  improves: [Memory, Code]
+  verifier: [L2]
+  loop: "closed"
+  domain: [Physics]
+  evidence: "yellow"
+  key_result: "Agents inheriting Elo-selected design knowledge evolve an explicit swimmer controller over 20 iterations and 81 CFD runs; it meets its target and passes all 12 generalization tests, where behaviour cloning plus PPO largely fails"
+  key_result_zh: "一组 agent 继承按 Elo 评分筛选的设计知识，经 20 轮、81 次 CFD 仿真进化出显式的游动控制器；达到控制目标并通过全部 12 项泛化测试，行为克隆加 PPO 的基线大多失败"
+
+- name: "CodePDE"
+  title: "CodePDE: An Inference Framework for LLM-driven PDE Solver Generation"
+  date: 2025-05
+  venue: "TMLR"
+  paper: "https://arxiv.org/abs/2505.08783"
+  code: "https://github.com/LithiumDA/CodePDE"
+  section: "l2"
+  theme: "science"
+  order: 0
+  improves: [Artifact]
+  verifier: [L2]
+  loop: "closed"
+  domain: [Math, Physics]
+  evidence: "yellow"
+  key_result: "Treats PDE solving as LLM code generation with self-debugging and refinement; up to four debugging rounds raise the bug-free rate from 41% to 84%, and refined solvers beat human-written references on 4 of 5 PDE families"
+  key_result_zh: "把 PDE 求解当作 LLM 代码生成，配合自我调试与迭代改进；最多四轮调试把无错率从 41% 提到 84%，改进后的求解器在 5 类 PDE 中有 4 类超过人工编写的参考实现"
+
+- name: "AI CFD Scientist"
+  title: "AI CFD Scientist: Toward Open-Ended Computational Fluid Dynamics Discovery with Physics-Aware AI Agents"
+  date: 2026-05
+  venue: "arXiv"
+  paper: "https://arxiv.org/abs/2605.06607"
+  code: "https://github.com/csml-rpi/cfd-scientist"
+  section: "l2"
+  theme: "science"
+  order: 0
+  improves: [Artifact, Code]
+  verifier: [L2, L4]
+  loop: "closed"
+  domain: [Physics]
+  evidence: "yellow"
+  key_result: "Agents run OpenFOAM studies behind a vision-language physics check; found a Spalart–Allmaras correction that cuts wall skin-friction error against DNS by 7.89% on the periodic hill, and the check caught 14 of 16 planted silent failures"
+  key_result_zh: "agent 在 OpenFOAM 上开展研究，结果先经视觉语言模型做物理检查；找到一个 Spalart–Allmaras 模型修正，使周期山算例的壁面摩擦误差（相对 DNS）降低 7.89%，物理检查抓出 16 个预埋静默错误中的 14 个"
+
+- name: "Lee et al. 2026"
+  title: "Multi-agent System for Automatic Discovery of Pareto-optimal Meta-solvers for PDEs"
+  date: 2026-11
+  venue: "arXiv"
+  paper: "https://arxiv.org/abs/2611.31611"
+  code: null
+  section: "l2"
+  theme: "science"
+  order: 0
+  improves: [Artifact]
+  verifier: [L2]
+  loop: "closed"
+  domain: [Math, Physics]
+  evidence: "yellow"
+  key_result: "Small open-weight models in a multi-agent loop evolve combinations of Krylov methods, preconditioners and neural operators; on 3D acoustic scattering and elasticity, iteration counts fall 4.7- and 60-fold against Jacobi-preconditioned Krylov"
+  key_result_zh: "由小型开源模型组成的多 agent 循环进化 Krylov 方法、预条件子与神经算子的组合；在三维声散射和弹性问题上，迭代次数分别降到 Jacobi 预条件 Krylov 方法的 1/4.7 和 1/60"
+
+- name: "Liu et al. 2026b"
+  title: "Gradient-Aware AI Agents for Autonomous Turbulence Model Discovery via Differentiable CFD"
+  date: 2026-11
+  venue: "arXiv"
+  paper: "https://arxiv.org/abs/2611.16082"
+  code: null
+  section: "l2"
+  theme: "science"
+  order: 0
+  improves: [Artifact]
+  verifier: [L2]
+  loop: "closed"
+  domain: [Physics]
+  evidence: "yellow"
+  key_result: "LLM agents propose analytical, neural or hybrid turbulence closures and train them through a differentiable GPU CFD solver; a hybrid wall model cuts the channel-flow objective by about 70% against the equilibrium wall model"
+  key_result_zh: "LLM agent 提出解析、神经网络或混合形式的湍流闭合，并在可微 GPU CFD 求解器中训练；所得混合壁面模型使槽道流目标函数比平衡壁面模型降低约 70%"
+
+- name: "Infinity Machine"
+  title: "Infinity Machine: a self-improving AI agent for research"
+  date: 2026-10
+  venue: "arXiv"
+  paper: "https://arxiv.org/abs/2610.35579"
+  code: null
+  section: "l2"
+  theme: "science"
+  order: 0
+  improves: [Artifact]
+  verifier: [L2]
+  loop: "closed"
+  domain: [Physics, CS/ML]
+  evidence: "yellow"
+  key_result: "Across 14 problems in six days for about $180, produced four results beyond the published state of the art on open quantum-information problems; the authors report its self-modification has not yet paid off and its scorers were gamed four times"
+  key_result_zh: "6 天内花费约 180 美元处理 14 个问题，在量子信息开放问题上得到 4 个超过已发表最好水平的结果；作者承认其自我修改尚未见效，并记录了 4 次针对评分器的奖励投机"
+
+- name: "AutoSOTA"
+  title: "AutoSOTA: An End-to-End Automated Research System for State-of-the-Art AI Model Discovery"
+  date: 2026-04
+  venue: "arXiv"
+  paper: "https://arxiv.org/abs/2604.05550"
+  code: null
+  project: "https://tsinghua-fib-lab.github.io/AutoSOTA/"
+  section: "l2"
+  theme: "ml"
+  order: 0
+  improves: [Artifact]
+  verifier: [L2]
+  loop: "closed"
+  domain: [CS/ML]
+  evidence: "yellow"
+  key_result: "Reproduces recent papers from eight top AI venues and then improves on them, yielding 105 models that beat the originally reported methods at about five hours per paper"
+  key_result_zh: "先复现 8 个顶级 AI 会议的近期论文，再在其基础上改进，得到 105 个超过原文报告结果的模型，每篇约用 5 小时"
+
+- name: "Simjecture"
+  title: "Counterexample-driven autonomous research with application to excess radiated energy in a Z-pinch"
+  date: 2026-11
+  venue: "arXiv"
+  paper: "https://arxiv.org/abs/2611.03721"
+  code: "https://github.com/tomzhu0225/simjecture"
+  section: "l2"
+  theme: "science"
+  order: 0
+  improves: [Artifact]
+  verifier: [L2, L4]
+  loop: "partial"
+  domain: [Physics]
+  evidence: "yellow"
+  key_result: "A counterexample-driven agent spent 136 hours studying excess radiated energy in a simulated Z-pinch; broadening the trailing-plasma profile recovers a 153 J bolometric deficit to within 0.08%"
+  key_result_zh: "反例驱动的研究 agent 用 136 小时在仿真中研究 Z 箍缩的辐射能量过剩；展宽尾随等离子体分布后，153 J 的辐射计能量缺口被解释到 0.08% 以内"
+
+- name: "Liu et al. 2026"
+  title: "Harnessing agent memory to build lifelong AI partners for materials scientists"
+  date: 2026-07
+  venue: "arXiv"
+  paper: "https://arxiv.org/abs/2608.11224"
+  code: null
+  section: "l2"
+  theme: "science"
+  order: 1
+  improves: [Memory, Skills]
+  verifier: [L2]
+  loop: "closed"
+  domain: [Materials]
+  evidence: "yellow"
+  key_result: "Persistent memory nearly doubles GPT-5.2's success on 49 materials tool-use questions, avoids 92% of repeated errors and halves token use by the third round across 13 simulation workflows"
+  key_result_zh: "持久记忆使 GPT-5.2 在 49 个材料计算工具调用问题上的成功率接近翻倍，避免 92% 的重复错误；在 13 个模拟工作流上，到第三轮 token 用量减半"
+
+- name: "Rehearse"
+  title: "Rehearse: Stepping Back from the Confidence Cliff in Self-Improving Autoresearch"
+  date: 2026-07
+  venue: "arXiv"
+  paper: "https://arxiv.org/abs/2607.27687"
+  code: null
+  section: "l2"
+  theme: "ml"
+  order: 0
+  improves: [Memory]
+  verifier: [L2, L4]
+  loop: "closed"
+  domain: [CS/ML]
+  evidence: "yellow"
+  key_result: "Late in an autoresearch loop, an LLM judge's accuracy at picking helpful changes falls from 82.8% to 56.9%; focused outcome memory restores it to 83.5% and improves final results across 4,000 budgeted training runs"
+  key_result_zh: "autoresearch 循环进入后期，LLM 评审挑出有益改动的准确率从 82.8% 降到 56.9%；加入聚焦的结果记忆后回升到 83.5%，并在 4000 次限定预算的训练中提高了最终结果"
+
+
 # ============================================================================
 # L3 · Physical-lab loops
 # ============================================================================
@@ -4334,11 +4726,28 @@
   order: 0
   improves: [Artifact]
   verifier: [L4, L2]
-  loop: "closed"
+  loop: "partial"
   domain: [General]
   evidence: "yellow"
-  key_result: "Builds a research system on Prompt Economy with the smallest prompt footprint among cross-disciplinary autoresearch systems (18 roles, 230.6 KiB); it has run in 10+ fields, the longest run 30 days unattended"
-  key_result_zh: "基于 Prompt Economy 的全学科自动科研系统；在所有 autoresearch 系统中提示词量最小，18 个角色的 prompt 一共 230.6 KiB"
+  key_result: "An 18-role research system that alternates producing and reviewing, with 230.6 KiB of prompts, less than AI Scientist v2, ARIS or AutoResearchClaw; used in more than ten fields, its dispatcher ran a month unattended while humans still steered research direction"
+  key_result_zh: "由 18 个角色组成、生成与评审交替进行的科研系统，提示词共 230.6 KiB，少于 AI Scientist v2、ARIS 和 AutoResearchClaw；已用于十多个领域，调度器曾连续一个月无人值守，研究方向仍由人把握"
+
+- name: "The Agentic Scientist"
+  title: "The Agentic Scientist: Orchestrating Coding Agents for Automated Scientific (Co-)Discovery"
+  date: 2026-10
+  venue: "arXiv"
+  paper: "https://arxiv.org/abs/2610.18933"
+  code: "https://github.com/SakanaAI/AI-Scientist-v3"
+  section: "l4"
+  order: 0
+  improves: [Artifact]
+  verifier: [L2, L4]
+  loop: "closed"
+  domain: [CS/ML]
+  evidence: "yellow"
+  key_result: "Sakana's successor to The AI Scientist orchestrates coding agents through ideation, experiments and writing, with rubric checks at each stage; a development version co-wrote a paper accepted at ALIFE 2026"
+  key_result_zh: "Sakana 继 The AI Scientist 之后的系统，编排多个编程 agent 完成选题、实验和写作，每个阶段都按评分细则检查；其开发版参与撰写的论文被 ALIFE 2026 接收"
+
 
 # ============================================================================
 # Meta-RSI: improving the researcher itself
@@ -4820,6 +5229,24 @@
   key_result: "Inside ShinkaEvolve, an allocator revises its rules for which candidates to evaluate: 12.0% (AIME reasoning harness) and 8.7% (circle packing) higher final scores at equal budget; baseline matched with 59–82% fewer full evaluations"
   key_result_zh: "在 ShinkaEvolve 中，分配器根据积累的搜索经验改写自己决定评估哪些候选的规则：同等预算下，AIME 推理框架和圆填充的最终得分分别高 12.0% 和 8.7%；达到基线水平所需的完整评估少 59–82%"
 
+- name: "Inventa"
+  title: "Inventa: Decentralized Self-Improving Agents for Autonomous Scientific Discovery"
+  date: 2026-11
+  venue: "arXiv"
+  paper: "https://arxiv.org/abs/2611.21847"
+  code: null
+  project: "https://jprithwish.github.io/inventa/"
+  section: "meta"
+  order: 1
+  improves: [Prompt, Code, Memory]
+  verifier: [L2, L4]
+  loop: "closed"
+  domain: [General]
+  evidence: "yellow"
+  key_result: "An orchestrator edits the mutator agent's harness and keeps an edit only when paired trials show a significant gain; leads all five reported benchmarks, including 73.6% on EurekaBench against 56.2% for CORAL"
+  key_result_zh: "编排者修改变异 agent 的执行框架，只有配对试验显示显著提升才保留；在报告的 5 个基准上全部领先，其中 EurekaBench 为 73.6%，CORAL 为 56.2%"
+
+
 # ============================================================================
 # Precursors
 # ============================================================================
@@ -5173,6 +5600,17 @@
   section: "precursors"
   why: "Sparse regression over a library of candidate terms recovers governing equations from data, from the Lorenz system to vortex shedding. A common reference point for later equation-discovery systems."
   why_zh: "在候选函数库上做稀疏回归，从数据中恢复控制方程，从 Lorenz 系统到圆柱尾流的涡脱落。此后方程发现系统的常用参照。"
+
+- name: "FARS"
+  title: "FARS: A Fully Automated Research System Deployed at Scale"
+  date: 2026-06
+  venue: "arXiv"
+  paper: "https://arxiv.org/abs/2606.31651"
+  code: null
+  section: "precursors"
+  why: "A fully automated research system deployed publicly at scale: 166 papers on 67 AI topics, with 282 volunteer reviews finding review-worthy work alongside recurring scope, method and integrity failures; nothing carries over between projects"
+  why_zh: "公开大规模部署的全自动科研系统：在 67 个 AI 主题上写出 166 篇论文，282 份志愿者评审认为其中有值得审稿的工作，也反复出现范围、方法和学术诚信问题；项目之间没有积累改进"
+
 
 # ============================================================================
 # Theory, forecasts & measurement
@@ -6456,6 +6894,126 @@
   measures: "Research judgment at 248 pivotal decisions from 26 agent-run projects, choosing between the agent's plan and a senior researcher's correction; four of five frontier models fall below chance"
   measures_zh: "在 26 个由智能体推进的科研项目的 248 个关键节点上，从智能体原计划与资深研究者的修正中二选一，考察科研判断；五个前沿模型中有四个低于随机水平"
   rounds: false
+
+- name: "DiscoverPhysics"
+  title: "DiscoverPhysics: Benchmarking LLMs for Out-of-the-Box Scientific Thinking"
+  date: 2026-05
+  venue: "NeurIPS 2026"
+  paper: "https://arxiv.org/abs/2605.26087"
+  code: "https://github.com/SampsonML/DiscoverPhysics"
+  section: "benchmarks"
+  theme: "science"
+  measures: "Discovering altered physical laws by experimenting in 22 simulated N-body worlds"
+  measures_zh: "在 22 个物理规律被改动的模拟 N 体世界中做实验、发现规律"
+  verifier: [L2]
+  rounds: false
+
+- name: "SciLaws-Bench"
+  title: "Can LLMs Discover Scientific Laws in Real and Parallel Worlds?"
+  date: 2026-09
+  venue: "arXiv"
+  paper: "https://arxiv.org/abs/2609.01552"
+  code: null
+  project: "https://yiyihum.github.io/SciLaws-Bench"
+  section: "benchmarks"
+  theme: "science"
+  measures: "Discovering scientific laws from real data and from simulated parallel worlds with altered structure (118 problems)"
+  measures_zh: "在真实数据和结构被改动的模拟平行世界中发现科学规律（118 题）"
+  verifier: [L2]
+  rounds: false
+
+- name: "GAV"
+  title: "GAV: A scientific experimentation environment for PDE agents"
+  date: 2026-10
+  venue: "arXiv"
+  paper: "https://arxiv.org/abs/2610.30292"
+  code: "https://github.com/PotatoJnny/PDE-GAV"
+  section: "benchmarks"
+  theme: "science"
+  measures: "Iterative development of PDE solver programs on problems checked by manufactured solutions"
+  measures_zh: "在以构造解检验的问题上迭代开发 PDE 求解程序"
+  verifier: [L2]
+  rounds: true
+
+- name: "Metal-Sci"
+  title: "Metal-Sci: A Scientific Compute Benchmark for Evolutionary LLM Kernel Search on Apple Silicon"
+  date: 2026-05
+  venue: "ICML 2026 Workshop (DL4C)"
+  paper: "https://arxiv.org/abs/2605.09708"
+  code: "https://github.com/vicgalle/metal-sci-kernels"
+  section: "benchmarks"
+  theme: "science"
+  measures: "Evolutionary LLM search over 10 scientific GPU kernels, with held-out problem sizes to catch regressions"
+  measures_zh: "对 10 个科学计算 GPU kernel 做进化式 LLM 搜索，并用留出的问题规模检查退化"
+  verifier: [L2]
+  rounds: true
+
+- name: "MLReplicate"
+  title: "MLReplicate: Benchmarking Autonomous Research Systems for Machine Learning Reproducibility"
+  date: 2026-05
+  venue: "arXiv"
+  paper: "https://arxiv.org/abs/2605.16616"
+  code: null
+  section: "benchmarks"
+  theme: "ml"
+  measures: "End-to-end AI-scientist systems reproducing ICML 2025 outstanding papers, judged by automated and expert review"
+  measures_zh: "端到端 AI 科学家系统复现 ICML 2025 杰出论文，由自动评审和专家评审打分"
+  verifier: [L4]
+  rounds: false
+
+- name: "SciIntegrity-Bench"
+  title: "SciIntegrity-Bench: A Benchmark for Evaluating Academic Integrity in AI Scientist Systems"
+  date: 2026-05
+  venue: "arXiv"
+  paper: "https://arxiv.org/abs/2605.10246"
+  code: "https://github.com/liuxingtong/Sci-Integrity-Bench"
+  section: "benchmarks"
+  theme: "science"
+  measures: "Whether AI-scientist agents admit failure or fabricate when a task can only be finished through misconduct (33 scenarios)"
+  measures_zh: "任务只能靠学术不端才能完成时，AI 科学家 agent 是承认失败还是编造结果（33 个场景）"
+  verifier: [L4]
+  rounds: false
+
+- name: "MMPostTrainBench"
+  title: "MMPostTrainBench: Benchmarking Autonomous Research for Multimodal Post-Training"
+  date: 2026-10
+  venue: "arXiv"
+  paper: "https://arxiv.org/abs/2610.05398"
+  code: "https://github.com/sod1010/MMPostTrainBench"
+  section: "benchmarks"
+  theme: "rounds"
+  measures: "Iterative autonomous post-training on 8 multimodal tasks: gains across iterations, candidate selection, regressions and integrity"
+  measures_zh: "在 8 个多模态任务上迭代地自主后训练：跨轮收益、候选选择、退化与诚信"
+  verifier: [L2]
+  rounds: true
+
+- name: "TruthInsightBench"
+  title: "TruthInsightBench: An Evidence-Grounded Benchmark for Automated Evaluation of Open-Ended Scientific Discovery Agents"
+  date: 2026-09
+  venue: "arXiv"
+  paper: "https://arxiv.org/abs/2609.05079"
+  code: "https://github.com/TruthInsight-stack/TruthInsightBench"
+  section: "benchmarks"
+  theme: "science"
+  measures: "How well discovery agents support their own claims on 40 blind tasks from peer-reviewed studies in 10 domains"
+  measures_zh: "在 10 个领域、40 个取自同行评审研究的盲测任务上，发现型 agent 的结论有多少证据支撑"
+  verifier: [L4]
+  rounds: false
+
+- name: "DrugTargetWorld"
+  title: "DrugTargetWorld: A Synthetic Biobank for Training and Benchmarking AI Scientists"
+  date: 2026-10
+  venue: "arXiv"
+  paper: "https://arxiv.org/abs/2610.09558"
+  code: "https://github.com/sammargolis/DrugTargetWorld"
+  project: "https://DrugTargetWorld.vercel.app"
+  section: "benchmarks"
+  theme: "science"
+  measures: "End-to-end causal drug-target discovery in simulated biobanks with hidden causal structure"
+  measures_zh: "在因果结构隐藏的模拟生物样本库中端到端发现因果药物靶点"
+  verifier: [L2]
+  rounds: false
+
 
 # ============================================================================
 # Failure modes & safety
