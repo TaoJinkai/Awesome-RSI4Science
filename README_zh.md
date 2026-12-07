@@ -6,7 +6,7 @@
 </picture>
 
 <!-- BEGIN:badge -->
-[![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re) [![Entries](https://img.shields.io/badge/%E6%9D%A1%E7%9B%AE-512-2A4A6D?style=flat-square&labelColor=5E574D)](#目录) [![License: CC0](https://img.shields.io/badge/license-CC0-958C7E?style=flat-square&labelColor=5E574D)](LICENSE) [![Last commit](https://img.shields.io/github/last-commit/TaoJinkai/Awesome-RSI4Science?style=flat-square&labelColor=5E574D&color=958C7E)](https://github.com/TaoJinkai/Awesome-RSI4Science/commits/main)
+[![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re) [![Entries](https://img.shields.io/badge/%E6%9D%A1%E7%9B%AE-514-2A4A6D?style=flat-square&labelColor=5E574D)](#目录) [![License: CC0](https://img.shields.io/badge/license-CC0-958C7E?style=flat-square&labelColor=5E574D)](LICENSE) [![Last commit](https://img.shields.io/github/last-commit/TaoJinkai/Awesome-RSI4Science?style=flat-square&labelColor=5E574D&color=958C7E)](https://github.com/TaoJinkai/Awesome-RSI4Science/commits/main)
 <!-- END:badge -->
 
 [动态](#动态) · [观点](#观点) · [全景](#全景) · [路线图](roadmap/zh/README.md) · [按会议与期刊浏览论文](papers/README.md) · [按领域浏览](topics/zh/README.md) · [参与贡献](#参与贡献)
@@ -139,7 +139,7 @@
 **图 2 | 已标注系统。** **a**，按循环阶数和主要验证器划分的系统。每个点代表一个系统；实心点表示该系统报告了至少两轮持续、且在未见问题或真实结果上成立的提升。**b**，按主要验证器和首个公开版本日期统计的系统数量累计；2022 年以前发布的系统计入起点。两幅图均由 [`data/papers.yaml`](data/papers.yaml) 生成。
 
 <!-- BEGIN:stats -->
-目前共收录 512 条：已标注系统 279 个，综述与立场论文 41 篇，基准 86 个，前身工作 34 篇，理论、预测与测量 23 篇，失效模式报告 49 篇。系统中，80 个报告了跨轮次持续的提升，18 个会修改自身的改进流程（2 阶），35 个主要由物理实验验证。
+目前共收录 514 条：已标注系统 281 个，综述与立场论文 41 篇，基准 86 个，前身工作 34 篇，理论、预测与测量 23 篇，失效模式报告 49 篇。系统中，82 个报告了跨轮次持续的提升，18 个会修改自身的改进流程（2 阶），37 个主要由物理实验验证。
 <!-- END:stats -->
 
 基于当前数据的观察：
@@ -147,9 +147,9 @@
 <!-- BEGIN:insights -->
 1. 2 阶系统大多在软件环境中评估：18 个中有 14 个主要依靠执行、基准或仿真（L2），其余分别依靠证明（1 个）、实验（1 个）和判断（2 个）。
 2. 在 L1 系统中，用自身通过验证的输出重新训练是普遍做法：42 个中有 36 个如此（1 阶）。
-3. 实验室循环大多优化样品，而不是系统本身：35 个 L3 系统中有 26 个只更新产物，9 个把学到的模型或技能带入后续实验。
-4. 报告跨轮次持续提升的比例因验证器而异：L3 54% (19/35)，L2 26% (46/180)，L1 26% (11/42)，L4 18% (4/22)。L1 偏低部分源于报告习惯：许多证明器只公布最终结果，不报告逐轮数据。
-5. 很少有系统更新自身的验证器（279 个中有 9 个），因此我们把验证器的协同演化列为[开放问题 1](#开放问题)。
+3. 实验室循环大多优化样品，而不是系统本身：37 个 L3 系统中有 28 个只更新产物，9 个把学到的模型或技能带入后续实验。
+4. 报告跨轮次持续提升的比例因验证器而异：L3 57% (21/37)，L2 26% (46/180)，L1 26% (11/42)，L4 18% (4/22)。L1 偏低部分源于报告习惯：许多证明器只公布最终结果，不报告逐轮数据。
+5. 很少有系统更新自身的验证器（281 个中有 9 个），因此我们把验证器的协同演化列为[开放问题 1](#开放问题)。
 <!-- END:insights -->
 
 <sub>证据标注反映的是我们对各篇论文的阅读。如有异议，请[提交 issue](https://github.com/TaoJinkai/Awesome-RSI4Science/issues/new?template=challenge-tag.yml)。</sub>
@@ -162,7 +162,7 @@
 |---|---|---|---|---|
 | 2 阶（改进者） | 1: Li et al. 2026 | 14: Evo², Self-Harness, Hyperagents, … | 1: LabApprentice | 2: ELITE, RQGM |
 | 1 阶（智能体） | 36: SO-RSI, Rocq-MCP-Evolve, AlphaProof, … | 69: Virtual Cell Campaign, EvoSim, LM2LM, … | 8: LabEvolver, SPACESHIP, AutoDNA, … | 10: Rubric Rewards, rStar-Math, PaperGym, … |
-| 0 阶（产物） | 5: SemiBase, Lehre 2026, Patel et al. 2026, … | 97: MLE Agents, Athanor, Qiushi Kissing Numbers, … | 26: A-Lab GPSS, GPT-5 autonomous lab, LFAST, … | 10: AI co-scientist, Bolzano, AppliedScientist, … |
+| 0 阶（产物） | 5: SemiBase, Lehre 2026, Patel et al. 2026, … | 97: MLE Agents, Athanor, Qiushi Kissing Numbers, … | 28: Flex-Cat, A-Lab GPSS, GPT-5 autonomous lab, … | 10: AI co-scientist, Bolzano, AppliedScientist, … |
 <!-- END:map-table -->
 
 </details>
@@ -859,6 +859,9 @@ AlphaProof 用自己找到的证明重新训练自身权重（1 阶），各轮�
 - **LabEvolver**: [Training-Free Experience Evolution for Safe and Grounded Wet-Lab Agents](https://arxiv.org/abs/2607.27690) · [代码](https://github.com/AndyGao6186/LabEvolver) · [主页](https://andygao6186.github.io/LabEvolver/)<br>
   把实验轨迹提炼成可复用技能：pH 调节时间 −48.2%，安全闸拦截 −60.0%。<br>
   <sub>2026-07 · arXiv · 1 阶（智能体） · 改进：记忆、技能/工具 · 半闭环 · 化学、生物 · 证据 ●（图 4a；表 2）</sub>
+- **Flex-Cat**: [An autonomous lab for data-driven homogeneous catalysis](https://doi.org/10.1038/s41467-026-74425-x)<br>
+  贝叶斯优化驱动三组铑催化氢甲酰化研究，共 680 次机器人实验，最高催化周转频率从每小时 2,900 升到 7,500；所选配体和反应条件组合另在 20 mL 反应器中验证。<br>
+  <sub>2026-06 · Nature Communications 2026 · 0 阶（产物） · 改进：产物、世界模型 · 闭环 · 化学 · 证据 ●（图 6；表 1）</sub>
 - **SPACESHIP**: [Autonomous Mapping of Hardware-Dependent Synthesizable Space in Solution-Phase Gold Nanomaterials](https://doi.org/10.1021/jacs.6c03132) · [代码](https://github.com/KIST-CSRC/SPACESHIP)<br>
   机器人合成金纳米颗粒和纳米棒，仅用 23 次实验就以 90% 准确率划出可合成区域（真值网格需 512 次）；在一台加热台上预训练的模型换到另一台后，14 轮即恢复到 90%。<br>
   <sub>2026-04 · JACS 2026 · 1 阶（智能体） · 改进：产物、世界模型、权重 · 闭环 · 材料、化学 · 证据 ●</sub>
@@ -937,6 +940,9 @@ AlphaProof 用自己找到的证明重新训练自身权重（1 阶），各轮�
 - **AlphaFlow**: [autonomous discovery and optimization of multi-step chemistry using a self-driven fluidic lab guided by reinforcement learning](https://doi.org/10.1038/s41467-023-37139-y) · [代码](https://github.com/AbolhasaniLab/AlphaFlow) · [博客](https://news.ncsu.edu/2023/03/alphaflow-speeds-chemical-discovery/)<br>
   强化学习控制微液滴反应器，在不了解常规参数的情况下，为核壳半导体纳米颗粒找到一条多步壳层生长路线（最多 40 个参数），优于常规的胶体原子层沉积（cALD）顺序。<br>
   <sub>2023-03 · Nature Communications 2023 · 0 阶（产物） · 改进：产物、权重、世界模型 · 闭环 · 化学、材料 · 证据 ●（图 3b）</sub>
+- **CAMEO**: [On-the-fly closed-loop materials discovery via Bayesian active learning](https://doi.org/10.1038/s41467-020-19597-w) · [代码](https://github.com/KusneNIST/CAMEO_NComm)<br>
+  贝叶斯主动学习逐轮更新相图、选择 X 射线测量，并由人工分析光学数据；19 轮、约 10 小时找到该材料库中最佳的 Ge–Sb–Te 组分，完整表征需约 90 小时。<br>
+  <sub>2020-11 · Nature Communications 2020 · 0 阶（产物） · 改进：产物、世界模型 · 半闭环 · 材料 · 证据 ●（图 3a；图 4）</sub>
 - **Eve**: [Cheaper faster drug development validated by the repositioning of drugs against neglected tropical diseases](https://doi.org/10.1098/rsif.2014.1289) · [博客](https://www.manchester.ac.uk/about/news/robot-scientist-eve-could-boost-search-for-new-drugs/)<br>
   以 QSAR 学习驱动的筛选循环在经济性上胜过常规筛选；发现 TNP-470 抑制间日疟原虫 DHFR。<br>
   <sub>2015-03 · J. R. Soc. Interface 2015 · 0 阶（产物） · 改进：产物、世界模型 · 闭环 · 生物、医学 · 证据 ●（图 7；图 8）</sub>

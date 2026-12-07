@@ -2,7 +2,7 @@
 
 [All topics](README.md) · [Main list](../README.md) · [中文](zh/chemistry.md)
 
-40 entries in the [main list](../README.md) are tagged Chemistry. They are grouped here by primary verifier, landmarks first and the rest newest first. An entry tagged with several domains appears on each of their pages.
+41 entries in the [main list](../README.md) are tagged Chemistry. They are grouped here by primary verifier, landmarks first and the rest newest first. An entry tagged with several domains appears on each of their pages.
 
 ## L2: Executable and simulated loops
 
@@ -84,6 +84,9 @@
 - **LabEvolver**: [Training-Free Experience Evolution for Safe and Grounded Wet-Lab Agents](https://arxiv.org/abs/2607.27690) · [code](https://github.com/AndyGao6186/LabEvolver) · [project](https://andygao6186.github.io/LabEvolver/)<br>
   Trajectories distilled into reusable skills: pH-regulation time −48.2%, safety-gate intercepts −60.0%.<br>
   <sub>2026-07 · arXiv · Order 1 (agent) · Improves: Memory, Skills · Loop: partial · Chem, Bio · Evidence ● (Fig. 4a; Table 2)</sub>
+- **Flex-Cat**: [An autonomous lab for data-driven homogeneous catalysis](https://doi.org/10.1038/s41467-026-74425-x)<br>
+  Bayesian optimization guided 680 robotic hydroformylation experiments across three campaigns, raising maximum turnover frequency from 2,900 to 7,500 per hour; selected ligand–condition pairs were validated in a 20 mL reactor.<br>
+  <sub>2026-06 · Nature Communications 2026 · Order 0 (artifact) · Improves: Artifact, WorldModel · Loop: closed · Chem · Evidence ● (Fig. 6; Table 1)</sub>
 - **SPACESHIP**: [Autonomous Mapping of Hardware-Dependent Synthesizable Space in Solution-Phase Gold Nanomaterials](https://doi.org/10.1021/jacs.6c03132) · [code](https://github.com/KIST-CSRC/SPACESHIP)<br>
   Robotic Au nanoparticle and nanorod synthesis mapped the synthesizable region to 90% accuracy in 23 experiments against a 512-run grid; a model pretrained on one hot plate regained 90% on another in 14 cycles.<br>
   <sub>2026-04 · JACS 2026 · Order 1 (agent) · Improves: Artifact, WorldModel, Weights · Loop: closed · Materials, Chem · Evidence ●</sub>

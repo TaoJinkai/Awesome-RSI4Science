@@ -2,10 +2,12 @@
 
 [All venues](../README.md) · [Main list](../../README.md)
 
-8 papers in this list appeared in Nature Portfolio journals, 2023 to 2026. Newest first.
+10 papers in this list appeared in Nature Portfolio journals, 2020 to 2026. Newest first.
 
 ## 2026
 
+- **Flex-Cat**: [An autonomous lab for data-driven homogeneous catalysis](https://doi.org/10.1038/s41467-026-74425-x)<br>
+  <sub>Nature Communications · listed under [L3 Experiment](../../README.md#l3-laboratory-loops)</sub>
 - **Vriza et al. 2026**: [Operating advanced scientific instruments with AI agents that learn on the job](https://doi.org/10.1038/s41524-026-02005-0) · [code](https://github.com/AdvancedPhotonSource/CALMS)<br>
   <sub>npj Computational Materials · listed under [L3 Experiment](../../README.md#l3-laboratory-loops)</sub>
 - **TongGeometry**: [Proposing and solving olympiad geometry with guided tree search](https://arxiv.org/abs/2412.10673)<br>
@@ -30,4 +32,9 @@
 - **BacterAI**: [BacterAI maps microbial metabolism without prior knowledge](https://doi.org/10.1038/s41564-023-01376-0) · [code](https://github.com/jensenlab/BacterAI)<br>
   <sub>Nature Microbiology · listed under [L3 Experiment](../../README.md#l3-laboratory-loops)</sub>
 - **AlphaFlow**: [autonomous discovery and optimization of multi-step chemistry using a self-driven fluidic lab guided by reinforcement learning](https://doi.org/10.1038/s41467-023-37139-y) · [code](https://github.com/AbolhasaniLab/AlphaFlow) · [blog](https://news.ncsu.edu/2023/03/alphaflow-speeds-chemical-discovery/)<br>
+  <sub>Nature Communications · listed under [L3 Experiment](../../README.md#l3-laboratory-loops)</sub>
+
+## 2020
+
+- **CAMEO**: [On-the-fly closed-loop materials discovery via Bayesian active learning](https://doi.org/10.1038/s41467-020-19597-w) · [code](https://github.com/KusneNIST/CAMEO_NComm)<br>
   <sub>Nature Communications · listed under [L3 Experiment](../../README.md#l3-laboratory-loops)</sub>

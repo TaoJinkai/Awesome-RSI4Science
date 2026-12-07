@@ -8233,6 +8233,50 @@
   "main_list": true
  },
  {
+  "name": "CAMEO",
+  "title": "On-the-fly closed-loop materials discovery via Bayesian active learning",
+  "date": "2020-11",
+  "venue": "Nature Communications 2020",
+  "paper": "https://doi.org/10.1038/s41467-020-19597-w",
+  "code": "https://github.com/KusneNIST/CAMEO_NComm",
+  "section": "l3",
+  "order": 0,
+  "improves": [
+   "Artifact",
+   "WorldModel"
+  ],
+  "verifier": [
+   "L3"
+  ],
+  "loop": "partial",
+  "domain": [
+   "Materials"
+  ],
+  "evidence": "green",
+  "evidence_at": "Fig. 3a; Fig. 4",
+  "key_result": "Human-assisted Bayesian active learning updated phase maps and chose X-ray measurements, finding the best Ge–Sb–Te composition in 19 iterations (~10 hours versus ~90 for exhaustive characterization)",
+  "key_result_zh": "贝叶斯主动学习逐轮更新相图、选择 X 射线测量，并由人工分析光学数据；19 轮、约 10 小时找到该材料库中最佳的 Ge–Sb–Te 组分，完整表征需约 90 小时",
+  "authors": [
+   "A. Gilad Kusne",
+   "Heshan Yu",
+   "Changming Wu",
+   "Huairuo Zhang",
+   "Jason Hattrick-Simpers",
+   "Brian DeCost",
+   "Suchismita Sarker",
+   "Corey Oses",
+   "Cormac Toher",
+   "Stefano Curtarolo",
+   "Albert V. Davydov",
+   "Ritesh Agarwal",
+   "Leonid A. Bendersky",
+   "Mo Li",
+   "Apurva Mehta",
+   "Ichiro Takeuchi"
+  ],
+  "main_list": true
+ },
+ {
   "name": "AlphaFlow",
   "title": "AlphaFlow: autonomous discovery and optimization of multi-step chemistry using a self-driven fluidic lab guided by reinforcement learning",
   "date": "2023-03",
@@ -9592,6 +9636,42 @@
    "Weiwei Shang",
    "Jun Jiang",
    "Hai-Long Jiang"
+  ],
+  "main_list": true
+ },
+ {
+  "name": "Flex-Cat",
+  "title": "An autonomous lab for data-driven homogeneous catalysis",
+  "date": "2026-06",
+  "venue": "Nature Communications 2026",
+  "paper": "https://doi.org/10.1038/s41467-026-74425-x",
+  "section": "l3",
+  "order": 0,
+  "improves": [
+   "Artifact",
+   "WorldModel"
+  ],
+  "verifier": [
+   "L3"
+  ],
+  "loop": "closed",
+  "domain": [
+   "Chem"
+  ],
+  "evidence": "green",
+  "evidence_at": "Fig. 6; Table 1",
+  "key_result": "Bayesian optimization guided 680 robotic hydroformylation experiments across three campaigns, raising maximum turnover frequency from 2,900 to 7,500 per hour; selected ligand–condition pairs were validated in a 20 mL reactor",
+  "key_result_zh": "贝叶斯优化驱动三组铑催化氢甲酰化研究，共 680 次机器人实验，最高催化周转频率从每小时 2,900 升到 7,500；所选配体和反应条件组合另在 20 mL 反应器中验证",
+  "authors": [
+   "J. A. Bennett",
+   "N. Orouji",
+   "A. Velayati",
+   "Eamon F. Reynolds",
+   "Matthew E. Porowski",
+   "M. Saha",
+   "D. Billodeaux",
+   "Alexander J. M. Miller",
+   "M. Abolhasani"
   ],
   "main_list": true
  },
