@@ -6,7 +6,7 @@
 </picture>
 
 <!-- BEGIN:badge -->
-[![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re) [![Entries](https://img.shields.io/badge/%E6%9D%A1%E7%9B%AE-515-2A4A6D?style=flat-square&labelColor=5E574D)](#目录) [![License: CC0](https://img.shields.io/badge/license-CC0-958C7E?style=flat-square&labelColor=5E574D)](LICENSE) [![Last commit](https://img.shields.io/github/last-commit/TaoJinkai/Awesome-RSI4Science?style=flat-square&labelColor=5E574D&color=958C7E)](https://github.com/TaoJinkai/Awesome-RSI4Science/commits/main)
+[![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re) [![Entries](https://img.shields.io/badge/%E6%9D%A1%E7%9B%AE-516-2A4A6D?style=flat-square&labelColor=5E574D)](#目录) [![License: CC0](https://img.shields.io/badge/license-CC0-958C7E?style=flat-square&labelColor=5E574D)](LICENSE) [![Last commit](https://img.shields.io/github/last-commit/TaoJinkai/Awesome-RSI4Science?style=flat-square&labelColor=5E574D&color=958C7E)](https://github.com/TaoJinkai/Awesome-RSI4Science/commits/main)
 <!-- END:badge -->
 
 [动态](#动态) · [观点](#观点) · [全景](#全景) · [路线图](roadmap/zh/README.md) · [按会议与期刊浏览论文](papers/README.md) · [按领域浏览](topics/zh/README.md) · [参与贡献](#参与贡献)
@@ -139,7 +139,7 @@
 **图 2 | 已标注系统。** **a**，按循环阶数和主要验证器划分的系统。每个点代表一个系统；实心点表示该系统报告了至少两轮持续、且在未见问题或真实结果上成立的提升。**b**，按主要验证器和首个公开版本日期统计的系统数量累计；2022 年以前发布的系统计入起点。两幅图均由 [`data/papers.yaml`](data/papers.yaml) 生成。
 
 <!-- BEGIN:stats -->
-目前共收录 515 条：已标注系统 282 个，综述与立场论文 41 篇，基准 86 个，前身工作 34 篇，理论、预测与测量 23 篇，失效模式报告 49 篇。系统中，82 个报告了跨轮次持续的提升，18 个会修改自身的改进流程（2 阶），38 个主要由物理实验验证。
+目前共收录 516 条：已标注系统 283 个，综述与立场论文 41 篇，基准 86 个，前身工作 34 篇，理论、预测与测量 23 篇，失效模式报告 49 篇。系统中，82 个报告了跨轮次持续的提升，18 个会修改自身的改进流程（2 阶），38 个主要由物理实验验证。
 <!-- END:stats -->
 
 基于当前数据的观察：
@@ -148,8 +148,8 @@
 1. 2 阶系统大多在软件环境中评估：18 个中有 14 个主要依靠执行、基准或仿真（L2），其余分别依靠证明（1 个）、实验（1 个）和判断（2 个）。
 2. 在 L1 系统中，用自身通过验证的输出重新训练是普遍做法：42 个中有 36 个如此（1 阶）。
 3. 实验室循环大多优化样品，而不是系统本身：38 个 L3 系统中有 29 个只更新产物，9 个把学到的模型或技能带入后续实验。
-4. 报告跨轮次持续提升的比例因验证器而异：L3 55% (21/38)，L2 26% (46/180)，L1 26% (11/42)，L4 18% (4/22)。L1 偏低部分源于报告习惯：许多证明器只公布最终结果，不报告逐轮数据。
-5. 很少有系统更新自身的验证器（282 个中有 9 个），因此我们把验证器的协同演化列为[开放问题 1](#开放问题)。
+4. 报告跨轮次持续提升的比例因验证器而异：L3 55% (21/38)，L2 25% (46/181)，L1 26% (11/42)，L4 18% (4/22)。L1 偏低部分源于报告习惯：许多证明器只公布最终结果，不报告逐轮数据。
+5. 很少有系统更新自身的验证器（283 个中有 9 个），因此我们把验证器的协同演化列为[开放问题 1](#开放问题)。
 <!-- END:insights -->
 
 <sub>证据标注反映的是我们对各篇论文的阅读。如有异议，请[提交 issue](https://github.com/TaoJinkai/Awesome-RSI4Science/issues/new?template=challenge-tag.yml)。</sub>
@@ -161,7 +161,7 @@
 |  | L1 证明 | L2 执行 | L3 实验 | L4 判断 |
 |---|---|---|---|---|
 | 2 阶（改进者） | 1: Li et al. 2026 | 14: Evo², Self-Harness, Hyperagents, … | 1: LabApprentice | 2: ELITE, RQGM |
-| 1 阶（智能体） | 36: SO-RSI, Rocq-MCP-Evolve, AlphaProof, … | 69: Virtual Cell Campaign, EvoSim, LM2LM, … | 8: LabEvolver, SPACESHIP, AutoDNA, … | 10: Rubric Rewards, rStar-Math, PaperGym, … |
+| 1 阶（智能体） | 36: SO-RSI, Rocq-MCP-Evolve, AlphaProof, … | 70: Virtual Cell Campaign, EvoSim, LM2LM, … | 8: LabEvolver, SPACESHIP, AutoDNA, … | 10: Rubric Rewards, rStar-Math, PaperGym, … |
 | 0 阶（产物） | 5: SemiBase, Lehre 2026, Patel et al. 2026, … | 97: MLE Agents, Athanor, Qiushi Kissing Numbers, … | 29: Flex-Cat, A-Lab GPSS, GPT-5 autonomous lab, … | 10: AI co-scientist, Bolzano, AppliedScientist, … |
 <!-- END:map-table -->
 
@@ -661,6 +661,9 @@ AlphaProof 用自己找到的证明重新训练自身权重（1 阶），各轮�
 - ★ **LLM-SR**: [Scientific Equation Discovery via Programming with Large Language Models](https://arxiv.org/abs/2404.18400) · [代码](https://github.com/deep-symbolic-mathematics/LLM-SR)<br>
   把方程骨架写成程序、用数据拟合参数；在 4 个基准上超过符号回归基线，分布外尤其明显。<br>
   <sub>2024-04 · ICLR 2025 · 0 阶（产物） · 改进：产物 · 闭环 · 物理、生物、材料 · 证据 ○</sub>
+- **Feynman-0 Flash**: [First Steps Toward Scalable RL on Science Tasks](https://arxiv.org/abs/2612.07814) · [博客](https://www.benchflow.ai/feynman/blog)<br>
+  从 GLM-5.3-Flash 出发，在物理学家编写、仅由程序化测试给奖励的物理研究任务上做智能体强化学习；Terminal-Bench-Science 的 pass@1 为 10.0%，Artificial Analysis 公布的 GLM-5.3-Flash 成绩为 4.8%。<br>
+  <sub>2026-12 · arXiv · 1 阶（智能体） · 改进：权重 · 闭环 · 物理 · 证据 ○</sub>
 - **Virtual Cell Campaign**: [Human-Steered Recursive Improvement in a Month-Long Virtual Cell Research Campaign](https://arxiv.org/abs/2611.37759)<br>
   历时一个月的自动研究，人类每天只发几条消息引导：验证分数从 0.104 升到 0.234，测试榜排名前 12.6%，花费约 7,700 美元；为限量使用的官方评分器学到的代理评分器（相关系数 0.24→0.8）让分数得以持续上升。<br>
   <sub>2026-11 · arXiv · 1 阶（智能体） · 改进：代码/框架、验证器 · 半闭环 · 生物 · 证据 ●（图 2a；表 1）</sub>

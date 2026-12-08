@@ -2,7 +2,7 @@
 
 [全部主题](README.md) · [主列表](../../README_zh.md) · [English](../physics.md)
 
-[主列表](../../README_zh.md)中有 38 条标注为物理。这里按主要验证器分组，先列标志性工作，其余按时间由新到旧。标注了多个领域的条目会出现在每个对应的页面上。
+[主列表](../../README_zh.md)中有 39 条标注为物理。这里按主要验证器分组，先列标志性工作，其余按时间由新到旧。标注了多个领域的条目会出现在每个对应的页面上。
 
 ## L2：可执行与仿真循环
 
@@ -12,6 +12,9 @@
 - ★ **LLM-SR**: [Scientific Equation Discovery via Programming with Large Language Models](https://arxiv.org/abs/2404.18400) · [代码](https://github.com/deep-symbolic-mathematics/LLM-SR)<br>
   把方程骨架写成程序、用数据拟合参数；在 4 个基准上超过符号回归基线，分布外尤其明显。<br>
   <sub>2024-04 · ICLR 2025 · 0 阶（产物） · 改进：产物 · 闭环 · 物理、生物、材料 · 证据 ○</sub>
+- **Feynman-0 Flash**: [First Steps Toward Scalable RL on Science Tasks](https://arxiv.org/abs/2612.07814) · [博客](https://www.benchflow.ai/feynman/blog)<br>
+  从 GLM-5.3-Flash 出发，在物理学家编写、仅由程序化测试给奖励的物理研究任务上做智能体强化学习；Terminal-Bench-Science 的 pass@1 为 10.0%，Artificial Analysis 公布的 GLM-5.3-Flash 成绩为 4.8%。<br>
+  <sub>2026-12 · arXiv · 1 阶（智能体） · 改进：权重 · 闭环 · 物理 · 证据 ○</sub>
 - **Simjecture**: [Counterexample-driven autonomous research with application to excess radiated energy in a Z-pinch](https://arxiv.org/abs/2611.03721) · [代码](https://github.com/tomzhu0225/simjecture)<br>
   反例驱动的研究 agent 用 136 小时在仿真中研究 Z 箍缩的辐射能量过剩；展宽尾随等离子体分布后，153 J 的辐射计能量缺口被解释到 0.08% 以内。<br>
   <sub>2026-11 · arXiv · 0 阶（产物） · 改进：产物 · 半闭环 · 物理 · 证据 ○</sub>
