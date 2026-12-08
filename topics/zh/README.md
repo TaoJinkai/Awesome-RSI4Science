@@ -6,7 +6,7 @@
 
 - [数学](math.md) · 102 条
 - [计算机科学与机器学习](cs-ml.md) · 117 条
-- [物理](physics.md) · 38 条
+- [物理](physics.md) · 39 条
 - [化学](chemistry.md) · 41 条
 - [生物](biology.md) · 29 条
 - [材料](materials.md) · 37 条

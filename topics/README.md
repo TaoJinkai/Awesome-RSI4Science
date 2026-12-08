@@ -6,7 +6,7 @@ The main list is organized by what verifies each round. These pages regroup its 
 
 - [Mathematics](math.md) · 102 entries
 - [Computer science and machine learning](cs-ml.md) · 117 entries
-- [Physics](physics.md) · 38 entries
+- [Physics](physics.md) · 39 entries
 - [Chemistry](chemistry.md) · 41 entries
 - [Biology](biology.md) · 29 entries
 - [Materials](materials.md) · 37 entries

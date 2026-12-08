@@ -3670,6 +3670,24 @@
   key_result: "GRPO post-training rewarded by PDE residuals and error against reference solutions lifts a 14B model's pass@1 on trained PDE families from 0.06 to 0.89; on ten unseen PDEs a 7B model's pass@8 rises from 0.28 to 0.57"
   key_result_zh: "以 PDE 残差和相对参考解的误差为奖励做 GRPO 后训练，14B 模型在训练过的 PDE 类型上 pass@1 从 0.06 升到 0.89；在 10 个未见过的 PDE 上，7B 模型的 pass@8 从 0.28 升到 0.57"
 
+- name: "Feynman-0 Flash"
+  title: "Feynman-0 Flash: First Steps Toward Scalable RL on Science Tasks"
+  date: 2026-12
+  venue: "arXiv"
+  paper: "https://arxiv.org/abs/2612.07814"
+  code: null
+  blog: "https://www.benchflow.ai/feynman/blog"
+  section: "l2"
+  theme: "science"
+  order: 1
+  improves: [Weights]
+  verifier: [L2]
+  loop: "closed"
+  domain: [Physics]
+  evidence: "yellow"
+  key_result: "Agentic RL from GLM-5.3-Flash on physicist-written physics research tasks, rewarded only by programmatic tests, scores 10.0% pass@1 on Terminal-Bench-Science against Artificial Analysis's published 4.8% for GLM-5.3-Flash"
+  key_result_zh: "从 GLM-5.3-Flash 出发，在物理学家编写、仅由程序化测试给奖励的物理研究任务上做智能体强化学习；Terminal-Bench-Science 的 pass@1 为 10.0%，Artificial Analysis 公布的 GLM-5.3-Flash 成绩为 4.8%"
+
 - name: "Sun et al. 2026"
   title: "Self-Evolving Scientific Agent Designs Physically Reasoned White-Box Fluid Control"
   date: 2026-06

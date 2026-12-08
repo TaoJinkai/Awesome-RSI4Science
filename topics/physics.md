@@ -2,7 +2,7 @@
 
 [All topics](README.md) · [Main list](../README.md) · [中文](zh/physics.md)
 
-38 entries in the [main list](../README.md) are tagged Physics. They are grouped here by primary verifier, landmarks first and the rest newest first. An entry tagged with several domains appears on each of their pages.
+39 entries in the [main list](../README.md) are tagged Physics. They are grouped here by primary verifier, landmarks first and the rest newest first. An entry tagged with several domains appears on each of their pages.
 
 ## L2: Executable and simulated loops
 
@@ -12,6 +12,9 @@
 - ★ **LLM-SR**: [Scientific Equation Discovery via Programming with Large Language Models](https://arxiv.org/abs/2404.18400) · [code](https://github.com/deep-symbolic-mathematics/LLM-SR)<br>
   Equation skeletons as programs, parameters fit to data; beats SR baselines on 4 benchmarks, especially out-of-domain.<br>
   <sub>2024-04 · ICLR 2025 · Order 0 (artifact) · Improves: Artifact · Loop: closed · Physics, Bio, Materials · Evidence ○</sub>
+- **Feynman-0 Flash**: [First Steps Toward Scalable RL on Science Tasks](https://arxiv.org/abs/2612.07814) · [blog](https://www.benchflow.ai/feynman/blog)<br>
+  Agentic RL from GLM-5.3-Flash on physicist-written physics research tasks, rewarded only by programmatic tests, scores 10.0% pass@1 on Terminal-Bench-Science against Artificial Analysis's published 4.8% for GLM-5.3-Flash.<br>
+  <sub>2026-12 · arXiv · Order 1 (agent) · Improves: Weights · Loop: closed · Physics · Evidence ○</sub>
 - **Simjecture**: [Counterexample-driven autonomous research with application to excess radiated energy in a Z-pinch](https://arxiv.org/abs/2611.03721) · [code](https://github.com/tomzhu0225/simjecture)<br>
   A counterexample-driven agent spent 136 hours studying excess radiated energy in a simulated Z-pinch; broadening the trailing-plasma profile recovers a 153 J bolometric deficit to within 0.08%.<br>
   <sub>2026-11 · arXiv · Order 0 (artifact) · Improves: Artifact · Loop: partial · Physics · Evidence ○</sub>
