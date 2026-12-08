@@ -6,7 +6,7 @@
 </picture>
 
 <!-- BEGIN:badge -->
-[![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re) [![Entries](https://img.shields.io/badge/entries-514-2A4A6D?style=flat-square&labelColor=5E574D)](#contents) [![License: CC0](https://img.shields.io/badge/license-CC0-958C7E?style=flat-square&labelColor=5E574D)](LICENSE) [![Last commit](https://img.shields.io/github/last-commit/TaoJinkai/Awesome-RSI4Science?style=flat-square&labelColor=5E574D&color=958C7E)](https://github.com/TaoJinkai/Awesome-RSI4Science/commits/main)
+[![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re) [![Entries](https://img.shields.io/badge/entries-515-2A4A6D?style=flat-square&labelColor=5E574D)](#contents) [![License: CC0](https://img.shields.io/badge/license-CC0-958C7E?style=flat-square&labelColor=5E574D)](LICENSE) [![Last commit](https://img.shields.io/github/last-commit/TaoJinkai/Awesome-RSI4Science?style=flat-square&labelColor=5E574D&color=958C7E)](https://github.com/TaoJinkai/Awesome-RSI4Science/commits/main)
 <!-- END:badge -->
 
 [News](#news) · [Perspective](#perspective) · [Landscape](#landscape) · [Roadmap](roadmap/README.md) · [Papers by venue](papers/README.md) · [Topics](topics/README.md) · [Contributing](#contributing)
@@ -139,7 +139,7 @@ Each annotated system is placed by its loop order, which says what an update cha
 **Fig. 2 | Annotated systems.** **a**, Systems by loop order and primary verifier. Each dot is one system; filled dots mark systems that report gains persisting over at least two rounds and on held-out problems or real outcomes. **b**, Cumulative number of systems by primary verifier and date of first public version. Systems released before 2022 are counted from the start of the axis. Both panels are generated from [`data/papers.yaml`](data/papers.yaml).
 
 <!-- BEGIN:stats -->
-The list currently holds 514 entries: 281 annotated systems, 41 surveys and position papers, 86 benchmarks, 34 precursors, 23 works of theory, forecasting and measurement, and 49 reports of failure modes. Of the systems, 82 report gains that persist across rounds, 18 modify their own improvement procedure (order 2), and 37 are verified primarily by physical experiment.
+The list currently holds 515 entries: 282 annotated systems, 41 surveys and position papers, 86 benchmarks, 34 precursors, 23 works of theory, forecasting and measurement, and 49 reports of failure modes. Of the systems, 82 report gains that persist across rounds, 18 modify their own improvement procedure (order 2), and 38 are verified primarily by physical experiment.
 <!-- END:stats -->
 
 Observations from the current data:
@@ -147,9 +147,9 @@ Observations from the current data:
 <!-- BEGIN:insights -->
 1. Most order-2 systems are evaluated in software. Of 18, 14 rely primarily on execution, benchmarks or simulation (L2); the others are verified by proof (1), experiment (1) or judgment (2).
 2. Self-training on verified output is standard among L1 systems: 36 of 42 retrain on their own verified proofs or programs (order 1).
-3. Most laboratory loops optimize samples rather than the system itself: 28 of 37 L3 systems update only the artifact, and 9 carry learned models or skills into later campaigns.
-4. The share of systems reporting persistent gains differs by verifier: L3 57% (21/37), L2 26% (46/180), L1 26% (11/42), L4 18% (4/22). The L1 figure partly reflects reporting practice, since many provers publish final scores without per-round results.
-5. Few systems update their own verifier (9 of 281); we list verifier co-evolution as [open problem 1](#open-problems).
+3. Most laboratory loops optimize samples rather than the system itself: 29 of 38 L3 systems update only the artifact, and 9 carry learned models or skills into later campaigns.
+4. The share of systems reporting persistent gains differs by verifier: L3 55% (21/38), L2 26% (46/180), L1 26% (11/42), L4 18% (4/22). The L1 figure partly reflects reporting practice, since many provers publish final scores without per-round results.
+5. Few systems update their own verifier (9 of 282); we list verifier co-evolution as [open problem 1](#open-problems).
 <!-- END:insights -->
 
 <sub>Evidence annotations reflect our reading of each paper. To dispute one, please [open an issue](https://github.com/TaoJinkai/Awesome-RSI4Science/issues/new?template=challenge-tag.yml).</sub>
@@ -162,7 +162,7 @@ Observations from the current data:
 |---|---|---|---|---|
 | Order 2 (improver) | 1: Li et al. 2026 | 14: Evo², Self-Harness, Hyperagents, … | 1: LabApprentice | 2: ELITE, RQGM |
 | Order 1 (agent) | 36: SO-RSI, Rocq-MCP-Evolve, AlphaProof, … | 69: Virtual Cell Campaign, EvoSim, LM2LM, … | 8: LabEvolver, SPACESHIP, AutoDNA, … | 10: Rubric Rewards, rStar-Math, PaperGym, … |
-| Order 0 (artifact) | 5: SemiBase, Lehre 2026, Patel et al. 2026, … | 97: MLE Agents, Athanor, Qiushi Kissing Numbers, … | 28: Flex-Cat, A-Lab GPSS, GPT-5 autonomous lab, … | 10: AI co-scientist, Bolzano, AppliedScientist, … |
+| Order 0 (artifact) | 5: SemiBase, Lehre 2026, Patel et al. 2026, … | 97: MLE Agents, Athanor, Qiushi Kissing Numbers, … | 29: Flex-Cat, A-Lab GPSS, GPT-5 autonomous lab, … | 10: AI co-scientist, Bolzano, AppliedScientist, … |
 <!-- END:map-table -->
 
 </details>
@@ -943,6 +943,9 @@ The verifier is a physical experiment run by a robotic or human-operated laborat
 - **CAMEO**: [On-the-fly closed-loop materials discovery via Bayesian active learning](https://doi.org/10.1038/s41467-020-19597-w) · [code](https://github.com/KusneNIST/CAMEO_NComm)<br>
   Human-assisted Bayesian active learning updated phase maps and chose X-ray measurements, finding the best Ge–Sb–Te composition in 19 iterations (~10 hours versus ~90 for exhaustive characterization).<br>
   <sub>2020-11 · Nature Communications 2020 · Order 0 (artifact) · Improves: Artifact, WorldModel · Loop: partial · Materials · Evidence ● (Fig. 3a; Fig. 4)</sub>
+- **MAOSIC cloud lab**: [Autonomous discovery of optically active chiral inorganic perovskite nanocrystals through an intelligent cloud lab](https://doi.org/10.1038/s41467-020-15728-5)<br>
+  A cloud lab used SNOBFIT-based reinforcement learning to optimize temperature and precursor concentration over 250 loops, discovering optically active CsPbBr3 nanocrystals and a possible screw-dislocation mechanism.<br>
+  <sub>2020-04 · Nature Communications 2020 · Order 0 (artifact) · Improves: Artifact, WorldModel · Loop: closed · Chem, Materials · Evidence ○ (Fig. 2)</sub>
 - **Eve**: [Cheaper faster drug development validated by the repositioning of drugs against neglected tropical diseases](https://doi.org/10.1098/rsif.2014.1289) · [blog](https://www.manchester.ac.uk/about/news/robot-scientist-eve-could-boost-search-for-new-drugs/)<br>
   QSAR-learning screen cycles beat standard screening economically; found TNP-470 inhibits P. vivax DHFR.<br>
   <sub>2015-03 · J. R. Soc. Interface 2015 · Order 0 (artifact) · Improves: Artifact, WorldModel · Loop: closed · Bio, Medicine · Evidence ● (Fig. 7; Fig. 8)</sub>

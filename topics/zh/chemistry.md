@@ -2,7 +2,7 @@
 
 [全部主题](README.md) · [主列表](../../README_zh.md) · [English](../chemistry.md)
 
-[主列表](../../README_zh.md)中有 41 条标注为化学。这里按主要验证器分组，先列标志性工作，其余按时间由新到旧。标注了多个领域的条目会出现在每个对应的页面上。
+[主列表](../../README_zh.md)中有 42 条标注为化学。这里按主要验证器分组，先列标志性工作，其余按时间由新到旧。标注了多个领域的条目会出现在每个对应的页面上。
 
 ## L2：可执行与仿真循环
 
@@ -126,6 +126,9 @@
 - **AlphaFlow**: [autonomous discovery and optimization of multi-step chemistry using a self-driven fluidic lab guided by reinforcement learning](https://doi.org/10.1038/s41467-023-37139-y) · [代码](https://github.com/AbolhasaniLab/AlphaFlow) · [博客](https://news.ncsu.edu/2023/03/alphaflow-speeds-chemical-discovery/)<br>
   强化学习控制微液滴反应器，在不了解常规参数的情况下，为核壳半导体纳米颗粒找到一条多步壳层生长路线（最多 40 个参数），优于常规的胶体原子层沉积（cALD）顺序。<br>
   <sub>2023-03 · Nature Communications 2023 · 0 阶（产物） · 改进：产物、权重、世界模型 · 闭环 · 化学、材料 · 证据 ●（图 3b）</sub>
+- **MAOSIC cloud lab**: [Autonomous discovery of optically active chiral inorganic perovskite nanocrystals through an intelligent cloud lab](https://doi.org/10.1038/s41467-020-15728-5)<br>
+  云端实验室用基于 SNOBFIT 的强化学习，在约 250 轮中优化温度和前驱体浓度，发现具有光学手性的 CsPbBr3 纳米晶及其可能的螺位错机制。<br>
+  <sub>2020-04 · Nature Communications 2020 · 0 阶（产物） · 改进：产物、世界模型 · 闭环 · 化学、材料 · 证据 ○（图 2）</sub>
 
 ## L4：以判断驱动的科研智能体
 

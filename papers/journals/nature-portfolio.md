@@ -2,7 +2,7 @@
 
 [All venues](../README.md) · [Main list](../../README.md)
 
-10 papers in this list appeared in Nature Portfolio journals, 2020 to 2026. Newest first.
+11 papers in this list appeared in Nature Portfolio journals, 2020 to 2026. Newest first.
 
 ## 2026
 
@@ -37,4 +37,6 @@
 ## 2020
 
 - **CAMEO**: [On-the-fly closed-loop materials discovery via Bayesian active learning](https://doi.org/10.1038/s41467-020-19597-w) · [code](https://github.com/KusneNIST/CAMEO_NComm)<br>
+  <sub>Nature Communications · listed under [L3 Experiment](../../README.md#l3-laboratory-loops)</sub>
+- **MAOSIC cloud lab**: [Autonomous discovery of optically active chiral inorganic perovskite nanocrystals through an intelligent cloud lab](https://doi.org/10.1038/s41467-020-15728-5)<br>
   <sub>Nature Communications · listed under [L3 Experiment](../../README.md#l3-laboratory-loops)</sub>

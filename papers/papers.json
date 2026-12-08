@@ -8233,6 +8233,42 @@
   "main_list": true
  },
  {
+  "name": "MAOSIC cloud lab",
+  "title": "Autonomous discovery of optically active chiral inorganic perovskite nanocrystals through an intelligent cloud lab",
+  "date": "2020-04",
+  "venue": "Nature Communications 2020",
+  "paper": "https://doi.org/10.1038/s41467-020-15728-5",
+  "section": "l3",
+  "order": 0,
+  "improves": [
+   "Artifact",
+   "WorldModel"
+  ],
+  "verifier": [
+   "L3"
+  ],
+  "loop": "closed",
+  "domain": [
+   "Chem",
+   "Materials"
+  ],
+  "evidence": "yellow",
+  "evidence_at": "Fig. 2",
+  "key_result": "A cloud lab used SNOBFIT-based reinforcement learning to optimize temperature and precursor concentration over 250 loops, discovering optically active CsPbBr3 nanocrystals and a possible screw-dislocation mechanism",
+  "key_result_zh": "云端实验室用基于 SNOBFIT 的强化学习，在约 250 轮中优化温度和前驱体浓度，发现具有光学手性的 CsPbBr3 纳米晶及其可能的螺位错机制",
+  "authors": [
+   "Jiagen Li",
+   "Junzi Li",
+   "Rulin Liu",
+   "Yuxiao Tu",
+   "Yiwen Li",
+   "Jiaji Cheng",
+   "Tingchao He",
+   "Xi Zhu"
+  ],
+  "main_list": true
+ },
+ {
   "name": "CAMEO",
   "title": "On-the-fly closed-loop materials discovery via Bayesian active learning",
   "date": "2020-11",

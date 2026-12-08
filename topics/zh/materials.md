@@ -2,7 +2,7 @@
 
 [全部主题](README.md) · [主列表](../../README_zh.md) · [English](../materials.md)
 
-[主列表](../../README_zh.md)中有 37 条标注为材料。这里按主要验证器分组，先列标志性工作，其余按时间由新到旧。标注了多个领域的条目会出现在每个对应的页面上。
+[主列表](../../README_zh.md)中有 38 条标注为材料。这里按主要验证器分组，先列标志性工作，其余按时间由新到旧。标注了多个领域的条目会出现在每个对应的页面上。
 
 ## L2：可执行与仿真循环
 
@@ -117,6 +117,9 @@
 - **CAMEO**: [On-the-fly closed-loop materials discovery via Bayesian active learning](https://doi.org/10.1038/s41467-020-19597-w) · [代码](https://github.com/KusneNIST/CAMEO_NComm)<br>
   贝叶斯主动学习逐轮更新相图、选择 X 射线测量，并由人工分析光学数据；19 轮、约 10 小时找到该材料库中最佳的 Ge–Sb–Te 组分，完整表征需约 90 小时。<br>
   <sub>2020-11 · Nature Communications 2020 · 0 阶（产物） · 改进：产物、世界模型 · 半闭环 · 材料 · 证据 ●（图 3a；图 4）</sub>
+- **MAOSIC cloud lab**: [Autonomous discovery of optically active chiral inorganic perovskite nanocrystals through an intelligent cloud lab](https://doi.org/10.1038/s41467-020-15728-5)<br>
+  云端实验室用基于 SNOBFIT 的强化学习，在约 250 轮中优化温度和前驱体浓度，发现具有光学手性的 CsPbBr3 纳米晶及其可能的螺位错机制。<br>
+  <sub>2020-04 · Nature Communications 2020 · 0 阶（产物） · 改进：产物、世界模型 · 闭环 · 化学、材料 · 证据 ○（图 2）</sub>
 
 ## L4：以判断驱动的科研智能体
 

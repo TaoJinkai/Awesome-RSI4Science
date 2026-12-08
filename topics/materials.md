@@ -2,7 +2,7 @@
 
 [All topics](README.md) · [Main list](../README.md) · [中文](zh/materials.md)
 
-37 entries in the [main list](../README.md) are tagged Materials. They are grouped here by primary verifier, landmarks first and the rest newest first. An entry tagged with several domains appears on each of their pages.
+38 entries in the [main list](../README.md) are tagged Materials. They are grouped here by primary verifier, landmarks first and the rest newest first. An entry tagged with several domains appears on each of their pages.
 
 ## L2: Executable and simulated loops
 
@@ -117,6 +117,9 @@
 - **CAMEO**: [On-the-fly closed-loop materials discovery via Bayesian active learning](https://doi.org/10.1038/s41467-020-19597-w) · [code](https://github.com/KusneNIST/CAMEO_NComm)<br>
   Human-assisted Bayesian active learning updated phase maps and chose X-ray measurements, finding the best Ge–Sb–Te composition in 19 iterations (~10 hours versus ~90 for exhaustive characterization).<br>
   <sub>2020-11 · Nature Communications 2020 · Order 0 (artifact) · Improves: Artifact, WorldModel · Loop: partial · Materials · Evidence ● (Fig. 3a; Fig. 4)</sub>
+- **MAOSIC cloud lab**: [Autonomous discovery of optically active chiral inorganic perovskite nanocrystals through an intelligent cloud lab](https://doi.org/10.1038/s41467-020-15728-5)<br>
+  A cloud lab used SNOBFIT-based reinforcement learning to optimize temperature and precursor concentration over 250 loops, discovering optically active CsPbBr3 nanocrystals and a possible screw-dislocation mechanism.<br>
+  <sub>2020-04 · Nature Communications 2020 · Order 0 (artifact) · Improves: Artifact, WorldModel · Loop: closed · Chem, Materials · Evidence ○ (Fig. 2)</sub>
 
 ## L4: Judgment-driven research agents
 
