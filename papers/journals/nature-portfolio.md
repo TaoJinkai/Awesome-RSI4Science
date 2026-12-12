@@ -2,7 +2,7 @@
 
 [All venues](../README.md) · [Main list](../../README.md)
 
-11 papers in this list appeared in Nature Portfolio journals, 2020 to 2026. Newest first.
+13 papers in this list appeared in Nature Portfolio journals, 2020 to 2026. Newest first.
 
 ## 2026
 
@@ -17,8 +17,12 @@
 
 - **Autonomous enzyme engineering**: [A generalized platform for artificial intelligence-powered autonomous enzyme engineering](https://doi.org/10.1038/s41467-025-61209-y) · [blog](https://news.illinois.edu/self-driving-lab-ai-and-automated-biology-combine-to-improve-enzymes/)<br>
   <sub>Nature Communications · listed under [L3 Experiment](../../README.md#l3-laboratory-loops)</sub>
+- **ALDE**: [Active learning-assisted directed evolution](https://doi.org/10.1038/s41467-025-55987-8) · [code](https://github.com/jsunn-y/ALDE)<br>
+  <sub>Nature Communications · listed under [L3 Experiment](../../README.md#l3-laboratory-loops)</sub>
 - **CRISPR-GPT**: [CRISPR-GPT for agentic automation of gene-editing experiments](https://doi.org/10.1038/s41551-025-01463-z) · [blog](https://med.stanford.edu/news/all-news/2025/09/ai-crispr-gene-therapy.html)<br>
   <sub>Nature Biomedical Engineering · listed under [Precursors](../../README.md#precursors)</sub>
+- **BATCHIE**: [A Bayesian active learning platform for scalable combination drug screens](https://doi.org/10.1038/s41467-024-55287-7) · [code](https://github.com/tansey-lab/batchie)<br>
+  <sub>Nature Communications · listed under [L3 Experiment](../../README.md#l3-laboratory-loops)</sub>
 
 ## 2024
 

@@ -8,9 +8,9 @@
 - [计算机科学与机器学习](cs-ml.md) · 117 条
 - [物理](physics.md) · 39 条
 - [化学](chemistry.md) · 42 条
-- [生物](biology.md) · 29 条
+- [生物](biology.md) · 33 条
 - [材料](materials.md) · 38 条
-- [医学](medicine.md) · 9 条
+- [医学](medicine.md) · 10 条
 - [地球科学](earth.md) · 5 条
 - [金融](finance.md) · 43 条 · 不在主列表之内
 - [经济学](economics.md) · 8 条 · 不在主列表之内

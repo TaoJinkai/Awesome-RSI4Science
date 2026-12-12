@@ -1,5 +1,148 @@
 [
  {
+  "name": "BioDiscoveryAgent",
+  "title": "BioDiscoveryAgent: An AI Agent for Designing Genetic Perturbation Experiments",
+  "date": "2024-05",
+  "venue": "ICLR 2025",
+  "paper": "https://arxiv.org/abs/2405.17631",
+  "code": "https://github.com/snap-stanford/BioDiscoveryAgent",
+  "section": "l2",
+  "theme": "science",
+  "order": 0,
+  "improves": [
+   "Artifact"
+  ],
+  "verifier": [
+   "L2"
+  ],
+  "loop": "closed",
+  "domain": [
+   "Bio"
+  ],
+  "evidence": "yellow",
+  "key_result": "An LLM selects successive gene perturbations from accumulated feedback; retrospective evaluation across six datasets reports 21% more relevant hits than Bayesian optimization baselines.",
+  "key_result_zh": "LLM 根据累计反馈逐轮选择基因扰动；在六个数据集的回溯评估中，相比贝叶斯优化基线，相关命中数量平均增加 21%。",
+  "authors": [
+   "Yusuf Roohani",
+   "Andrew Lee",
+   "Qian Huang",
+   "Jian Vora",
+   "Zachary Steinhart",
+   "Kexin Huang",
+   "Alexander Marson",
+   "Percy Liang",
+   "Jure Leskovec"
+  ],
+  "main_list": true
+ },
+ {
+  "name": "PerTurboAgent",
+  "title": "PerTurboAgent: An LLM-based Agent for Designing Iterative Perturb-Seq Experiments",
+  "date": "2025-05",
+  "venue": "MLCB 2025",
+  "paper": "https://proceedings.mlr.press/v311/hao25b.html",
+  "section": "l2",
+  "theme": "science",
+  "order": 0,
+  "improves": [
+   "Artifact",
+   "WorldModel"
+  ],
+  "verifier": [
+   "L2"
+  ],
+  "loop": "closed",
+  "domain": [
+   "Bio"
+  ],
+  "evidence": "yellow",
+  "key_result": "An LLM agent combines expression analysis, biological knowledge and accumulated feedback to select successive gene-perturbation panels, outperforming agent-based and active-learning baselines in retrospective Perturb-seq evaluation.",
+  "key_result_zh": "LLM 智能体结合表达分析、生物学知识和累计反馈，逐轮选择基因扰动集合，在 Perturb-seq 回溯评估中优于智能体与主动学习基线。",
+  "authors": [
+   "Minsheng Hao",
+   "Yongju Lee",
+   "Hanchen Wang",
+   "Gabriele Scalia",
+   "Aviv Regev"
+  ],
+  "main_list": true
+ },
+ {
+  "name": "BATCHIE",
+  "title": "A Bayesian active learning platform for scalable combination drug screens",
+  "date": "2023-12",
+  "venue": "Nature Communications 2025",
+  "paper": "https://doi.org/10.1038/s41467-024-55287-7",
+  "code": "https://github.com/tansey-lab/batchie",
+  "section": "l3",
+  "order": 0,
+  "improves": [
+   "Artifact",
+   "WorldModel"
+  ],
+  "verifier": [
+   "L3"
+  ],
+  "loop": "partial",
+  "domain": [
+   "Bio",
+   "Medicine"
+  ],
+  "evidence": "green",
+  "evidence_at": "Fig. 3; Supplementary Fig. 3d; Fig. 4e",
+  "key_result": "Bayesian active learning guided 15 rounds of prospective drug-combination screening, sampling about 4% of 1.4 million experiments and predicting unseen responses with Pearson's r = 0.91.",
+  "key_result_zh": "贝叶斯主动学习指导了 15 轮前瞻性药物组合筛选，测试约 140 万种实验组合中的 4%，对未见组合反应的预测与实测值的 Pearson 相关系数为 0.91。",
+  "authors": [
+   "Christopher Tosh",
+   "Mauricio Tec",
+   "Jessica B. White",
+   "Jeffrey F. Quinn",
+   "Glorymar Ibanez Sanchez",
+   "Paul Calder",
+   "Andrew L. Kung",
+   "Filemon S. Dela Cruz",
+   "Wesley Tansey"
+  ],
+  "main_list": true
+ },
+ {
+  "name": "ALDE",
+  "title": "Active learning-assisted directed evolution",
+  "date": "2024-07",
+  "venue": "Nature Communications 2025",
+  "paper": "https://doi.org/10.1038/s41467-025-55987-8",
+  "code": "https://github.com/jsunn-y/ALDE",
+  "section": "l3",
+  "order": 0,
+  "improves": [
+   "Artifact",
+   "WorldModel"
+  ],
+  "verifier": [
+   "L3"
+  ],
+  "loop": "partial",
+  "domain": [
+   "Bio"
+  ],
+  "evidence": "green",
+  "evidence_at": "Fig. 3D; Fig. 3E; Fig. 3F; Supplementary Fig. S30b",
+  "key_result": "An initial random library and two model-guided wet-lab rounds improved the desired cyclopropanation product yield from 12% to 93%.",
+  "key_result_zh": "从初始随机蛋白质变体库出发，经过两轮模型指导的湿实验，将目标环丙烷化产物的收率从 12% 提高至 93%。",
+  "authors": [
+   "Jason Yang",
+   "Ravi G. Lal",
+   "James C. Bowden",
+   "Raul Astudillo",
+   "Mikhail A. Hameedi",
+   "Sukhvinder Kaur",
+   "Matthew Hill",
+   "Yisong Yue",
+   "Frances H. Arnold"
+  ],
+  "main_list": true
+ },
+ {
   "name": "Open-Endedness Position",
   "title": "Position: Open-Endedness is Essential for Artificial Superhuman Intelligence",
   "date": "2024-06",

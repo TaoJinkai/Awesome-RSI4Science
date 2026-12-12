@@ -2,7 +2,7 @@
 
 [All topics](README.md) · [Main list](../README.md) · [中文](zh/medicine.md)
 
-9 entries in the [main list](../README.md) are tagged Medicine. They are grouped here by primary verifier, landmarks first and the rest newest first. An entry tagged with several domains appears on each of their pages.
+10 entries in the [main list](../README.md) are tagged Medicine. They are grouped here by primary verifier, landmarks first and the rest newest first. An entry tagged with several domains appears on each of their pages.
 
 ## L2: Executable and simulated loops
 
@@ -27,6 +27,9 @@
 - **The Virtual Lab**: [The Virtual Lab of AI agents designs new SARS-CoV-2 nanobodies](https://doi.org/10.1038/s41586-025-09442-9) · [code](https://github.com/zou-group/virtual-lab) · [blog](https://med.stanford.edu/news/all-news/2025/07/virtual-scientist.html)<br>
   Agent team built its own design pipeline and 92 nanobodies; two bound JN.1/KP.3 and ancestral spike.<br>
   <sub>2024-11 · Nature 2025 · Order 0 (artifact) · Improves: Artifact, Code · Loop: open · Bio, Medicine · Evidence ○</sub>
+- **BATCHIE**: [A Bayesian active learning platform for scalable combination drug screens](https://doi.org/10.1038/s41467-024-55287-7) · [code](https://github.com/tansey-lab/batchie)<br>
+  Bayesian active learning guided 15 rounds of prospective drug-combination screening, sampling about 4% of 1.4 million experiments and predicting unseen responses with Pearson's r = 0.91.<br>
+  <sub>2023-12 · Nature Communications 2025 · Order 0 (artifact) · Improves: Artifact, WorldModel · Loop: partial · Bio, Medicine · Evidence ● (Fig. 3; Supplementary Fig. 3d; Fig. 4e)</sub>
 - **Eve**: [Cheaper faster drug development validated by the repositioning of drugs against neglected tropical diseases](https://doi.org/10.1098/rsif.2014.1289) · [blog](https://www.manchester.ac.uk/about/news/robot-scientist-eve-could-boost-search-for-new-drugs/)<br>
   QSAR-learning screen cycles beat standard screening economically; found TNP-470 inhibits P. vivax DHFR.<br>
   <sub>2015-03 · J. R. Soc. Interface 2015 · Order 0 (artifact) · Improves: Artifact, WorldModel · Loop: closed · Bio, Medicine · Evidence ● (Fig. 7; Fig. 8)</sub>

@@ -1,5 +1,41 @@
 # Author lists, keyed by paper link. Written by scripts/refresh_meta.py authors;
 # used for papers/papers.bib and papers/papers.json. Edit by hand if a lookup is wrong.
+https://arxiv.org/abs/2405.17631:
+- Yusuf Roohani
+- Andrew Lee
+- Qian Huang
+- Jian Vora
+- Zachary Steinhart
+- Kexin Huang
+- Alexander Marson
+- Percy Liang
+- Jure Leskovec
+https://proceedings.mlr.press/v311/hao25b.html:
+- Minsheng Hao
+- Yongju Lee
+- Hanchen Wang
+- Gabriele Scalia
+- Aviv Regev
+https://doi.org/10.1038/s41467-024-55287-7:
+- Christopher Tosh
+- Mauricio Tec
+- Jessica B. White
+- Jeffrey F. Quinn
+- Glorymar Ibanez Sanchez
+- Paul Calder
+- Andrew L. Kung
+- Filemon S. Dela Cruz
+- Wesley Tansey
+https://doi.org/10.1038/s41467-025-55987-8:
+- Jason Yang
+- Ravi G. Lal
+- James C. Bowden
+- Raul Astudillo
+- Mikhail A. Hameedi
+- Sukhvinder Kaur
+- Matthew Hill
+- Yisong Yue
+- Frances H. Arnold
 https://arxiv.org/abs/1112.5309:
 - Jürgen Schmidhuber
 https://arxiv.org/abs/1509.03580:

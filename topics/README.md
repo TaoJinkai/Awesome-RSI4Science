@@ -8,9 +8,9 @@ The main list is organized by what verifies each round. These pages regroup its 
 - [Computer science and machine learning](cs-ml.md) · 117 entries
 - [Physics](physics.md) · 39 entries
 - [Chemistry](chemistry.md) · 42 entries
-- [Biology](biology.md) · 29 entries
+- [Biology](biology.md) · 33 entries
 - [Materials](materials.md) · 38 entries
-- [Medicine](medicine.md) · 9 entries
+- [Medicine](medicine.md) · 10 entries
 - [Earth sciences](earth.md) · 5 entries
 - [Finance](finance.md) · 43 entries · kept out of the main list
 - [Economics](economics.md) · 8 entries · kept out of the main list
