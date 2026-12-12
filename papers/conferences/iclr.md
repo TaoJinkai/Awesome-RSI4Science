@@ -2,7 +2,7 @@
 
 [All venues](../README.md) · [Main list](../../README.md)
 
-39 papers in this list appeared at ICLR, 2023 to 2026. Newest first; workshop papers and other tracks are marked under the title.
+40 papers in this list appeared at ICLR, 2023 to 2026. Newest first; workshop papers and other tracks are marked under the title.
 
 ## 2026
 
@@ -78,6 +78,8 @@
 - **Lean-STaR**: [Learning to Interleave Thinking and Proving](https://arxiv.org/abs/2407.10040) · [code](https://github.com/Lagooon/LeanSTaR) · [project](https://leanstar.github.io/)<br>
   <sub>listed under [L1 Proof](../../README.md#l1-formally-verified-loops)</sub>
 - **MolLEO**: [Efficient Evolutionary Search Over Chemical Space with Large Language Models](https://arxiv.org/abs/2406.16976) · [code](https://github.com/zoom-wang112358/MOLLEO) · [project](https://molleo.github.io/)<br>
+  <sub>listed under [L2 Execution](../../README.md#l2-executable-and-simulated-loops)</sub>
+- **BioDiscoveryAgent**: [An AI Agent for Designing Genetic Perturbation Experiments](https://arxiv.org/abs/2405.17631) · [code](https://github.com/snap-stanford/BioDiscoveryAgent)<br>
   <sub>listed under [L2 Execution](../../README.md#l2-executable-and-simulated-loops)</sub>
 - ★ **LLM-SR**: [Scientific Equation Discovery via Programming with Large Language Models](https://arxiv.org/abs/2404.18400) · [code](https://github.com/deep-symbolic-mathematics/LLM-SR)<br>
   <sub>listed under [L2 Execution](../../README.md#l2-executable-and-simulated-loops)</sub>

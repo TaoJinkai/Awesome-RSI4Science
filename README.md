@@ -6,7 +6,7 @@
 </picture>
 
 <!-- BEGIN:badge -->
-[![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re) [![Entries](https://img.shields.io/badge/entries-516-2A4A6D?style=flat-square&labelColor=5E574D)](#contents) [![License: CC0](https://img.shields.io/badge/license-CC0-958C7E?style=flat-square&labelColor=5E574D)](LICENSE) [![Last commit](https://img.shields.io/github/last-commit/TaoJinkai/Awesome-RSI4Science?style=flat-square&labelColor=5E574D&color=958C7E)](https://github.com/TaoJinkai/Awesome-RSI4Science/commits/main)
+[![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re) [![Entries](https://img.shields.io/badge/entries-520-2A4A6D?style=flat-square&labelColor=5E574D)](#contents) [![License: CC0](https://img.shields.io/badge/license-CC0-958C7E?style=flat-square&labelColor=5E574D)](LICENSE) [![Last commit](https://img.shields.io/github/last-commit/TaoJinkai/Awesome-RSI4Science?style=flat-square&labelColor=5E574D&color=958C7E)](https://github.com/TaoJinkai/Awesome-RSI4Science/commits/main)
 <!-- END:badge -->
 
 [News](#news) · [Perspective](#perspective) · [Landscape](#landscape) · [Roadmap](roadmap/README.md) · [Papers by venue](papers/README.md) · [Topics](topics/README.md) · [Contributing](#contributing)
@@ -139,7 +139,7 @@ Each annotated system is placed by its loop order, which says what an update cha
 **Fig. 2 | Annotated systems.** **a**, Systems by loop order and primary verifier. Each dot is one system; filled dots mark systems that report gains persisting over at least two rounds and on held-out problems or real outcomes. **b**, Cumulative number of systems by primary verifier and date of first public version. Systems released before 2022 are counted from the start of the axis. Both panels are generated from [`data/papers.yaml`](data/papers.yaml).
 
 <!-- BEGIN:stats -->
-The list currently holds 516 entries: 283 annotated systems, 41 surveys and position papers, 86 benchmarks, 34 precursors, 23 works of theory, forecasting and measurement, and 49 reports of failure modes. Of the systems, 82 report gains that persist across rounds, 18 modify their own improvement procedure (order 2), and 38 are verified primarily by physical experiment.
+The list currently holds 520 entries: 287 annotated systems, 41 surveys and position papers, 86 benchmarks, 34 precursors, 23 works of theory, forecasting and measurement, and 49 reports of failure modes. Of the systems, 84 report gains that persist across rounds, 18 modify their own improvement procedure (order 2), and 40 are verified primarily by physical experiment.
 <!-- END:stats -->
 
 Observations from the current data:
@@ -147,9 +147,9 @@ Observations from the current data:
 <!-- BEGIN:insights -->
 1. Most order-2 systems are evaluated in software. Of 18, 14 rely primarily on execution, benchmarks or simulation (L2); the others are verified by proof (1), experiment (1) or judgment (2).
 2. Self-training on verified output is standard among L1 systems: 36 of 42 retrain on their own verified proofs or programs (order 1).
-3. Most laboratory loops optimize samples rather than the system itself: 29 of 38 L3 systems update only the artifact, and 9 carry learned models or skills into later campaigns.
-4. The share of systems reporting persistent gains differs by verifier: L3 55% (21/38), L2 25% (46/181), L1 26% (11/42), L4 18% (4/22). The L1 figure partly reflects reporting practice, since many provers publish final scores without per-round results.
-5. Few systems update their own verifier (9 of 283); we list verifier co-evolution as [open problem 1](#open-problems).
+3. Most laboratory loops optimize samples rather than the system itself: 31 of 40 L3 systems update only the artifact, and 9 carry learned models or skills into later campaigns.
+4. The share of systems reporting persistent gains differs by verifier: L3 58% (23/40), L2 25% (46/183), L1 26% (11/42), L4 18% (4/22). The L1 figure partly reflects reporting practice, since many provers publish final scores without per-round results.
+5. Few systems update their own verifier (9 of 287); we list verifier co-evolution as [open problem 1](#open-problems).
 <!-- END:insights -->
 
 <sub>Evidence annotations reflect our reading of each paper. To dispute one, please [open an issue](https://github.com/TaoJinkai/Awesome-RSI4Science/issues/new?template=challenge-tag.yml).</sub>
@@ -162,7 +162,7 @@ Observations from the current data:
 |---|---|---|---|---|
 | Order 2 (improver) | 1: Li et al. 2026 | 14: Evo², Self-Harness, Hyperagents, … | 1: LabApprentice | 2: ELITE, RQGM |
 | Order 1 (agent) | 36: SO-RSI, Rocq-MCP-Evolve, AlphaProof, … | 70: Virtual Cell Campaign, EvoSim, LM2LM, … | 8: LabEvolver, SPACESHIP, AutoDNA, … | 10: Rubric Rewards, rStar-Math, PaperGym, … |
-| Order 0 (artifact) | 5: SemiBase, Lehre 2026, Patel et al. 2026, … | 97: MLE Agents, Athanor, Qiushi Kissing Numbers, … | 29: Flex-Cat, A-Lab GPSS, GPT-5 autonomous lab, … | 10: AI co-scientist, Bolzano, AppliedScientist, … |
+| Order 0 (artifact) | 5: SemiBase, Lehre 2026, Patel et al. 2026, … | 99: MLE Agents, Athanor, Qiushi Kissing Numbers, … | 31: Flex-Cat, A-Lab GPSS, GPT-5 autonomous lab, … | 10: AI co-scientist, Bolzano, AppliedScientist, … |
 <!-- END:map-table -->
 
 </details>
@@ -784,6 +784,9 @@ The verifier is program execution, a benchmark or a simulator. Most current self
 - **PiFlow**: [Principle-Aware Scientific Discovery with Multi-Agent Collaboration](https://arxiv.org/abs/2505.15047) · [code](https://github.com/amair-lab/PiFlow)<br>
   Hypothesis search treated as uncertainty reduction guided by scientific principles, with surrogate models as the experiment: discovery efficiency up 31.18-41.73% and solution quality up 12.47-31.72% over prior agents, 5.6x faster.<br>
   <sub>2025-05 · arXiv · Order 0 (artifact) · Improves: Artifact · Loop: closed · Materials · Evidence ○</sub>
+- **PerTurboAgent**: [An LLM-based Agent for Designing Iterative Perturb-Seq Experiments](https://proceedings.mlr.press/v311/hao25b.html)<br>
+  An LLM agent combines expression analysis, biological knowledge and accumulated feedback to select successive gene-perturbation panels, outperforming agent-based and active-learning baselines in retrospective Perturb-seq evaluation.<br>
+  <sub>2025-05 · MLCB 2025 · Order 0 (artifact) · Improves: Artifact, WorldModel · Loop: closed · Bio · Evidence ○</sub>
 - **InternAgent**: [When Agent Becomes the Scientist -- Building Closed-Loop System from Hypothesis to Verification](https://arxiv.org/abs/2505.16938) · [code](https://github.com/InternScience/InternAgent) · [project](https://discovery.intern-ai.org.cn/)<br>
   12 tasks; reaction yield 27.6→35.4% in 12h; enhancer activity 0.65→0.79 in 4h.<br>
   <sub>2025-05 · arXiv · Order 0 (artifact) · Improves: Artifact, Code · Loop: closed · Chem, Bio, CS/ML · Evidence ○</sub>
@@ -814,6 +817,9 @@ The verifier is program execution, a benchmark or a simulator. Most current self
 - **SGA**: [LLM and Simulation as Bilevel Optimizers: A New Paradigm to Advance Physical Scientific Discovery](https://arxiv.org/abs/2405.09783) · [code](https://github.com/PingchuanMa/SGA)<br>
   An LLM proposes discrete hypotheses (constitutive-law equations or molecular structures) and a differentiable simulation fits their continuous parameters; the loop produced laws and molecule designs that differ from human expectations yet hold up on analysis.<br>
   <sub>2024-05 · ICML 2024 · Order 0 (artifact) · Improves: Artifact · Loop: closed · Physics, Chem · Evidence ○</sub>
+- **BioDiscoveryAgent**: [An AI Agent for Designing Genetic Perturbation Experiments](https://arxiv.org/abs/2405.17631) · [code](https://github.com/snap-stanford/BioDiscoveryAgent)<br>
+  An LLM selects successive gene perturbations from accumulated feedback; retrospective evaluation across six datasets reports 21% more relevant hits than Bayesian optimization baselines.<br>
+  <sub>2024-05 · ICLR 2025 · Order 0 (artifact) · Improves: Artifact · Loop: closed · Bio · Evidence ○</sub>
 - **BoxLM**: [Automated Statistical Model Discovery with Language Models](https://arxiv.org/abs/2402.17879)<br>
   An LM proposes probabilistic programs and an LM critic reviews their fit each round: matches Automatic Statistician's test error on six time series and expert Stan models on four real datasets.<br>
   <sub>2024-02 · ICML 2024 · Order 0 (artifact) · Improves: Artifact · Loop: closed · CS/ML · Evidence ○</sub>
@@ -928,9 +934,15 @@ The verifier is a physical experiment run by a robotic or human-operated laborat
 - **ChemAgents**: [A Multiagent-Driven Robotic AI Chemist Enabling Autonomous Chemical Research On Demand](https://doi.org/10.1021/jacs.4c17738) · [code](https://github.com/pic-ai-robotic-chemistry/ChemAgents)<br>
   A robotic chemist directed by a hierarchy of agents on a locally run Llama-3.1-70B completed six experimental tasks, from simple synthesis up to discovering functional materials, then ran photocatalytic reactions in a new robotic lab.<br>
   <sub>2024-07 · JACS 2025 · Order 0 (artifact) · Improves: Artifact, Skills · Loop: closed · Chem, Materials · Evidence ○</sub>
+- **ALDE**: [Active learning-assisted directed evolution](https://doi.org/10.1038/s41467-025-55987-8) · [code](https://github.com/jsunn-y/ALDE)<br>
+  An initial random library and two model-guided wet-lab rounds improved the desired cyclopropanation product yield from 12% to 93%.<br>
+  <sub>2024-07 · Nature Communications 2025 · Order 0 (artifact) · Improves: Artifact, WorldModel · Loop: partial · Bio · Evidence ● (Fig. 3D; Fig. 3E; Fig. 3F; Supplementary Fig. S30b)</sub>
 - **Delocalized SDL**: [Delocalized, asynchronous, closed-loop discovery of organic laser emitters](https://doi.org/10.1126/science.adk9227) · [blog](https://acceleration.utoronto.ca/news/published-in-the-journal-science-new-paper-delocalized-asynchronous-closed-loop-discovery-of-organic-laser-emitters-demonstrates-the-acs-global-leadership-in-self-driving-labs)<br>
   Cloud planner ran closed-loop synthesis and characterization across distributed labs to discover organic laser emitters.<br>
   <sub>2024-05 · Science 2024 · Order 0 (artifact) · Improves: Artifact, WorldModel · Loop: closed · Chem, Materials · Evidence ●</sub>
+- **BATCHIE**: [A Bayesian active learning platform for scalable combination drug screens](https://doi.org/10.1038/s41467-024-55287-7) · [code](https://github.com/tansey-lab/batchie)<br>
+  Bayesian active learning guided 15 rounds of prospective drug-combination screening, sampling about 4% of 1.4 million experiments and predicting unseen responses with Pearson's r = 0.91.<br>
+  <sub>2023-12 · Nature Communications 2025 · Order 0 (artifact) · Improves: Artifact, WorldModel · Loop: partial · Bio, Medicine · Evidence ● (Fig. 3; Supplementary Fig. 3d; Fig. 4e)</sub>
 - **SAMPLE**: [Self-driving laboratories to autonomously navigate the protein fitness landscape](https://doi.org/10.1038/s44286-023-00002-4) · [blog](https://www.glbrc.org/news/self-driving-lab-speeds-protein-discovery-process)<br>
   Four autonomous agents each converged on glycoside hydrolases at least 12 °C more thermostable than the start.<br>
   <sub>2023-05 · Nature Chemical Engineering 2024 · Order 0 (artifact) · Improves: Artifact, WorldModel · Loop: closed · Bio · Evidence ● (Fig. 3a; Fig. 5a)</sub>

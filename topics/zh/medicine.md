@@ -2,7 +2,7 @@
 
 [全部主题](README.md) · [主列表](../../README_zh.md) · [English](../medicine.md)
 
-[主列表](../../README_zh.md)中有 9 条标注为医学。这里按主要验证器分组，先列标志性工作，其余按时间由新到旧。标注了多个领域的条目会出现在每个对应的页面上。
+[主列表](../../README_zh.md)中有 10 条标注为医学。这里按主要验证器分组，先列标志性工作，其余按时间由新到旧。标注了多个领域的条目会出现在每个对应的页面上。
 
 ## L2：可执行与仿真循环
 
@@ -27,6 +27,9 @@
 - **The Virtual Lab**: [The Virtual Lab of AI agents designs new SARS-CoV-2 nanobodies](https://doi.org/10.1038/s41586-025-09442-9) · [代码](https://github.com/zou-group/virtual-lab) · [博客](https://med.stanford.edu/news/all-news/2025/07/virtual-scientist.html)<br>
   智能体团队自建设计流程，设计出 92 个纳米抗体；其中两个能结合 JN.1/KP.3 及原始刺突蛋白。<br>
   <sub>2024-11 · Nature 2025 · 0 阶（产物） · 改进：产物、代码/框架 · 开环 · 生物、医学 · 证据 ○</sub>
+- **BATCHIE**: [A Bayesian active learning platform for scalable combination drug screens](https://doi.org/10.1038/s41467-024-55287-7) · [代码](https://github.com/tansey-lab/batchie)<br>
+  贝叶斯主动学习指导了 15 轮前瞻性药物组合筛选，测试约 140 万种实验组合中的 4%，对未见组合反应的预测与实测值的 Pearson 相关系数为 0.91。<br>
+  <sub>2023-12 · Nature Communications 2025 · 0 阶（产物） · 改进：产物、世界模型 · 半闭环 · 生物、医学 · 证据 ●（图 3；补充图 3d；图 4e）</sub>
 - **Eve**: [Cheaper faster drug development validated by the repositioning of drugs against neglected tropical diseases](https://doi.org/10.1098/rsif.2014.1289) · [博客](https://www.manchester.ac.uk/about/news/robot-scientist-eve-could-boost-search-for-new-drugs/)<br>
   以 QSAR 学习驱动的筛选循环在经济性上胜过常规筛选；发现 TNP-470 抑制间日疟原虫 DHFR。<br>
   <sub>2015-03 · J. R. Soc. Interface 2015 · 0 阶（产物） · 改进：产物、世界模型 · 闭环 · 生物、医学 · 证据 ●（图 7；图 8）</sub>

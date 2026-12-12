@@ -2,7 +2,7 @@
 
 [全部主题](README.md) · [主列表](../../README_zh.md) · [English](../biology.md)
 
-[主列表](../../README_zh.md)中有 29 条标注为生物。这里按主要验证器分组，先列标志性工作，其余按时间由新到旧。标注了多个领域的条目会出现在每个对应的页面上。
+[主列表](../../README_zh.md)中有 33 条标注为生物。这里按主要验证器分组，先列标志性工作，其余按时间由新到旧。标注了多个领域的条目会出现在每个对应的页面上。
 
 ## L2：可执行与仿真循环
 
@@ -48,9 +48,15 @@
 - **STELLA**: [Self-Evolving LLM Agent for Biomedical Research](https://arxiv.org/abs/2507.02004) · [代码](https://github.com/zaixizhang/STELLA) · [主页](https://stella-agent.app/)<br>
   随经验积累，HLE 生物医学准确率接近翻倍（约 26%）；LAB-Bench DBQA 54%，LitQA 63%。<br>
   <sub>2025-07 · arXiv · 1 阶（智能体） · 改进：提示/策略、技能/工具 · 闭环 · 生物 · 证据 ○</sub>
+- **PerTurboAgent**: [An LLM-based Agent for Designing Iterative Perturb-Seq Experiments](https://proceedings.mlr.press/v311/hao25b.html)<br>
+  LLM 智能体结合表达分析、生物学知识和累计反馈，逐轮选择基因扰动集合，在 Perturb-seq 回溯评估中优于智能体与主动学习基线。<br>
+  <sub>2025-05 · MLCB 2025 · 0 阶（产物） · 改进：产物、世界模型 · 闭环 · 生物 · 证据 ○</sub>
 - **InternAgent**: [When Agent Becomes the Scientist -- Building Closed-Loop System from Hypothesis to Verification](https://arxiv.org/abs/2505.16938) · [代码](https://github.com/InternScience/InternAgent) · [主页](https://discovery.intern-ai.org.cn/)<br>
   12 个任务；反应产率 12 小时内 27.6%→35.4%；增强子活性 4 小时内 0.65→0.79。<br>
   <sub>2025-05 · arXiv · 0 阶（产物） · 改进：产物、代码/框架 · 闭环 · 化学、生物、CS/ML · 证据 ○</sub>
+- **BioDiscoveryAgent**: [An AI Agent for Designing Genetic Perturbation Experiments](https://arxiv.org/abs/2405.17631) · [代码](https://github.com/snap-stanford/BioDiscoveryAgent)<br>
+  LLM 根据累计反馈逐轮选择基因扰动；在六个数据集的回溯评估中，相比贝叶斯优化基线，相关命中数量平均增加 21%。<br>
+  <sub>2024-05 · ICLR 2025 · 0 阶（产物） · 改进：产物 · 闭环 · 生物 · 证据 ○</sub>
 
 ## L3：实验室循环
 
@@ -81,6 +87,12 @@
 - **The Virtual Lab**: [The Virtual Lab of AI agents designs new SARS-CoV-2 nanobodies](https://doi.org/10.1038/s41586-025-09442-9) · [代码](https://github.com/zou-group/virtual-lab) · [博客](https://med.stanford.edu/news/all-news/2025/07/virtual-scientist.html)<br>
   智能体团队自建设计流程，设计出 92 个纳米抗体；其中两个能结合 JN.1/KP.3 及原始刺突蛋白。<br>
   <sub>2024-11 · Nature 2025 · 0 阶（产物） · 改进：产物、代码/框架 · 开环 · 生物、医学 · 证据 ○</sub>
+- **ALDE**: [Active learning-assisted directed evolution](https://doi.org/10.1038/s41467-025-55987-8) · [代码](https://github.com/jsunn-y/ALDE)<br>
+  从初始随机蛋白质变体库出发，经过两轮模型指导的湿实验，将目标环丙烷化产物的收率从 12% 提高至 93%。<br>
+  <sub>2024-07 · Nature Communications 2025 · 0 阶（产物） · 改进：产物、世界模型 · 半闭环 · 生物 · 证据 ●（图 3D；图 3E；图 3F；补充图 S30b）</sub>
+- **BATCHIE**: [A Bayesian active learning platform for scalable combination drug screens](https://doi.org/10.1038/s41467-024-55287-7) · [代码](https://github.com/tansey-lab/batchie)<br>
+  贝叶斯主动学习指导了 15 轮前瞻性药物组合筛选，测试约 140 万种实验组合中的 4%，对未见组合反应的预测与实测值的 Pearson 相关系数为 0.91。<br>
+  <sub>2023-12 · Nature Communications 2025 · 0 阶（产物） · 改进：产物、世界模型 · 半闭环 · 生物、医学 · 证据 ●（图 3；补充图 3d；图 4e）</sub>
 - **SAMPLE**: [Self-driving laboratories to autonomously navigate the protein fitness landscape](https://doi.org/10.1038/s44286-023-00002-4) · [博客](https://www.glbrc.org/news/self-driving-lab-speeds-protein-discovery-process)<br>
   四个自主智能体都收敛到比起点耐热至少 12 °C 的糖苷水解酶。<br>
   <sub>2023-05 · Nature Chemical Engineering 2024 · 0 阶（产物） · 改进：产物、世界模型 · 闭环 · 生物 · 证据 ●（图 3a；图 5a）</sub>

@@ -500,6 +500,7 @@ CONFERENCES = [  # slug, display name, pattern; first match wins
     ("naacl", "NAACL", r"\bNAACL\b"), ("eacl", "EACL", r"\bEACL\b"), ("aacl", "AACL", r"\bAACL\b"),
     ("aaai", "AAAI", r"\bAAAI\b"), ("ijcai", "IJCAI", r"\bIJCAI\b"), ("kdd", "KDD", r"\bKDD\b"),
     ("aistats", "AISTATS", r"\bAISTATS\b"), ("uai", "UAI", r"\bUAI\b"), ("aamas", "AAMAS", r"\bAAMAS\b"),
+    ("mlcb", "MLCB", r"\bMLCB\b"),
     ("cvpr", "CVPR", r"\bCVPR\b"), ("iccv", "ICCV", r"\bICCV\b"), ("eccv", "ECCV", r"\bECCV\b"),
     ("corl", "CoRL", r"\bCoRL\b"), ("icra", "ICRA", r"\bICRA\b"), ("rss", "RSS", r"\bRSS\b"),
     ("sigir", "SIGIR", r"\bSIGIR \d{4}"), ("itp", "ITP", r"\bITP\b"), ("ijcar", "IJCAR", r"\bIJCAR\b"),

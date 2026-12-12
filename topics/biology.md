@@ -2,7 +2,7 @@
 
 [All topics](README.md) · [Main list](../README.md) · [中文](zh/biology.md)
 
-29 entries in the [main list](../README.md) are tagged Biology. They are grouped here by primary verifier, landmarks first and the rest newest first. An entry tagged with several domains appears on each of their pages.
+33 entries in the [main list](../README.md) are tagged Biology. They are grouped here by primary verifier, landmarks first and the rest newest first. An entry tagged with several domains appears on each of their pages.
 
 ## L2: Executable and simulated loops
 
@@ -48,9 +48,15 @@
 - **STELLA**: [Self-Evolving LLM Agent for Biomedical Research](https://arxiv.org/abs/2507.02004) · [code](https://github.com/zaixizhang/STELLA) · [project](https://stella-agent.app/)<br>
   HLE-Biomedicine accuracy nearly doubles with experience (~26%); LAB-Bench DBQA 54%, LitQA 63%.<br>
   <sub>2025-07 · arXiv · Order 1 (agent) · Improves: Prompt, Skills · Loop: closed · Bio · Evidence ○</sub>
+- **PerTurboAgent**: [An LLM-based Agent for Designing Iterative Perturb-Seq Experiments](https://proceedings.mlr.press/v311/hao25b.html)<br>
+  An LLM agent combines expression analysis, biological knowledge and accumulated feedback to select successive gene-perturbation panels, outperforming agent-based and active-learning baselines in retrospective Perturb-seq evaluation.<br>
+  <sub>2025-05 · MLCB 2025 · Order 0 (artifact) · Improves: Artifact, WorldModel · Loop: closed · Bio · Evidence ○</sub>
 - **InternAgent**: [When Agent Becomes the Scientist -- Building Closed-Loop System from Hypothesis to Verification](https://arxiv.org/abs/2505.16938) · [code](https://github.com/InternScience/InternAgent) · [project](https://discovery.intern-ai.org.cn/)<br>
   12 tasks; reaction yield 27.6→35.4% in 12h; enhancer activity 0.65→0.79 in 4h.<br>
   <sub>2025-05 · arXiv · Order 0 (artifact) · Improves: Artifact, Code · Loop: closed · Chem, Bio, CS/ML · Evidence ○</sub>
+- **BioDiscoveryAgent**: [An AI Agent for Designing Genetic Perturbation Experiments](https://arxiv.org/abs/2405.17631) · [code](https://github.com/snap-stanford/BioDiscoveryAgent)<br>
+  An LLM selects successive gene perturbations from accumulated feedback; retrospective evaluation across six datasets reports 21% more relevant hits than Bayesian optimization baselines.<br>
+  <sub>2024-05 · ICLR 2025 · Order 0 (artifact) · Improves: Artifact · Loop: closed · Bio · Evidence ○</sub>
 
 ## L3: Laboratory loops
 
@@ -81,6 +87,12 @@
 - **The Virtual Lab**: [The Virtual Lab of AI agents designs new SARS-CoV-2 nanobodies](https://doi.org/10.1038/s41586-025-09442-9) · [code](https://github.com/zou-group/virtual-lab) · [blog](https://med.stanford.edu/news/all-news/2025/07/virtual-scientist.html)<br>
   Agent team built its own design pipeline and 92 nanobodies; two bound JN.1/KP.3 and ancestral spike.<br>
   <sub>2024-11 · Nature 2025 · Order 0 (artifact) · Improves: Artifact, Code · Loop: open · Bio, Medicine · Evidence ○</sub>
+- **ALDE**: [Active learning-assisted directed evolution](https://doi.org/10.1038/s41467-025-55987-8) · [code](https://github.com/jsunn-y/ALDE)<br>
+  An initial random library and two model-guided wet-lab rounds improved the desired cyclopropanation product yield from 12% to 93%.<br>
+  <sub>2024-07 · Nature Communications 2025 · Order 0 (artifact) · Improves: Artifact, WorldModel · Loop: partial · Bio · Evidence ● (Fig. 3D; Fig. 3E; Fig. 3F; Supplementary Fig. S30b)</sub>
+- **BATCHIE**: [A Bayesian active learning platform for scalable combination drug screens](https://doi.org/10.1038/s41467-024-55287-7) · [code](https://github.com/tansey-lab/batchie)<br>
+  Bayesian active learning guided 15 rounds of prospective drug-combination screening, sampling about 4% of 1.4 million experiments and predicting unseen responses with Pearson's r = 0.91.<br>
+  <sub>2023-12 · Nature Communications 2025 · Order 0 (artifact) · Improves: Artifact, WorldModel · Loop: partial · Bio, Medicine · Evidence ● (Fig. 3; Supplementary Fig. 3d; Fig. 4e)</sub>
 - **SAMPLE**: [Self-driving laboratories to autonomously navigate the protein fitness landscape](https://doi.org/10.1038/s44286-023-00002-4) · [blog](https://www.glbrc.org/news/self-driving-lab-speeds-protein-discovery-process)<br>
   Four autonomous agents each converged on glycoside hydrolases at least 12 °C more thermostable than the start.<br>
   <sub>2023-05 · Nature Chemical Engineering 2024 · Order 0 (artifact) · Improves: Artifact, WorldModel · Loop: closed · Bio · Evidence ● (Fig. 3a; Fig. 5a)</sub>
