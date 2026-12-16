@@ -9,6 +9,13 @@
 [![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re) [![Entries](https://img.shields.io/badge/entries-520-2A4A6D?style=flat-square&labelColor=5E574D)](#contents) [![License: CC0](https://img.shields.io/badge/license-CC0-958C7E?style=flat-square&labelColor=5E574D)](LICENSE) [![Last commit](https://img.shields.io/github/last-commit/TaoJinkai/Awesome-RSI4Science?style=flat-square&labelColor=5E574D&color=958C7E)](https://github.com/TaoJinkai/Awesome-RSI4Science/commits/main)
 <!-- END:badge -->
 
+<a href="https://trendshift.io/repositories/399331?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-399331" target="_blank" rel="noopener noreferrer">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://trendshift.io/api/badge/trendshift/repositories/399331/daily?language=TeX&amp;theme=dark"/>
+    <img src="https://trendshift.io/api/badge/trendshift/repositories/399331/daily?language=TeX" alt="TaoJinkai%2FAwesome-RSI4Science | Trendshift" width="250" height="55"/>
+  </picture>
+</a>
+
 [News](#news) · [Perspective](#perspective) · [Landscape](#landscape) · [Roadmap](roadmap/README.md) · [Papers by venue](papers/README.md) · [Topics](topics/README.md) · [Contributing](#contributing)
 
 **English** · [中文](README_zh.md)
