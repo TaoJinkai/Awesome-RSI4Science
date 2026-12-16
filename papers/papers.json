@@ -1216,6 +1216,27 @@
   "main_list": true
  },
  {
+  "name": "AutoResearch Moment",
+  "title": "The AutoResearch Moment: From Experimenter to Research Director",
+  "date": "2026-03",
+  "venue": "Preprints.org (not peer-reviewed)",
+  "paper": "https://doi.org/10.20944/preprints202603.1329.v1",
+  "section": "surveys",
+  "focus": "Position that in automated research the human role moves from experimenter to research director",
+  "focus_zh": "立场：在自动化研究中，人的角色从实验者转为研究主管",
+  "key_result": "Argues that the unit of accountability shifts from a successful run to an admissible claim; proposes a minimum artifact set (objective sheet, program boundaries, discovery trace, verification ledger, provenance bundle, role map) for evaluating automated research.",
+  "key_result_zh": "认为问责单位从一次成功的运行转为可被接受的结论；提出评估自动化研究的最小产物集（目标说明、程序边界、发现轨迹、验证账本、来源包、角色分工）。",
+  "authors": [
+   "Chaoyue He",
+   "Xin Zhou",
+   "Di Wang",
+   "Hong Xu",
+   "Wei Liu",
+   "Chunyan Miao"
+  ],
+  "main_list": true
+ },
+ {
   "name": "Polu et al. 2022",
   "title": "Formal Mathematics Statement Curriculum Learning",
   "date": "2022-02",
