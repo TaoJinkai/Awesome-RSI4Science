@@ -577,6 +577,18 @@
   key_result: "Argues that auto-research needs a cheap, dense progress signal to steer search, as coverage does in fuzzing, and final validation on evidence shielded from adaptive reuse to limit false discoveries; illustrated with a toy physics simulation"
   key_result_zh: "认为自动科研需要像模糊测试中的覆盖率那样廉价而密集的进展信号来引导搜索，最终验证则要使用未被反复调用的证据，以减少虚假发现；以一个模拟物理的小例子说明"
 
+- name: "AutoResearch Moment"
+  title: "The AutoResearch Moment: From Experimenter to Research Director"
+  date: 2026-03
+  venue: "Preprints.org (not peer-reviewed)"
+  paper: "https://doi.org/10.20944/preprints202603.1329.v1"
+  code: null
+  section: "surveys"
+  focus: "Position that in automated research the human role moves from experimenter to research director"
+  focus_zh: "立场：在自动化研究中，人的角色从实验者转为研究主管"
+  key_result: "Argues that the unit of accountability shifts from a successful run to an admissible claim; proposes a minimum artifact set (objective sheet, program boundaries, discovery trace, verification ledger, provenance bundle, role map) for evaluating automated research."
+  key_result_zh: "认为问责单位从一次成功的运行转为可被接受的结论；提出评估自动化研究的最小产物集（目标说明、程序边界、发现轨迹、验证账本、来源包、角色分工）。"
+
 
 # ============================================================================
 # L1 · Formally verified loops

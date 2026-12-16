@@ -6,7 +6,7 @@
 </picture>
 
 <!-- BEGIN:badge -->
-[![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re) [![Entries](https://img.shields.io/badge/entries-520-2A4A6D?style=flat-square&labelColor=5E574D)](#contents) [![License: CC0](https://img.shields.io/badge/license-CC0-958C7E?style=flat-square&labelColor=5E574D)](LICENSE) [![Last commit](https://img.shields.io/github/last-commit/TaoJinkai/Awesome-RSI4Science?style=flat-square&labelColor=5E574D&color=958C7E)](https://github.com/TaoJinkai/Awesome-RSI4Science/commits/main)
+[![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re) [![Entries](https://img.shields.io/badge/entries-521-2A4A6D?style=flat-square&labelColor=5E574D)](#contents) [![License: CC0](https://img.shields.io/badge/license-CC0-958C7E?style=flat-square&labelColor=5E574D)](LICENSE) [![Last commit](https://img.shields.io/github/last-commit/TaoJinkai/Awesome-RSI4Science?style=flat-square&labelColor=5E574D&color=958C7E)](https://github.com/TaoJinkai/Awesome-RSI4Science/commits/main)
 <!-- END:badge -->
 
 [News](#news) · [Perspective](#perspective) · [Landscape](#landscape) · [Roadmap](roadmap/README.md) · [Papers by venue](papers/README.md) · [Topics](topics/README.md) · [Contributing](#contributing)
@@ -139,7 +139,7 @@ Each annotated system is placed by its loop order, which says what an update cha
 **Fig. 2 | Annotated systems.** **a**, Systems by loop order and primary verifier. Each dot is one system; filled dots mark systems that report gains persisting over at least two rounds and on held-out problems or real outcomes. **b**, Cumulative number of systems by primary verifier and date of first public version. Systems released before 2022 are counted from the start of the axis. Both panels are generated from [`data/papers.yaml`](data/papers.yaml).
 
 <!-- BEGIN:stats -->
-The list currently holds 520 entries: 287 annotated systems, 41 surveys and position papers, 86 benchmarks, 34 precursors, 23 works of theory, forecasting and measurement, and 49 reports of failure modes. Of the systems, 84 report gains that persist across rounds, 18 modify their own improvement procedure (order 2), and 40 are verified primarily by physical experiment.
+The list currently holds 521 entries: 287 annotated systems, 42 surveys and position papers, 86 benchmarks, 34 precursors, 23 works of theory, forecasting and measurement, and 49 reports of failure modes. Of the systems, 84 report gains that persist across rounds, 18 modify their own improvement procedure (order 2), and 40 are verified primarily by physical experiment.
 <!-- END:stats -->
 
 Observations from the current data:
@@ -1772,6 +1772,9 @@ Whether self-improvement accelerates depends on its returns: how much further im
 - [Evolvable AI: Threats of a new major transition in evolution](https://doi.org/10.1073/pnas.2527700123)<br>
   *How self-improving AI could come to evolve by natural selection, and how to keep that in check.* Separates 'breeder' settings, where people set fitness and control copying, from 'ecosystem' settings where selection arises on its own and favours cheating and deception; proposes gating replication and reshaping selection pressures.<br>
   <sub>2026-04 · PNAS 2026</sub>
+- [The AutoResearch Moment: From Experimenter to Research Director](https://doi.org/10.20944/preprints202603.1329.v1)<br>
+  *Position that in automated research the human role moves from experimenter to research director.* Argues that the unit of accountability shifts from a successful run to an admissible claim; proposes a minimum artifact set (objective sheet, program boundaries, discovery trace, verification ledger, provenance bundle, role map) for evaluating automated research.<br>
+  <sub>2026-03 · Preprints.org (not peer-reviewed)</sub>
 - [AI Researchers' Views on Automating AI R&D and Intelligence Explosions](https://arxiv.org/abs/2603.03338) · [blog](https://attacksurfaceai.substack.com/p/what-to-do-when-ai-builds-its-own)<br>
   *Expert interviews on automated AI R&D and recursive improvement.* 20 of 25 frontier-lab and academic researchers rank automating AI research among the most severe, urgent risks; nearly all favor transparency-based mitigations.<br>
   <sub>2026-02 · arXiv</sub>

@@ -6,7 +6,7 @@
 </picture>
 
 <!-- BEGIN:badge -->
-[![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re) [![Entries](https://img.shields.io/badge/%E6%9D%A1%E7%9B%AE-520-2A4A6D?style=flat-square&labelColor=5E574D)](#目录) [![License: CC0](https://img.shields.io/badge/license-CC0-958C7E?style=flat-square&labelColor=5E574D)](LICENSE) [![Last commit](https://img.shields.io/github/last-commit/TaoJinkai/Awesome-RSI4Science?style=flat-square&labelColor=5E574D&color=958C7E)](https://github.com/TaoJinkai/Awesome-RSI4Science/commits/main)
+[![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re) [![Entries](https://img.shields.io/badge/%E6%9D%A1%E7%9B%AE-521-2A4A6D?style=flat-square&labelColor=5E574D)](#目录) [![License: CC0](https://img.shields.io/badge/license-CC0-958C7E?style=flat-square&labelColor=5E574D)](LICENSE) [![Last commit](https://img.shields.io/github/last-commit/TaoJinkai/Awesome-RSI4Science?style=flat-square&labelColor=5E574D&color=958C7E)](https://github.com/TaoJinkai/Awesome-RSI4Science/commits/main)
 <!-- END:badge -->
 
 [动态](#动态) · [观点](#观点) · [全景](#全景) · [路线图](roadmap/zh/README.md) · [按会议与期刊浏览论文](papers/README.md) · [按领域浏览](topics/zh/README.md) · [参与贡献](#参与贡献)
@@ -139,7 +139,7 @@
 **图 2 | 已标注系统。** **a**，按循环阶数和主要验证器划分的系统。每个点代表一个系统；实心点表示该系统报告了至少两轮持续、且在未见问题或真实结果上成立的提升。**b**，按主要验证器和首个公开版本日期统计的系统数量累计；2022 年以前发布的系统计入起点。两幅图均由 [`data/papers.yaml`](data/papers.yaml) 生成。
 
 <!-- BEGIN:stats -->
-目前共收录 520 条：已标注系统 287 个，综述与立场论文 41 篇，基准 86 个，前身工作 34 篇，理论、预测与测量 23 篇，失效模式报告 49 篇。系统中，84 个报告了跨轮次持续的提升，18 个会修改自身的改进流程（2 阶），40 个主要由物理实验验证。
+目前共收录 521 条：已标注系统 287 个，综述与立场论文 42 篇，基准 86 个，前身工作 34 篇，理论、预测与测量 23 篇，失效模式报告 49 篇。系统中，84 个报告了跨轮次持续的提升，18 个会修改自身的改进流程（2 阶），40 个主要由物理实验验证。
 <!-- END:stats -->
 
 基于当前数据的观察：
@@ -1772,6 +1772,9 @@ AlphaProof 用自己找到的证明重新训练自身权重（1 阶），各轮�
 - [Evolvable AI: Threats of a new major transition in evolution](https://doi.org/10.1073/pnas.2527700123)<br>
   主题：自我改进的 AI 何以走向自然选择式的演化，以及如何加以约束。区分「育种」情形（由人设定适应度并控制复制）与「生态系统」情形（选择自发产生，偏向作弊与欺骗）；建议限制复制，并重塑选择压力，使欺骗和失控不占优势。<br>
   <sub>2026-04 · PNAS 2026</sub>
+- [The AutoResearch Moment: From Experimenter to Research Director](https://doi.org/10.20944/preprints202603.1329.v1)<br>
+  主题：立场：在自动化研究中，人的角色从实验者转为研究主管。认为问责单位从一次成功的运行转为可被接受的结论；提出评估自动化研究的最小产物集（目标说明、程序边界、发现轨迹、验证账本、来源包、角色分工）。<br>
+  <sub>2026-03 · Preprints.org (not peer-reviewed)</sub>
 - [AI Researchers' Views on Automating AI R&D and Intelligence Explosions](https://arxiv.org/abs/2603.03338) · [博客](https://attacksurfaceai.substack.com/p/what-to-do-when-ai-builds-its-own)<br>
   主题：专家访谈：自动化 AI 研发与智能爆炸。25 位前沿实验室和学术界研究者中 20 位把自动化 AI 研究列为最严重、最紧迫的风险之一，几乎都支持以透明为主的缓解措施。<br>
   <sub>2026-02 · arXiv</sub>
