@@ -2,7 +2,7 @@
 
 [全部主题](README.md) · [主列表](../../README_zh.md) · [English](../math.md)
 
-[主列表](../../README_zh.md)中有 102 条标注为数学。这里按主要验证器分组，先列标志性工作，其余按时间由新到旧。标注了多个领域的条目会出现在每个对应的页面上。
+[主列表](../../README_zh.md)中有 103 条标注为数学。这里按主要验证器分组，先列标志性工作，其余按时间由新到旧。标注了多个领域的条目会出现在每个对应的页面上。
 
 ## L1：形式化验证循环
 
@@ -264,6 +264,9 @@
 - **PSL**: [Progressive Self-Learning for Domain Adaptation on Symbolic Regression of Integer Sequences](https://doi.org/10.1609/aaai.v39i2.32162)<br>
   每轮把在 OEIS 目标序列上验证正确的公式加回训练数据；优于此前的整数序列符号回归方法。<br>
   <sub>2025-04 · AAAI 2025 · 1 阶（智能体） · 改进：权重 · 闭环 · 数学 · 证据 ○</sub>
+- **OptimAI**: [Optimization from Natural Language Using LLM-Powered AI Agents](https://arxiv.org/abs/2504.16918)<br>
+  从自然语言描述出发，自动建模并求解优化问题。在 NLP4LP 上准确率 88.1%（此前最好 71.6%），在 Optibench 上 82.3%。<br>
+  <sub>2025-04 · arXiv · 0 阶（产物） · 改进：产物 · 闭环 · 数学、CS/ML · 证据 ○</sub>
 - **EvoTune**: [Algorithm Discovery With LLMs: Evolutionary Search Meets Reinforcement Learning](https://arxiv.org/abs/2504.05108) · [代码](https://github.com/CLAIRE-Labo/EvoTune) · [主页](https://claire-labo.github.io/EvoTune/)<br>
   用强化学习在自身发现上微调驱动 FunSearch 式进化搜索的 LLM：用 1–3.8B 模型，在留出的装箱、旅行商和 flatpack 实例上均优于 FunSearch（如最优性差距 3.77→3.21）。<br>
   <sub>2025-04 · COLM 2025 · 1 阶（智能体） · 改进：权重 · 闭环 · CS/ML、数学 · 证据 ●（表 1；图 2）</sub>

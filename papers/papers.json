@@ -2946,6 +2946,37 @@
   "main_list": true
  },
  {
+  "name": "OptimAI",
+  "title": "OptimAI: Optimization from Natural Language Using LLM-Powered AI Agents",
+  "date": "2025-04",
+  "venue": "arXiv",
+  "paper": "https://arxiv.org/abs/2504.16918",
+  "section": "l2",
+  "theme": "math",
+  "order": 0,
+  "improves": [
+   "Artifact"
+  ],
+  "verifier": [
+   "L2"
+  ],
+  "loop": "closed",
+  "domain": [
+   "Math",
+   "CS/ML"
+  ],
+  "evidence": "yellow",
+  "key_result": "Formulator, planner, coder, critic, and verifier agents model and solve optimization problems from natural language with UCB candidate scheduling; reaches 88.1% accuracy on NLP4LP (previous best 71.6%) and 82.3% on Optibench",
+  "key_result_zh": "从自然语言描述出发，自动建模并求解优化问题。在 NLP4LP 上准确率 88.1%（此前最好 71.6%），在 Optibench 上 82.3%。",
+  "authors": [
+   "Raghav Thind",
+   "Youran Sun",
+   "Ling Liang",
+   "Haizhao Yang"
+  ],
+  "main_list": true
+ },
+ {
   "name": "AutoNumerics",
   "title": "AutoNumerics: An Autonomous, PDE-Agnostic Multi-Agent Pipeline for Scientific Computing",
   "date": "2026-02",

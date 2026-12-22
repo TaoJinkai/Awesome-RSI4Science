@@ -1358,6 +1358,22 @@
   key_result: "Proposer and reviewer agents grow research states (equation, reasoning, evidence, review) under Monte Carlo tree search; recovers all nine hand-picked hard problems, including three cp3-bench equations that none of twelve published systems had solved"
   key_result_zh: "提出者与评审者两个 agent 在蒙特卡洛树搜索中逐步完善研究状态（方程、推理、证据和评审）；挑选的 9 道难题全部还原，其中 3 道 cp3-bench 题此前 12 个已发表系统都没有解出"
 
+- name: "OptimAI"
+  title: "OptimAI: Optimization from Natural Language Using LLM-Powered AI Agents"
+  date: 2025-04
+  venue: "arXiv"
+  paper: "https://arxiv.org/abs/2504.16918"
+  section: "l2"
+  theme: "math"
+  order: 0
+  improves: [Artifact]
+  verifier: [L2]
+  loop: "closed"
+  domain: [Math, CS/ML]
+  evidence: "yellow"
+  key_result: "Formulator, planner, coder, critic, and verifier agents model and solve optimization problems from natural language with UCB candidate scheduling; reaches 88.1% accuracy on NLP4LP (previous best 71.6%) and 82.3% on Optibench"
+  key_result_zh: "从自然语言描述出发，自动建模并求解优化问题。在 NLP4LP 上准确率 88.1%（此前最好 71.6%），在 Optibench 上 82.3%。"
+
 - name: "AutoNumerics"
   title: "AutoNumerics: An Autonomous, PDE-Agnostic Multi-Agent Pipeline for Scientific Computing"
   date: 2026-02
