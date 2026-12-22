@@ -6,7 +6,7 @@
 </picture>
 
 <!-- BEGIN:badge -->
-[![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re) [![Entries](https://img.shields.io/badge/entries-520-2A4A6D?style=flat-square&labelColor=5E574D)](#contents) [![License: CC0](https://img.shields.io/badge/license-CC0-958C7E?style=flat-square&labelColor=5E574D)](LICENSE) [![Last commit](https://img.shields.io/github/last-commit/TaoJinkai/Awesome-RSI4Science?style=flat-square&labelColor=5E574D&color=958C7E)](https://github.com/TaoJinkai/Awesome-RSI4Science/commits/main)
+[![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re) [![Entries](https://img.shields.io/badge/entries-521-2A4A6D?style=flat-square&labelColor=5E574D)](#contents) [![License: CC0](https://img.shields.io/badge/license-CC0-958C7E?style=flat-square&labelColor=5E574D)](LICENSE) [![Last commit](https://img.shields.io/github/last-commit/TaoJinkai/Awesome-RSI4Science?style=flat-square&labelColor=5E574D&color=958C7E)](https://github.com/TaoJinkai/Awesome-RSI4Science/commits/main)
 <!-- END:badge -->
 
 <a href="https://trendshift.io/repositories/399331?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-399331" target="_blank" rel="noopener noreferrer">
@@ -146,7 +146,7 @@ Each annotated system is placed by its loop order, which says what an update cha
 **Fig. 2 | Annotated systems.** **a**, Systems by loop order and primary verifier. Each dot is one system; filled dots mark systems that report gains persisting over at least two rounds and on held-out problems or real outcomes. **b**, Cumulative number of systems by primary verifier and date of first public version. Systems released before 2022 are counted from the start of the axis. Both panels are generated from [`data/papers.yaml`](data/papers.yaml).
 
 <!-- BEGIN:stats -->
-The list currently holds 520 entries: 287 annotated systems, 41 surveys and position papers, 86 benchmarks, 34 precursors, 23 works of theory, forecasting and measurement, and 49 reports of failure modes. Of the systems, 84 report gains that persist across rounds, 18 modify their own improvement procedure (order 2), and 40 are verified primarily by physical experiment.
+The list currently holds 521 entries: 288 annotated systems, 41 surveys and position papers, 86 benchmarks, 34 precursors, 23 works of theory, forecasting and measurement, and 49 reports of failure modes. Of the systems, 84 report gains that persist across rounds, 18 modify their own improvement procedure (order 2), and 40 are verified primarily by physical experiment.
 <!-- END:stats -->
 
 Observations from the current data:
@@ -155,8 +155,8 @@ Observations from the current data:
 1. Most order-2 systems are evaluated in software. Of 18, 14 rely primarily on execution, benchmarks or simulation (L2); the others are verified by proof (1), experiment (1) or judgment (2).
 2. Self-training on verified output is standard among L1 systems: 36 of 42 retrain on their own verified proofs or programs (order 1).
 3. Most laboratory loops optimize samples rather than the system itself: 31 of 40 L3 systems update only the artifact, and 9 carry learned models or skills into later campaigns.
-4. The share of systems reporting persistent gains differs by verifier: L3 58% (23/40), L2 25% (46/183), L1 26% (11/42), L4 18% (4/22). The L1 figure partly reflects reporting practice, since many provers publish final scores without per-round results.
-5. Few systems update their own verifier (9 of 287); we list verifier co-evolution as [open problem 1](#open-problems).
+4. The share of systems reporting persistent gains differs by verifier: L3 58% (23/40), L2 25% (46/184), L1 26% (11/42), L4 18% (4/22). The L1 figure partly reflects reporting practice, since many provers publish final scores without per-round results.
+5. Few systems update their own verifier (9 of 288); we list verifier co-evolution as [open problem 1](#open-problems).
 <!-- END:insights -->
 
 <sub>Evidence annotations reflect our reading of each paper. To dispute one, please [open an issue](https://github.com/TaoJinkai/Awesome-RSI4Science/issues/new?template=challenge-tag.yml).</sub>
@@ -169,7 +169,7 @@ Observations from the current data:
 |---|---|---|---|---|
 | Order 2 (improver) | 1: Li et al. 2026 | 14: Evo², Self-Harness, Hyperagents, … | 1: LabApprentice | 2: ELITE, RQGM |
 | Order 1 (agent) | 36: SO-RSI, Rocq-MCP-Evolve, AlphaProof, … | 70: Virtual Cell Campaign, EvoSim, LM2LM, … | 8: LabEvolver, SPACESHIP, AutoDNA, … | 10: Rubric Rewards, rStar-Math, PaperGym, … |
-| Order 0 (artifact) | 5: SemiBase, Lehre 2026, Patel et al. 2026, … | 99: MLE Agents, Athanor, Qiushi Kissing Numbers, … | 31: Flex-Cat, A-Lab GPSS, GPT-5 autonomous lab, … | 10: AI co-scientist, Bolzano, AppliedScientist, … |
+| Order 0 (artifact) | 5: SemiBase, Lehre 2026, Patel et al. 2026, … | 100: MLE Agents, Athanor, Qiushi Kissing Numbers, … | 31: Flex-Cat, A-Lab GPSS, GPT-5 autonomous lab, … | 10: AI co-scientist, Bolzano, AppliedScientist, … |
 <!-- END:map-table -->
 
 </details>
@@ -413,6 +413,9 @@ The verifier is program execution, a benchmark or a simulator. Most current self
 - **PSL**: [Progressive Self-Learning for Domain Adaptation on Symbolic Regression of Integer Sequences](https://doi.org/10.1609/aaai.v39i2.32162)<br>
   Formulas verified on OEIS target sequences are fed back as training data each round; beats prior symbolic regression of integer sequences.<br>
   <sub>2025-04 · AAAI 2025 · Order 1 (agent) · Improves: Weights · Loop: closed · Math · Evidence ○</sub>
+- **OptimAI**: [Optimization from Natural Language Using LLM-Powered AI Agents](https://arxiv.org/abs/2504.16918)<br>
+  Formulator, planner, coder, critic, and verifier agents model and solve optimization problems from natural language with UCB candidate scheduling; reaches 88.1% accuracy on NLP4LP (previous best 71.6%) and 82.3% on Optibench.<br>
+  <sub>2025-04 · arXiv · Order 0 (artifact) · Improves: Artifact · Loop: closed · Math, CS/ML · Evidence ○</sub>
 - **Mehrabian et al. 2023**: [Finding Increasingly Large Extremal Graphs with AlphaZero and Tabu Search](https://arxiv.org/abs/2311.03583)<br>
   Curriculum carries the best graphs and the trained network to larger sizes: new lower bounds for an Erdős extremal problem (no 3- or 4-cycles).<br>
   <sub>2023-11 · IJCAI 2024 · Order 1 (agent) · Improves: Weights, Artifact · Loop: closed · Math · Evidence ○</sub>

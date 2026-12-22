@@ -2,7 +2,7 @@
 
 [All topics](README.md) · [Main list](../README.md) · [中文](zh/cs-ml.md)
 
-117 entries in the [main list](../README.md) are tagged Computer science and machine learning. They are grouped here by primary verifier, landmarks first and the rest newest first. An entry tagged with several domains appears on each of their pages.
+118 entries in the [main list](../README.md) are tagged Computer science and machine learning. They are grouped here by primary verifier, landmarks first and the rest newest first. An entry tagged with several domains appears on each of their pages.
 
 ## L1: Formally verified loops
 
@@ -225,6 +225,9 @@
 - **CALM**: [Co-evolution of Algorithms and Language Model for Automatic Heuristic Design](https://arxiv.org/abs/2505.12285)<br>
   The generator LLM is fine-tuned by RL on the quality of its own heuristics during evolution: a 4-bit 7B model on one 24 GB GPU beats methods that only steer prompts, even with much larger API models.<br>
   <sub>2025-05 · ICLR 2026 · Order 1 (agent) · Improves: Weights · Loop: closed · CS/ML · Evidence ○</sub>
+- **OptimAI**: [Optimization from Natural Language Using LLM-Powered AI Agents](https://arxiv.org/abs/2504.16918)<br>
+  Formulator, planner, coder, critic, and verifier agents model and solve optimization problems from natural language with UCB candidate scheduling; reaches 88.1% accuracy on NLP4LP (previous best 71.6%) and 82.3% on Optibench.<br>
+  <sub>2025-04 · arXiv · Order 0 (artifact) · Improves: Artifact · Loop: closed · Math, CS/ML · Evidence ○</sub>
 - **EvoTune**: [Algorithm Discovery With LLMs: Evolutionary Search Meets Reinforcement Learning](https://arxiv.org/abs/2504.05108) · [code](https://github.com/CLAIRE-Labo/EvoTune) · [project](https://claire-labo.github.io/EvoTune/)<br>
   Fine-tunes the LLM that drives a FunSearch-style evolutionary search by RL on its own discoveries: with 1–3.8B models it beats FunSearch on held-out bin-packing, travelling-salesman and flatpack instances (e.g. optimality gap 3.77 → 3.21).<br>
   <sub>2025-04 · COLM 2025 · Order 1 (agent) · Improves: Weights · Loop: closed · CS/ML, Math · Evidence ● (Table 1; Fig. 2)</sub>
