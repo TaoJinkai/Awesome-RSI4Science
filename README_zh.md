@@ -6,7 +6,7 @@
 </picture>
 
 <!-- BEGIN:badge -->
-[![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re) [![Entries](https://img.shields.io/badge/%E6%9D%A1%E7%9B%AE-520-2A4A6D?style=flat-square&labelColor=5E574D)](#目录) [![License: CC0](https://img.shields.io/badge/license-CC0-958C7E?style=flat-square&labelColor=5E574D)](LICENSE) [![Last commit](https://img.shields.io/github/last-commit/TaoJinkai/Awesome-RSI4Science?style=flat-square&labelColor=5E574D&color=958C7E)](https://github.com/TaoJinkai/Awesome-RSI4Science/commits/main)
+[![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re) [![Entries](https://img.shields.io/badge/%E6%9D%A1%E7%9B%AE-521-2A4A6D?style=flat-square&labelColor=5E574D)](#目录) [![License: CC0](https://img.shields.io/badge/license-CC0-958C7E?style=flat-square&labelColor=5E574D)](LICENSE) [![Last commit](https://img.shields.io/github/last-commit/TaoJinkai/Awesome-RSI4Science?style=flat-square&labelColor=5E574D&color=958C7E)](https://github.com/TaoJinkai/Awesome-RSI4Science/commits/main)
 <!-- END:badge -->
 
 <a href="https://trendshift.io/repositories/399331?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-399331" target="_blank" rel="noopener noreferrer">
@@ -146,7 +146,7 @@
 **图 2 | 已标注系统。** **a**，按循环阶数和主要验证器划分的系统。每个点代表一个系统；实心点表示该系统报告了至少两轮持续、且在未见问题或真实结果上成立的提升。**b**，按主要验证器和首个公开版本日期统计的系统数量累计；2022 年以前发布的系统计入起点。两幅图均由 [`data/papers.yaml`](data/papers.yaml) 生成。
 
 <!-- BEGIN:stats -->
-目前共收录 520 条：已标注系统 287 个，综述与立场论文 41 篇，基准 86 个，前身工作 34 篇，理论、预测与测量 23 篇，失效模式报告 49 篇。系统中，84 个报告了跨轮次持续的提升，18 个会修改自身的改进流程（2 阶），40 个主要由物理实验验证。
+目前共收录 521 条：已标注系统 287 个，综述与立场论文 42 篇，基准 86 个，前身工作 34 篇，理论、预测与测量 23 篇，失效模式报告 49 篇。系统中，84 个报告了跨轮次持续的提升，18 个会修改自身的改进流程（2 阶），40 个主要由物理实验验证。
 <!-- END:stats -->
 
 基于当前数据的观察：
@@ -1734,6 +1734,9 @@ AlphaProof 用自己找到的证明重新训练自身权重（1 阶），各轮�
 - [Safety in Self-Evolving Agents: A Survey](https://arxiv.org/abs/2610.00093)<br>
   主题：自我进化智能体所积累的可复用状态的安全。提出 SAVER 框架（载体、适应、违规、暴露、响应）；现有证据多集中在准入和检索环节，修复后代状态的研究很少，因此主张做纵向评估。<br>
   <sub>2026-09 · arXiv</sub>
+- [Diving into Reliable Self-Evolving Agents: A Survey](https://doi.org/10.20944/preprints202609.0913.v1) · [主页](https://github.com/wkqdzkd/Awesome-Reliable-Self-Evolving-Agents)<br>
+  主题：自进化智能体改变了什么，如何验证收益。区分科研成果本身的提升与产生成果的流程改进，建议在相同资源条件下，用新任务比较修改前后的流程。<br>
+  <sub>2026-09 · Preprints.org (not peer-reviewed)</sub>
 - [Evolutionary Safety of Recursive Self-Improving AI: Taxonomy, Risk Discovery, and Evaluation](https://arxiv.org/abs/2609.31186)<br>
   主题：自我改进系统及其改进机制不断变化时，安全性如何保持、削弱或恢复。归纳六类反复出现的演化风险和五个领域的分类；在状态、更新、轨迹、谱系四个层面做风险发现与评估；讨论更新授权、可追溯与恢复的治理原则。<br>
   <sub>2026-09 · arXiv</sub>

@@ -6,7 +6,7 @@
 </picture>
 
 <!-- BEGIN:badge -->
-[![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re) [![Entries](https://img.shields.io/badge/entries-520-2A4A6D?style=flat-square&labelColor=5E574D)](#contents) [![License: CC0](https://img.shields.io/badge/license-CC0-958C7E?style=flat-square&labelColor=5E574D)](LICENSE) [![Last commit](https://img.shields.io/github/last-commit/TaoJinkai/Awesome-RSI4Science?style=flat-square&labelColor=5E574D&color=958C7E)](https://github.com/TaoJinkai/Awesome-RSI4Science/commits/main)
+[![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re) [![Entries](https://img.shields.io/badge/entries-521-2A4A6D?style=flat-square&labelColor=5E574D)](#contents) [![License: CC0](https://img.shields.io/badge/license-CC0-958C7E?style=flat-square&labelColor=5E574D)](LICENSE) [![Last commit](https://img.shields.io/github/last-commit/TaoJinkai/Awesome-RSI4Science?style=flat-square&labelColor=5E574D&color=958C7E)](https://github.com/TaoJinkai/Awesome-RSI4Science/commits/main)
 <!-- END:badge -->
 
 <a href="https://trendshift.io/repositories/399331?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-399331" target="_blank" rel="noopener noreferrer">
@@ -146,7 +146,7 @@ Each annotated system is placed by its loop order, which says what an update cha
 **Fig. 2 | Annotated systems.** **a**, Systems by loop order and primary verifier. Each dot is one system; filled dots mark systems that report gains persisting over at least two rounds and on held-out problems or real outcomes. **b**, Cumulative number of systems by primary verifier and date of first public version. Systems released before 2022 are counted from the start of the axis. Both panels are generated from [`data/papers.yaml`](data/papers.yaml).
 
 <!-- BEGIN:stats -->
-The list currently holds 520 entries: 287 annotated systems, 41 surveys and position papers, 86 benchmarks, 34 precursors, 23 works of theory, forecasting and measurement, and 49 reports of failure modes. Of the systems, 84 report gains that persist across rounds, 18 modify their own improvement procedure (order 2), and 40 are verified primarily by physical experiment.
+The list currently holds 521 entries: 287 annotated systems, 42 surveys and position papers, 86 benchmarks, 34 precursors, 23 works of theory, forecasting and measurement, and 49 reports of failure modes. Of the systems, 84 report gains that persist across rounds, 18 modify their own improvement procedure (order 2), and 40 are verified primarily by physical experiment.
 <!-- END:stats -->
 
 Observations from the current data:
@@ -1734,6 +1734,9 @@ Whether self-improvement accelerates depends on its returns: how much further im
 - [Safety in Self-Evolving Agents: A Survey](https://arxiv.org/abs/2610.00093)<br>
   *Safety of the reusable state that self-evolving agents accumulate.* SAVER framework (Substrate, Adaptation, Violation, Exposure, Response); evidence is solid for admission and retrieval but thin for repairing descendants, so it calls for longitudinal evaluation.<br>
   <sub>2026-09 · arXiv</sub>
+- [Diving into Reliable Self-Evolving Agents: A Survey](https://doi.org/10.20944/preprints202609.0913.v1) · [project](https://github.com/wkqdzkd/Awesome-Reliable-Self-Evolving-Agents)<br>
+  *What changes in a self-evolving agent and how to verify the gain.* Separates gains in a research output from gains in the procedure that produced it. Proposes comparing the original and revised procedures on fresh tasks with matched resources.<br>
+  <sub>2026-09 · Preprints.org (not peer-reviewed)</sub>
 - [Evolutionary Safety of Recursive Self-Improving AI: Taxonomy, Risk Discovery, and Evaluation](https://arxiv.org/abs/2609.31186)<br>
   *How safety is kept, weakened or restored as self-improving systems and their improvers change.* Six recurring forms of evolutionary risk and a five-domain taxonomy; risk discovery and evaluation across states, updates, trajectories and lineages; governance for authorizing updates, tracing and recovery.<br>
   <sub>2026-09 · arXiv</sub>

@@ -611,6 +611,35 @@
   "main_list": true
  },
  {
+  "name": "Reliable Self-Evolving Agents",
+  "title": "Diving into Reliable Self-Evolving Agents: A Survey",
+  "date": "2026-09",
+  "venue": "Preprints.org (not peer-reviewed)",
+  "paper": "https://doi.org/10.20944/preprints202609.0913.v1",
+  "project": "https://github.com/wkqdzkd/Awesome-Reliable-Self-Evolving-Agents",
+  "section": "surveys",
+  "focus": "What changes in a self-evolving agent and how to verify the gain",
+  "focus_zh": "自进化智能体改变了什么，如何验证收益",
+  "key_result": "Separates gains in a research output from gains in the procedure that produced it. Proposes comparing the original and revised procedures on fresh tasks with matched resources.",
+  "key_result_zh": "区分科研成果本身的提升与产生成果的流程改进，建议在相同资源条件下，用新任务比较修改前后的流程。",
+  "authors": [
+   "Kaiqi Wang",
+   "Wenjin Hou",
+   "Yuchen Yan",
+   "Hongrui Jia",
+   "Zhisheng Zhong",
+   "Botao Ren",
+   "Yifei Chen",
+   "Songyang Zhang",
+   "Yongliang Shen",
+   "Jun Xiao",
+   "Yi Yang",
+   "Yueting Zhuang",
+   "Hehe Fan"
+  ],
+  "main_list": true
+ },
+ {
   "name": "Auditing RSI Claims",
   "title": "Auditing the Product, Not the Recursion: The Evaluation Evidence Behind Recursive Self-Improvement Claims",
   "date": "2026-10",
